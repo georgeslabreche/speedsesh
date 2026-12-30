@@ -56,7 +56,9 @@ button { min-height: 2.75rem; padding: 0.55rem 1rem; border: 1px solid var(--ink
 .popup .here { border-top: 1px solid var(--line); margin-top: 0.4rem; padding-top: 0.5rem; }
 .popup .here p { margin: 0; }
 .popup a { color: var(--track-dark); }
-.popup .directions { margin-top: 0.5rem; padding: 0.6rem 1rem; border-radius: 0.35rem; background: var(--ink); color: #fff; font-weight: 600; text-align: center; text-decoration: none; }
+.directions, .popup .directions { justify-self: start; padding: 0.55rem 1rem; border-radius: 0.35rem; background: var(--ink); color: #fff; font-weight: 600; text-align: center; text-decoration: none; }
+.directions:hover { background: var(--track-dark); }
+.popup .directions { justify-self: stretch; margin-top: 0.5rem; }
 .legend { list-style: none; margin: 0; padding: 0.5rem 0 0; display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; font-size: 0.9rem; }
 .legend li { display: flex; align-items: center; gap: 0.4rem; }
 .dot { width: 1rem; height: 1rem; border-radius: 50%; background: #4a5a55; }
@@ -80,7 +82,8 @@ button { min-height: 2.75rem; padding: 0.55rem 1rem; border: 1px solid var(--ink
 .club { display: flex; gap: 0.75rem; align-items: center; }
 .logo { width: 3.5rem; height: 3.5rem; flex: none; object-fit: contain; border-radius: 0.35rem; }
 .initials { display: grid; place-items: center; background: var(--ink); color: #fff; font: 700 1.1rem/1 var(--display); }
-.venues { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.25rem; }
+.venues { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.75rem; }
+.venues li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.4rem 1rem; }
 .notice { display: block; background: var(--warn); padding: 0.5rem 0.65rem; border-radius: 0.35rem; }
 .badge { justify-self: start; font-weight: 600; padding: 0.15rem 0.6rem; border-radius: 1rem; background: #e4e9e6; }
 .badge.welcome, .tags .public { background: #dcefe3; color: var(--go); }
