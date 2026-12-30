@@ -49,9 +49,11 @@ const SPEED_UP = 0.8;
 /** The group starts at this part of its final speed and becomes faster until this time. */
 const FIRST_SPEED = 0.72;
 const FULL_SPEED_AT = 11;
-const LINE_UP_AT = 24;
 const LINE_UP_TIME = 4;
-export const CYCLE = LINE_UP_AT + LINE_UP_TIME;
+/** Time to go from the stop to the final pose. */
+const POSE_TIME = 0.6;
+/** Time that the runners stay in place after the last runner is in the final pose. */
+const HOLD = 5;
 
 /** Slot 0 is at the front, in the outer lane. The feet are immediately behind the start line. */
 const slotLane = (slot: number) => RUNNERS - slot;
@@ -270,6 +272,15 @@ function finishOf(race: Race, slot: number) {
   return { time: SPRINT_TIME + (place * GAP) / PACE, pace: PACE, lane: 1 };
 }
 
+/** Time that a runner takes to stop after the finish line. */
+const brakeTime = (race: Race, slot: number) =>
+  (2 * race.stops[finishOrder(race).indexOf(slot)].distance) / finishOf(race, slot).pace;
+/** Time when the last runner is in the final pose. */
+export const settledAt = (race: Race) =>
+  READY + POSE_TIME + Math.max(...race.order.map((_, slot) => finishOf(race, slot).time + brakeTime(race, slot)));
+/** Length of one race, from the start to the next start. */
+export const cycleOf = (race: Race) => settledAt(race) + HOLD + LINE_UP_TIME;
+
 /** The runner who claps looks at the injured runner, or at the winner. */
 function facing({ stops, injuredSlot }: Race, place: number): 1 | -1 {
   if (place !== 3) return 1;
@@ -281,6 +292,7 @@ function facing({ stops, injuredSlot }: Race, place: number): 1 | -1 {
 export function runnersAt(race: Race, next: Race, time: number): Runner[] {
   const places = standings(race);
   const t = Math.max(0, time - READY);
+  const lineUpAt = settledAt(race) + HOLD;
   return Array.from({ length: RUNNERS }, (_, id) => {
     const slot = race.order.indexOf(id);
     const place = places.indexOf(id);
@@ -308,23 +320,22 @@ export function runnersAt(race: Race, next: Race, time: number): Runner[] {
     }
 
     const stop = race.stops[place];
-    const brake = (2 * stop.distance) / finish.pace;
+    const brake = brakeTime(race, slot);
     const after = Math.min(brake, t - finish.time);
-    const walk = time - LINE_UP_AT;
+    const walk = time - lineUpAt;
     const back = smooth(0.7, LINE_UP_TIME, walk);
     const walks = back > 0 && back < 1;
     const from = FINISH + finish.pace * (after - (after * after) / (2 * brake));
     const nextSlot = next.order.indexOf(id);
     const to = FINISH + slotDistance(nextSlot);
     const stopLane = finish.lane + (stop.lane - finish.lane) * smooth(0, brake, after);
-    
     return {
       ...state,
       distance: from + (to - from) * back,
       lane: stopLane + (slotLane(nextSlot) - stopLane) * back,
       speed: walk > 0 ? (walks ? 0.45 : 0) : (injured ? 0.6 : 1) * (1 - after / brake),
       heading: walks && to < from ? -1 : after === brake && walk < 0 ? facing(race, place) : 1,
-      reaction: smooth(brake, brake + 0.6, t - finish.time) * (1 - smooth(0, 0.7, walk)),
+      reaction: smooth(brake, brake + POSE_TIME, t - finish.time) * (1 - smooth(0, 0.7, walk)),
       celebrates: place === 0 && walk < 0,
       limp: injured ? 1 - smooth(LINE_UP_TIME - 1, LINE_UP_TIME, walk) : 0,
     };
