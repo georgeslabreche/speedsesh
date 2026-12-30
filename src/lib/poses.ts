@@ -29,6 +29,29 @@ function running(r: Runner, id: number): Pose {
   return { head: [2, -29.5], neck, hip, kneeA, footA, kneeB, footB, elbowA, handA, elbowB, handB };
 }
 
+/** The injured runner hops on one leg and holds the back of the other thigh. */
+function limping(r: Runner): Pose {
+  const step = r.distance / 5;
+  const hop = Math.abs(Math.sin(step)) * 3 * Math.min(1, r.speed * 2);
+  const lean = Math.sin(step) * 2.5;
+  const reach = Math.cos(step) * 4 * r.speed;
+  return {
+    head: [5 + lean, -27 - hop], neck: [3.5 + lean, -23 - hop], hip: [-1, -12.5 - hop],
+    kneeA: [1.5 + reach / 2, -6.5 - hop / 2], footA: [reach, -hop * 0.6], kneeB: [2, -7 - hop], footB: [-3.5, -2.5 - hop],
+    elbowA: [-3 + lean, -17 - hop], handA: [-1, -10 - hop], elbowB: [8 + lean, -25 - hop], handB: [12 + lean, -29 - hop + lean],
+  };
+}
+
+/** The injured runner is on the back, holds the leg and rolls. */
+function holdingLeg(t: number): Pose {
+  const roll = Math.sin(t * 5) * 1.6;
+  return {
+    head: [-12, -4 - roll / 2], neck: [-8, -3.5 - roll / 3], hip: [1, -2],
+    kneeA: [3 - roll, -10], footA: [9 - roll, -8 + roll], kneeB: [8, -3], footB: [13, 0],
+    elbowA: [-5, -8], handA: [1 - roll, -9], elbowB: [-3, -6], handB: [2 - roll, -6],
+  };
+}
+
 /** The reactions, in the order of the places. */
 const REACTIONS: ((t: number) => Pose)[] = [
   // The winner jumps with the arms up.
@@ -84,9 +107,10 @@ const REACTIONS: ((t: number) => Pose)[] = [
 ];
 
 export function poseOf(r: Runner, id: number, time: number): Pose {
-  const run = running(r, id);
-  if (r.celebrates) Object.assign(run, { elbowA: [-4, -29], handA: [-6, -36], elbowB: [6, -29], handB: [8, -36] });
-  return r.reaction > 0 ? mix(run, REACTIONS[r.place](time), r.reaction) : run;
+  let pose = running(r, id);
+  if (r.celebrates) Object.assign(pose, { elbowA: [-4, -29], handA: [-6, -36], elbowB: [6, -29], handB: [8, -36] });
+  if (r.limp > 0) pose = mix(pose, limping(r), r.limp);
+  return r.reaction > 0 ? mix(pose, r.injured ? holdingLeg(time) : REACTIONS[r.place](time), r.reaction) : pose;
 }
 
 const n = (v: number) => v.toFixed(1);
@@ -94,15 +118,24 @@ const line = (...points: Point[]) => 'M' + points.map(([x, y]) => `${n(x)} ${n(y
 export const bodyPath = (p: Pose) =>
   line(p.neck, p.hip) + line(p.hip, p.kneeA, p.footA) + line(p.hip, p.kneeB, p.footB) + line(p.neck, p.elbowA, p.handA) + line(p.neck, p.elbowB, p.handB);
 
-/** Tears of the second runner and breath of the runners who gasp. */
-export type Drop = { kind: 'tear' | 'breath'; x: number; y: number; r: number; opacity: number };
+/** Tears, breath of the runners who gasp, and the burst at the moment of the injury. */
+export type Drop = { kind: 'tear' | 'breath' | 'burst'; x: number; y: number; r: number; opacity: number };
 export const DROPS = 4;
 export function dropsOf(r: Runner, pose: Pose, time: number): Drop[] {
+  const burst = r.sinceInjury / 0.7;
+  if (burst > 0 && burst < 1) {
+    return Array.from({ length: DROPS }, (_, i) => {
+      const angle = -0.4 - i * 0.8;
+      const reach = 5 + burst * 14;
+      return { kind: 'burst', x: Math.cos(angle) * reach, y: -10 + Math.sin(angle) * reach, r: 2.6 * (1 - burst / 2), opacity: 1 };
+    });
+  }
+  const cries = r.place === 1 || r.injured;
   if (r.reaction < 1 || ![1, 2, 4].includes(r.place)) return [];
   const [x, y] = pose.head;
   return Array.from({ length: DROPS }, (_, i) => {
-    const age = (time * (r.place === 1 ? 1.4 : 1.1) + i / DROPS) % 1;
-    if (r.place === 1) {
+    const age = (time * (cries ? 1.4 : 1.1) + i / DROPS) % 1;
+    if (cries) {
       const side = i % 2 ? 1 : -1;
       return { kind: 'tear', x: x + side * (3 + age * 9), y: y - 1 - age * 9 + age * age * (9 - y), r: 1.5, opacity: 1 };
     }

@@ -1,0 +1,13 @@
+# Tracks in YMCAs, private clubs and other facilities. See docs/DATA-GUIDE.md before you edit this file.
+facilities:
+  - id: eugene-family-ymca
+    name: Eugene Family YMCA
+    lat: 44.03336
+    lon: -123.08402
+    size: unknown
+    setting: indoor
+    access: private
+    accessNote: YMCA membership or a guest pass can be necessary. Ask the branch.
+    address: 600 E. 24th Avenue, Eugene
+    website: https://www.eugeneymca.org/gym-track-terrace
+    source: https://www.eugeneymca.org/gym-track-terrace

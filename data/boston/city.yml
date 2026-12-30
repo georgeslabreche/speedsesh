@@ -7,3 +7,13 @@ zoom: 12
 # Start points for a visitor who does not share a location. Coordinates are approximate.
 areas:
   - { id: center, name: City center, lat: 42.3601, lon: -71.0589 }
+  - { id: back-bay, name: Back Bay, lat: 42.3503, lon: -71.0810 }
+  - { id: south-end, name: South End, lat: 42.3414, lon: -71.0742 }
+  - { id: seaport, name: Seaport, lat: 42.3519, lon: -71.0446 }
+  - { id: fenway, name: Fenway, lat: 42.3451, lon: -71.0935 }
+  - { id: jamaica-plain, name: Jamaica Plain, lat: 42.3098, lon: -71.1142 }
+  - { id: brookline, name: Brookline, lat: 42.3424, lon: -71.1220 }
+  - { id: kendall-square, name: "Kendall Square, Cambridge", lat: 42.3625, lon: -71.0862 }
+  - { id: harvard-square, name: "Harvard Square, Cambridge", lat: 42.3734, lon: -71.1189 }
+  - { id: davis-square, name: "Davis Square, Somerville", lat: 42.3967, lon: -71.1224 }
+  - { id: logan-airport, name: Logan Airport, lat: 42.3656, lon: -71.0096 }

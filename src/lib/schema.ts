@@ -23,11 +23,17 @@ export const trackSchema = z.strictObject({
   source: url,
 });
 
+const monthDay = z.string().regex(/^(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])$/, 'Use a month and a day, for example "05-01"');
+
 const sessionSchema = z.strictObject({
   day: z.enum(DAYS),
   time: z.string().regex(/^([01]\d|2[0-3]):[0-5]\d$/, 'Use a 24-hour time, for example "18:30"'),
   tracks: z.array(z.string()).min(1),
   workout: z.string(),
+  /** Months of the year with sessions. The season can continue into the next year. */
+  season: z.strictObject({ from: monthDay, to: monthDay }).optional(),
+  /** First date after a break. */
+  starts: z.string().regex(/^\d{4}-\d{2}-\d{2}$/, 'Use a date in quotation marks, for example "2027-01-05"').optional(),
   note: z.string().optional(),
 });
 
@@ -49,7 +55,7 @@ export const groupSchema = z.strictObject({
   sessions: z.array(sessionSchema).min(1),
 });
 
-export const REGIONS = ['United States', 'Europe', 'South America'] as const;
+export const REGIONS = ['United States', 'Europe', 'South America', 'Africa', 'Asia'] as const;
 
 export const citySchema = z.strictObject({
   name: z.string(),

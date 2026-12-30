@@ -1,2 +1,80 @@
 # Track run groups. See docs/DATA-GUIDE.md before you edit this file.
-groups: []
+groups:
+  - id: seattle-green-lake-running-group
+    name: Seattle Green Lake Running Group
+    website: https://www.meetup.com/seattle-greenlake-running-group/
+    social:
+      instagram: https://www.instagram.com/gosglrg/
+      facebook: https://www.facebook.com/groups/SGLRG/
+      x: https://x.com/sglrg
+    visitors: welcome
+    visitorNote: The Monday evening session is for runners of all speeds, levels and abilities. Sign up on Meetup.
+    source: https://www.meetup.com/seattle-greenlake-running-group/
+    lastChecked: 2026-12-30
+    sessions:
+      - day: monday
+        time: "05:30"
+        tracks: [osm-relation-537398]
+        workout: A different workout each week
+        note: Read the comments on the Meetup event for the workout. In marathon season some runners do longer repeats at Green Lake.
+      - day: monday
+        time: "18:30"
+        tracks: [osm-relation-6205462]
+        workout: Drills and 30 to 45 minutes of intervals
+        note: This is the dirt track around Lower Woodland Soccer Field 7. Meet at the bleachers on the north side of the field.
+
+  - id: club-northwest
+    name: Club Northwest
+    website: https://clubnorthwest.org/
+    social:
+      instagram: https://www.instagram.com/club_northwest_running/
+      facebook: https://www.facebook.com/RunCNW
+    logo: { file: club-northwest.png, source: "https://clubnorthwest.org/" }
+    visitors: welcome
+    visitorNote: The Tuesday session is open to non-members of all paces.
+    cost: $5 drop-in, or a track fee of $25 a season. New runners can try the session for one month before they pay the fee.
+    source: https://clubnorthwest.org/tuesday-nights
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "19:00"
+        tracks: [osm-relation-537398, osm-relation-6205462]
+        starts: "2027-01-05"
+        workout: Coached workout in groups by ability
+        note: The usual venue is Roosevelt High School. When the school has games, the group uses the Green Lake dirt track in Woodland Park. Look at the club page before you go. Warm up off the track from 6:45 PM. The first session of 2027 is January 5 at Roosevelt.
+
+  - id: west-seattle-runner
+    name: West Seattle Runner
+    website: https://www.westseattlerunner.com/
+    social:
+      instagram: https://www.instagram.com/westseattlerunner/
+      facebook: https://www.facebook.com/wsrunner/
+      x: https://x.com/WestSeattleRunR
+    logo: { file: west-seattle-runner.png, source: "https://www.westseattlerunner.com/" }
+    visitors: welcome
+    visitorNote: The store welcomes runners of every level. The session is also for people who are new to track workouts.
+    cost: Free
+    source: https://www.westseattlerunner.com/events
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "18:15"
+        tracks: [osm-relation-537369]
+        workout: Coached speed workout with three levels
+        note: Meet at the West Seattle Runner store at 6:15 PM. The group then goes to the Hiawatha track.
+
+  - id: rainier-beach-running-club
+    name: Rainier Beach Running Club
+    website: https://rbrunclub.wordpress.com/
+    social: { facebook: https://www.facebook.com/groups/1107204966096565/ }
+    logo: { file: rainier-beach-running-club.png, source: "https://rbrunclub.wordpress.com/" }
+    visitors: welcome
+    visitorNote: A casual group of runners and walkers. The club invites new people to come and try a run.
+    source: https://rbrunclub.wordpress.com/
+    lastChecked: 2026-12-30
+    sessions:
+      - day: wednesday
+        time: "17:30"
+        tracks: [osm-way-1044466714]
+        workout: A different speed workout each week
+        note: The track is west of Cleveland High School, at 13th and Lucile.

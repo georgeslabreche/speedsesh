@@ -7,3 +7,13 @@ zoom: 12
 # Start points for a visitor who does not share a location. Coordinates are approximate.
 areas:
   - { id: center, name: City center, lat: 45.5152, lon: -122.65 }
+  - { id: downtown, name: Downtown, lat: 45.5190, lon: -122.6793 }
+  - { id: pearl-district, name: Pearl District, lat: 45.5299, lon: -122.6836 }
+  - { id: nob-hill, name: Nob Hill (NW 23rd), lat: 45.5285, lon: -122.6985 }
+  - { id: south-waterfront, name: South Waterfront, lat: 45.4990, lon: -122.6710 }
+  - { id: lloyd-district, name: Lloyd District, lat: 45.5315, lon: -122.6590 }
+  - { id: hawthorne, name: Hawthorne, lat: 45.5121, lon: -122.6300 }
+  - { id: alberta, name: Alberta Arts District, lat: 45.5590, lon: -122.6450 }
+  - { id: mississippi, name: Mississippi Avenue, lat: 45.5530, lon: -122.6756 }
+  - { id: sellwood, name: Sellwood, lat: 45.4650, lon: -122.6520 }
+  - { id: pdx, name: Portland Airport (PDX), lat: 45.5887, lon: -122.5930 }

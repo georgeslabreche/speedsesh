@@ -1,0 +1,15 @@
+name: Fukuoka
+region: Asia
+timezone: Asia/Tokyo
+center: { lat: 33.585, lon: 130.4 }
+radiusKm: 13
+zoom: 12
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: hakata, name: Hakata, lat: 33.5902, lon: 130.4207 }
+  - { id: tenjin, name: Tenjin, lat: 33.5911, lon: 130.399 }
+  - { id: nakasu, name: Nakasu, lat: 33.593, lon: 130.405 }
+  - { id: ohori-park, name: Ohori Park, lat: 33.586, lon: 130.376 }
+  - { id: momochi, name: Momochi, lat: 33.593, lon: 130.352 }
+  - { id: yakuin, name: Yakuin, lat: 33.582, lon: 130.402 }
+  - { id: fukuoka-airport, name: Fukuoka Airport, lat: 33.5859, lon: 130.4507 }

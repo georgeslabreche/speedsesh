@@ -1,2 +1,16 @@
 # Track run groups. See docs/DATA-GUIDE.md before you edit this file.
-groups: []
+groups:
+  - id: team-run-flagstaff
+    name: Team Run Flagstaff
+    website: https://runsignup.com/MemberOrg/TeamRunFlagstaff
+    logo: { file: team-run-flagstaff.png, source: "https://runsignup.com/MemberOrg/TeamRunFlagstaff" }
+    visitors: welcome
+    visitorNote: The club is open to people of all ability levels. It sells a one-day membership.
+    source: https://runsignup.com/MemberOrg/TeamRunFlagstaff
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "18:00"
+        tracks: [walkup-skydome, osm-relation-8467460]
+        workout: Coached track workout
+        note: The venue is the Walkup Skydome at NAU in winter and Coconino High School in spring, summer and fall. The club does not state the dates of the change. Ask before you go.

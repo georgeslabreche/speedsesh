@@ -1,0 +1,15 @@
+name: Kigali
+region: Africa
+timezone: Africa/Kigali
+center: { lat: -1.95, lon: 30.09 }
+radiusKm: 14
+zoom: 12
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: city-center, name: City Center, lat: -1.948, lon: 30.06 }
+  - { id: kiyovu, name: Kiyovu, lat: -1.956, lon: 30.064 }
+  - { id: nyamirambo, name: Nyamirambo, lat: -1.978, lon: 30.044 }
+  - { id: kimihurura, name: Kimihurura, lat: -1.956, lon: 30.086 }
+  - { id: remera, name: Remera, lat: -1.958, lon: 30.113 }
+  - { id: kacyiru, name: Kacyiru, lat: -1.938, lon: 30.087 }
+  - { id: kigali-international-airport, name: Kigali International Airport, lat: -1.9686, lon: 30.1395 }

@@ -7,3 +7,13 @@ zoom: 12
 # Start points for a visitor who does not share a location. Coordinates are approximate.
 areas:
   - { id: center, name: City center, lat: 39.7392, lon: -104.97 }
+  - { id: downtown, name: Downtown, lat: 39.744, lon: -104.993 }
+  - { id: lodo-union-station, name: LoDo / Union Station, lat: 39.753, lon: -105.0 }
+  - { id: rino, name: RiNo, lat: 39.768, lon: -104.98 }
+  - { id: highlands, name: Highlands, lat: 39.762, lon: -105.011 }
+  - { id: capitol-hill, name: Capitol Hill, lat: 39.734, lon: -104.98 }
+  - { id: city-park, name: City Park, lat: 39.7475, lon: -104.95 }
+  - { id: cherry-creek, name: Cherry Creek, lat: 39.718, lon: -104.953 }
+  - { id: washington-park, name: Washington Park, lat: 39.701, lon: -104.969 }
+  - { id: central-park, name: Central Park, lat: 39.757, lon: -104.885 }
+  - { id: denver-tech-center, name: Denver Tech Center, lat: 39.625, lon: -104.895 }

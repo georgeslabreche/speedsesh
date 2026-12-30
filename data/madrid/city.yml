@@ -7,3 +7,14 @@ zoom: 12
 # Start points for a visitor who does not share a location. Coordinates are approximate.
 areas:
   - { id: center, name: City center, lat: 40.43, lon: -3.69 }
+  - { id: centro, name: "Sol / Centro", lat: 40.4169, lon: -3.7035 }
+  - { id: malasana, name: "Malasaña", lat: 40.4265, lon: -3.704 }
+  - { id: chamberi, name: "Chamberí", lat: 40.4344, lon: -3.701 }
+  - { id: salamanca, name: "Salamanca", lat: 40.429, lon: -3.679 }
+  - { id: retiro, name: "Retiro", lat: 40.411, lon: -3.676 }
+  - { id: atocha, name: "Atocha", lat: 40.4066, lon: -3.6905 }
+  - { id: lavapies, name: "Lavapiés", lat: 40.4087, lon: -3.701 }
+  - { id: moncloa, name: "Moncloa", lat: 40.435, lon: -3.719 }
+  - { id: chamartin, name: "Chamartín", lat: 40.472, lon: -3.6825 }
+  - { id: carabanchel, name: "Carabanchel", lat: 40.384, lon: -3.739 }
+  - { id: aeropuerto, name: "Aeropuerto de Barajas", lat: 40.468, lon: -3.569 }

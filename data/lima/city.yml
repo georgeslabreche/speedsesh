@@ -7,3 +7,11 @@ zoom: 11
 # Start points for a visitor who does not share a location. Coordinates are approximate.
 areas:
   - { id: center, name: City center, lat: -12.09, lon: -77.03 }
+  - { id: miraflores, name: Miraflores, lat: -12.1211, lon: -77.0297 }
+  - { id: barranco, name: Barranco, lat: -12.1490, lon: -77.0210 }
+  - { id: san-isidro, name: San Isidro, lat: -12.0980, lon: -77.0360 }
+  - { id: centro-de-lima, name: Centro de Lima, lat: -12.0464, lon: -77.0300 }
+  - { id: jesus-maria, name: Jesús María, lat: -12.0750, lon: -77.0480 }
+  - { id: san-borja, name: San Borja, lat: -12.1020, lon: -76.9990 }
+  - { id: surco, name: Santiago de Surco, lat: -12.1330, lon: -76.9920 }
+  - { id: jorge-chavez, name: Aeropuerto Jorge Chávez (LIM), lat: -12.0219, lon: -77.1143 }

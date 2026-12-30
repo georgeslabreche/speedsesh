@@ -7,3 +7,11 @@ zoom: 12
 # Start points for a visitor who does not share a location. Coordinates are approximate.
 areas:
   - { id: center, name: City center, lat: 35.7796, lon: -78.6382 }
+  - { id: north-hills, name: North Hills, lat: 35.8380, lon: -78.6430 }
+  - { id: five-points, name: Five Points, lat: 35.8040, lon: -78.6440 }
+  - { id: nc-state, name: NC State University, lat: 35.7860, lon: -78.6660 }
+  - { id: glenwood-south, name: Glenwood South, lat: 35.7870, lon: -78.6470 }
+  - { id: crabtree, name: Crabtree Valley, lat: 35.8400, lon: -78.6800 }
+  - { id: millbrook, name: Millbrook, lat: 35.8540, lon: -78.6050 }
+  - { id: cary, name: Downtown Cary, lat: 35.7880, lon: -78.7810 }
+  - { id: garner, name: Garner, lat: 35.7110, lon: -78.6140 }

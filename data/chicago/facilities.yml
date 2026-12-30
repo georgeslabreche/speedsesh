@@ -1,0 +1,27 @@
+# Tracks in YMCAs, private clubs and other facilities. See docs/DATA-GUIDE.md before you edit this file.
+facilities:
+  - id: henry-crown-field-house
+    name: Henry Crown Field House, University of Chicago
+    lat: 41.79356
+    lon: -87.59893
+    size: full
+    setting: indoor
+    access: private
+    accessNote: You need an active membership, or a guest pass with an adult member.
+    length: 200 m
+    surface: Polyurethane
+    address: 5550 South University Avenue, Chicago
+    website: https://athletics.uchicago.edu/sports/2023/6/12/henry-crown.aspx
+    source: https://athletics.uchicago.edu/sports/2023/6/12/henry-crown.aspx
+
+  - id: conrad-worrill-track-center
+    name: Dr. Conrad Worrill Track and Field Center
+    lat: 41.70967
+    lon: -87.60517
+    size: unknown
+    setting: indoor
+    access: unknown
+    accessNote: Chicago Park District facility in Gately Park. Ask about open track hours.
+    address: 10201 South Cottage Grove Avenue, Chicago
+    website: https://www.chicagoparkdistrict.com/parks-facilities/gately-james-park
+    source: https://www.chicagoparkdistrict.com/parks-facilities/gately-james-park

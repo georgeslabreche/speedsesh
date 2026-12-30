@@ -7,3 +7,14 @@ zoom: 11
 # Start points for a visitor who does not share a location. Coordinates are approximate.
 areas:
   - { id: center, name: City center, lat: 29.7604, lon: -95.3698 }
+  - { id: downtown, name: Downtown, lat: 29.7589, lon: -95.3677 }
+  - { id: midtown, name: Midtown, lat: 29.742, lon: -95.377 }
+  - { id: montrose, name: Montrose, lat: 29.745, lon: -95.393 }
+  - { id: the-heights, name: The Heights, lat: 29.798, lon: -95.398 }
+  - { id: museum-district, name: Museum District, lat: 29.722, lon: -95.389 }
+  - { id: texas-medical-center, name: Texas Medical Center, lat: 29.707, lon: -95.399 }
+  - { id: rice-village, name: Rice Village, lat: 29.7165, lon: -95.415 }
+  - { id: galleria-uptown, name: Galleria / Uptown, lat: 29.739, lon: -95.464 }
+  - { id: memorial-park, name: Memorial Park, lat: 29.765, lon: -95.441 }
+  - { id: eado, name: EaDo, lat: 29.749, lon: -95.352 }
+  - { id: hobby-airport, name: Hobby Airport (HOU), lat: 29.6454, lon: -95.2789 }

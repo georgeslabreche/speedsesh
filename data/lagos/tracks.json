@@ -1,0 +1,64 @@
+{
+ "tracks": [
+  {
+   "id": "osm-relation-11032840",
+   "name": "Lagos National Stadium Complex",
+   "lat": 6.49935,
+   "lon": 3.36548,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/11032840"
+  },
+  {
+   "id": "osm-relation-4596216",
+   "name": "Saint Gregory's College",
+   "lat": 6.44708,
+   "lon": 3.41266,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/4596216"
+  },
+  {
+   "id": "osm-relation-5498666",
+   "name": "Track near Swimming Pool Facility",
+   "lat": 6.5165,
+   "lon": 3.38917,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/5498666"
+  },
+  {
+   "id": "osm-relation-9343702",
+   "name": "Agege Stadium",
+   "lat": 6.62396,
+   "lon": 3.32998,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/9343702"
+  },
+  {
+   "id": "osm-relation-9843172",
+   "name": "Chrisland College, Idimu",
+   "lat": 6.56534,
+   "lon": 3.29025,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/9843172"
+  },
+  {
+   "id": "osm-way-735119390",
+   "name": "Unnamed track",
+   "lat": 6.44265,
+   "lon": 3.30646,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/735119390"
+  }
+ ]
+}

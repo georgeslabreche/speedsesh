@@ -1,0 +1,15 @@
+# Tracks in YMCAs, private clubs and other facilities. See docs/DATA-GUIDE.md before you edit this file.
+facilities:
+  - id: yates-field-house
+    name: Yates Field House, Georgetown University
+    lat: 38.90936
+    lon: -77.07677
+    size: full
+    setting: indoor
+    access: private
+    accessNote: University recreation center. Ask about membership and guest access.
+    length: 200 m
+    surface: Mondo
+    lanes: 3
+    website: https://recreation.georgetown.edu/facilities/
+    source: https://recreation.georgetown.edu/facilities/

@@ -1,2 +1,44 @@
 # Track run groups. See docs/DATA-GUIDE.md before you edit this file.
-groups: []
+groups:
+  - id: run-minnesota
+    name: Run Minnesota
+    website: https://run-minnesota.org/
+    social:
+      instagram: https://www.instagram.com/run.minnesota1961/
+      facebook: https://www.facebook.com/run.minnesota1961
+    logo: { file: run-minnesota.png, source: "https://train.run-minnesota.org/" }
+    visitors: welcome
+    visitorNote: Track Thursdays is open to all abilities, and membership is not necessary. Register online to get updates. The Tuesday session is only for people in the paid Winter Training program.
+    cost: Track Thursdays is free. Winter Training costs $140 to $160.
+    source: https://train.run-minnesota.org/
+    lastChecked: 2026-12-30
+    sessions:
+      - day: thursday
+        time: "18:00"
+        tracks: [osm-way-921469389]
+        season: { from: "05-01", to: "09-30" }
+        workout: Track intervals and threshold work
+        note: May to September only. The club says that the 2027 dates and the place are not final. Confirm them before you go.
+      - day: tuesday
+        time: "06:00"
+        tracks: [university-of-minnesota-field-house]
+        season: { from: "01-01", to: "03-31" }
+        workout: Winter Training on the indoor track
+        note: January to March only. The session is from 6:00 to 8:00 AM. The Field House is the place on the 2026 program page. Confirm it for 2027.
+
+  - id: twin-cities-running-club
+    name: Twin Cities Running Club
+    website: https://twincitiesrunningclub.wildapricot.org/
+    social: { facebook: https://www.facebook.com/TCRunningClub }
+    logo: { file: twin-cities-running-club.png, source: "https://twincitiesrunningclub.wildapricot.org/" }
+    visitors: welcome
+    visitorNote: The group runs are for members and prospective members.
+    source: https://twincitiesrunningclub.wildapricot.org/Group-Runs
+    lastChecked: 2026-12-30
+    sessions:
+      - day: thursday
+        time: "18:00"
+        tracks: [osm-relation-16118740]
+        season: { from: "05-15", to: "08-31" }
+        workout: Speed work
+        note: Late spring and summer only. There is no session if the school has an event. Bring water, because there is no fountain near the track.

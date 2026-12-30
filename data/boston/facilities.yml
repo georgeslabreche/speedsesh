@@ -1,0 +1,40 @@
+# Tracks in YMCAs, private clubs and other facilities. See docs/DATA-GUIDE.md before you edit this file.
+facilities:
+  - id: mit-johnson-track
+    name: MIT Johnson Athletic Center
+    lat: 42.35863
+    lon: -71.09657
+    size: unknown
+    setting: indoor
+    access: private
+    accessNote: MIT recreation facility. Ask about membership and guest access.
+    surface: Mondo rubber
+    lanes: 6
+    address: 120 Vassar Street, Cambridge
+    website: https://www.mitrecsports.com/visit/facilities-and-tours/
+    source: https://www.mitrecsports.com/visit/facilities-and-tours/
+
+  - id: reggie-lewis-center
+    name: Reggie Lewis Track and Athletic Center
+    lat: 42.33202
+    lon: -71.09284
+    size: unknown
+    setting: indoor
+    access: private
+    accessNote: The center hosts more than 90 track meets a year. Ask about membership and open hours.
+    address: 1350 Tremont Street, Boston
+    website: https://www.rcc.mass.edu/reggie-lewis/index.html
+    source: https://www.rcc.mass.edu/reggie-lewis/index.html
+
+  - id: track-at-new-balance
+    name: The TRACK at New Balance
+    lat: 42.35646
+    lon: -71.14466
+    size: full
+    setting: indoor
+    access: private
+    accessNote: This is an event venue. Ask about sessions that are open to the public.
+    length: 200 m
+    address: 91 Guest Street, Boston
+    website: https://www.thetrackatnewbalance.com/
+    source: https://www.thetrackatnewbalance.com/

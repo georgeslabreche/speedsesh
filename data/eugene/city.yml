@@ -7,3 +7,11 @@ zoom: 12
 # Start points for a visitor who does not share a location. Coordinates are approximate.
 areas:
   - { id: center, name: City center, lat: 44.0521, lon: -123.0868 }
+  - { id: downtown, name: Downtown, lat: 44.0500, lon: -123.0930 }
+  - { id: university, name: University of Oregon, lat: 44.0449, lon: -123.0726 }
+  - { id: fifth-street, name: 5th Street Market, lat: 44.0556, lon: -123.0880 }
+  - { id: whiteaker, name: Whiteaker, lat: 44.0580, lon: -123.1080 }
+  - { id: oakway, name: Oakway Center, lat: 44.0660, lon: -123.0760 }
+  - { id: south-eugene, name: South Eugene, lat: 44.0240, lon: -123.0830 }
+  - { id: springfield, name: Downtown Springfield, lat: 44.0462, lon: -123.0220 }
+  - { id: gateway, name: Gateway (Springfield), lat: 44.0850, lon: -123.0440 }

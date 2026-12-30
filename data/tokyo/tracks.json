@@ -1,0 +1,737 @@
+{
+ "tracks": [
+  {
+   "id": "osm-relation-10811179",
+   "name": "江戸川区陸上競技場",
+   "lat": 35.65517,
+   "lon": 139.85257,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/10811179"
+  },
+  {
+   "id": "osm-relation-10918253",
+   "name": "洗足学園",
+   "lat": 35.59591,
+   "lon": 139.61484,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/10918253",
+   "surface": "tartan"
+  },
+  {
+   "id": "osm-relation-12906184",
+   "name": "専修大学 生田キャンパス",
+   "lat": 35.61006,
+   "lon": 139.55174,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/12906184"
+  },
+  {
+   "id": "osm-relation-13019151",
+   "name": "Unnamed track",
+   "lat": 35.5474,
+   "lon": 139.70277,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/13019151"
+  },
+  {
+   "id": "osm-relation-14280630",
+   "name": "フクシ・エンタープライズ墨田フィールド（墨田区総合運動場）",
+   "lat": 35.73838,
+   "lon": 139.8166,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/14280630"
+  },
+  {
+   "id": "osm-relation-14873773",
+   "name": "豊島区立高南小学校",
+   "lat": 35.71627,
+   "lon": 139.71379,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "private",
+   "source": "https://www.openstreetmap.org/relation/14873773"
+  },
+  {
+   "id": "osm-relation-14873775",
+   "name": "豊島区立目白小学校",
+   "lat": 35.72062,
+   "lon": 139.71001,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "private",
+   "source": "https://www.openstreetmap.org/relation/14873775"
+  },
+  {
+   "id": "osm-relation-15433740",
+   "name": "陸上競技場",
+   "lat": 35.59422,
+   "lon": 139.75382,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/15433740"
+  },
+  {
+   "id": "osm-relation-15485156",
+   "name": "等々力緑地",
+   "lat": 35.58802,
+   "lon": 139.64906,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/15485156"
+  },
+  {
+   "id": "osm-relation-16112621",
+   "name": "港区立 白金の丘学園 白金の丘小学校 中学校",
+   "lat": 35.64384,
+   "lon": 139.7269,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/16112621"
+  },
+  {
+   "id": "osm-relation-16112627",
+   "name": "私立聖心女子学院中等科",
+   "lat": 35.64102,
+   "lon": 139.7258,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/16112627"
+  },
+  {
+   "id": "osm-relation-17285703",
+   "name": "多摩川六郷橋緑地",
+   "lat": 35.54488,
+   "lon": 139.73403,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/17285703"
+  },
+  {
+   "id": "osm-relation-17573365",
+   "name": "代々木公園陸上競技場",
+   "lat": 35.66703,
+   "lon": 139.69402,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/17573365"
+  },
+  {
+   "id": "osm-relation-17645532",
+   "name": "ブリオベッカ浦安競技場",
+   "lat": 35.62771,
+   "lon": 139.89235,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/17645532",
+   "surface": "tartan",
+   "lanes": 8
+  },
+  {
+   "id": "osm-relation-17903373",
+   "name": "陸上競技場",
+   "lat": 35.5518,
+   "lon": 139.64821,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/17903373"
+  },
+  {
+   "id": "osm-relation-18984146",
+   "name": "Qs-GARDEN",
+   "lat": 35.66271,
+   "lon": 139.59437,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/18984146"
+  },
+  {
+   "id": "osm-relation-19289735",
+   "name": "Unnamed track",
+   "lat": 35.66201,
+   "lon": 139.61638,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/19289735"
+  },
+  {
+   "id": "osm-relation-19570869",
+   "name": "墨田区立文花中学校",
+   "lat": 35.70998,
+   "lon": 139.82225,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/19570869"
+  },
+  {
+   "id": "osm-relation-19901286",
+   "name": "陸上競技場",
+   "lat": 35.82056,
+   "lon": 139.66582,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/19901286",
+   "lanes": 6
+  },
+  {
+   "id": "osm-relation-2067459",
+   "name": "東京体育館陸上競技場",
+   "lat": 35.67857,
+   "lon": 139.71209,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/2067459",
+   "surface": "tartan"
+  },
+  {
+   "id": "osm-relation-2068213",
+   "name": "Track near 夢の島緑道公園",
+   "lat": 35.64856,
+   "lon": 139.82361,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/2068213"
+  },
+  {
+   "id": "osm-relation-3058833",
+   "name": "東京都立 つばさ総合高等学校",
+   "lat": 35.54694,
+   "lon": 139.73826,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/3058833"
+  },
+  {
+   "id": "osm-relation-3069510",
+   "name": "青木町公園総合運動場",
+   "lat": 35.82216,
+   "lon": 139.71294,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/3069510"
+  },
+  {
+   "id": "osm-relation-3077595",
+   "name": "駒沢オリンピック公園総合運動場陸上競技場",
+   "lat": 35.62558,
+   "lon": 139.6636,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/3077595"
+  },
+  {
+   "id": "osm-relation-3417169",
+   "name": "赤塚公園",
+   "lat": 35.78453,
+   "lon": 139.65563,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/3417169"
+  },
+  {
+   "id": "osm-relation-4163249",
+   "name": "Track near 日本大学",
+   "lat": 35.6631,
+   "lon": 139.6316,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/4163249"
+  },
+  {
+   "id": "osm-relation-5410485",
+   "name": "井の頭恩賜公園（西園）",
+   "lat": 35.69719,
+   "lon": 139.57153,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/5410485"
+  },
+  {
+   "id": "osm-relation-7091851",
+   "name": "等々力緑地",
+   "lat": 35.5858,
+   "lon": 139.65268,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/7091851"
+  },
+  {
+   "id": "osm-relation-8031286",
+   "name": "済美山運動広場",
+   "lat": 35.68514,
+   "lon": 139.64803,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/8031286"
+  },
+  {
+   "id": "osm-relation-8111856",
+   "name": "武蔵野陸上競技場",
+   "lat": 35.71744,
+   "lon": 139.56832,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/8111856"
+  },
+  {
+   "id": "osm-relation-8255580",
+   "name": "Unnamed track",
+   "lat": 35.76694,
+   "lon": 139.6333,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/8255580"
+  },
+  {
+   "id": "osm-relation-9307390",
+   "name": "東京都立 志村学園",
+   "lat": 35.77638,
+   "lon": 139.67395,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/9307390"
+  },
+  {
+   "id": "osm-relation-9458775",
+   "name": "大蔵運動公園",
+   "lat": 35.62972,
+   "lon": 139.61107,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/9458775",
+   "lanes": 8
+  },
+  {
+   "id": "osm-relation-9767270",
+   "name": "日本女子体育大学",
+   "lat": 35.67669,
+   "lon": 139.58969,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/9767270"
+  },
+  {
+   "id": "osm-way-1042594275",
+   "name": "台東リバーサイド スポーツセンター",
+   "lat": 35.7182,
+   "lon": 139.80509,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1042594275"
+  },
+  {
+   "id": "osm-way-105819870",
+   "name": "朝霞中央公園",
+   "lat": 35.79175,
+   "lon": 139.5951,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/105819870"
+  },
+  {
+   "id": "osm-way-1076210967",
+   "name": "東洋大学京北中学高等学校",
+   "lat": 35.71843,
+   "lon": 139.74869,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1076210967"
+  },
+  {
+   "id": "osm-way-1176604030",
+   "name": "Unnamed track",
+   "lat": 35.55155,
+   "lon": 139.69995,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1176604030"
+  },
+  {
+   "id": "osm-way-1176604032",
+   "name": "Unnamed track",
+   "lat": 35.55022,
+   "lon": 139.70139,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1176604032"
+  },
+  {
+   "id": "osm-way-1262181537",
+   "name": "葛飾区立 金町小学校",
+   "lat": 35.76654,
+   "lon": 139.87816,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1262181537"
+  },
+  {
+   "id": "osm-way-1265941563",
+   "name": "川崎市立川崎高等学校",
+   "lat": 35.52686,
+   "lon": 139.71504,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1265941563"
+  },
+  {
+   "id": "osm-way-1274325174",
+   "name": "富士見公園",
+   "lat": 35.53006,
+   "lon": 139.712,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1274325174"
+  },
+  {
+   "id": "osm-way-128423123",
+   "name": "国府台公園",
+   "lat": 35.74369,
+   "lon": 139.90837,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/128423123"
+  },
+  {
+   "id": "osm-way-1312372025",
+   "name": "江戸川区水辺のスポーツガーデン",
+   "lat": 35.69177,
+   "lon": 139.91323,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1312372025"
+  },
+  {
+   "id": "osm-way-1325631324",
+   "name": "ブリリアランニングスタジアム",
+   "lat": 35.6404,
+   "lon": 139.787,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1325631324"
+  },
+  {
+   "id": "osm-way-1346873900",
+   "name": "味の素ナショナルトレーニングセンター 陸上競技場",
+   "lat": 35.77124,
+   "lon": 139.70984,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1346873900",
+   "lanes": 6
+  },
+  {
+   "id": "osm-way-1363777187",
+   "name": "東海大学付属浦安高等学校",
+   "lat": 35.64475,
+   "lon": 139.89302,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1363777187"
+  },
+  {
+   "id": "osm-way-138507936",
+   "name": "都立夢の島公園",
+   "lat": 35.6495,
+   "lon": 139.82657,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/138507936",
+   "lit": true
+  },
+  {
+   "id": "osm-way-1466169135",
+   "name": "第一グラウンド",
+   "lat": 35.66171,
+   "lon": 139.68607,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1466169135",
+   "lanes": 7
+  },
+  {
+   "id": "osm-way-150587442",
+   "name": "Unnamed track",
+   "lat": 35.8237,
+   "lon": 139.63328,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/150587442"
+  },
+  {
+   "id": "osm-way-150791777",
+   "name": "Unnamed track",
+   "lat": 35.79809,
+   "lon": 139.67136,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/150791777"
+  },
+  {
+   "id": "osm-way-1550053852",
+   "name": "中野区立 平和の森公園",
+   "lat": 35.71595,
+   "lon": 139.66179,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1550053852"
+  },
+  {
+   "id": "osm-way-1589570425",
+   "name": "Track near 川口市立原町小学校",
+   "lat": 35.79875,
+   "lon": 139.70284,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1589570425"
+  },
+  {
+   "id": "osm-way-182680209",
+   "name": "学校法人成蹊学園",
+   "lat": 35.71445,
+   "lon": 139.57621,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/182680209",
+   "surface": "sand"
+  },
+  {
+   "id": "osm-way-182798181",
+   "name": "学校法人成蹊学園",
+   "lat": 35.71465,
+   "lon": 139.57415,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/182798181",
+   "surface": "paved"
+  },
+  {
+   "id": "osm-way-186908339",
+   "name": "武蔵野大学",
+   "lat": 35.71701,
+   "lon": 139.54709,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/186908339"
+  },
+  {
+   "id": "osm-way-207553129",
+   "name": "昭和女子大学",
+   "lat": 35.64387,
+   "lon": 139.67522,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/207553129"
+  },
+  {
+   "id": "osm-way-210033070",
+   "name": "Track near いちょう公園",
+   "lat": 35.74569,
+   "lon": 139.65401,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/210033070"
+  },
+  {
+   "id": "osm-way-234874369",
+   "name": "大泉中央公園",
+   "lat": 35.77565,
+   "lon": 139.59875,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/234874369"
+  },
+  {
+   "id": "osm-way-244416132",
+   "name": "日本大学高等学校; 日本大学中学校",
+   "lat": 35.54514,
+   "lon": 139.64636,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/244416132"
+  },
+  {
+   "id": "osm-way-256336551",
+   "name": "川崎競輪場",
+   "lat": 35.52838,
+   "lon": 139.71077,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/256336551"
+  },
+  {
+   "id": "osm-way-296117163",
+   "name": "Unnamed track",
+   "lat": 35.73252,
+   "lon": 139.89607,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/296117163"
+  },
+  {
+   "id": "osm-way-296471821",
+   "name": "荒川・砂町水辺公園",
+   "lat": 35.66318,
+   "lon": 139.84303,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/296471821"
+  },
+  {
+   "id": "osm-way-332873954",
+   "name": "Unnamed track",
+   "lat": 35.80063,
+   "lon": 139.76903,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/332873954",
+   "lanes": 8
+  },
+  {
+   "id": "osm-way-385252550",
+   "name": "目黒区立第十一中学校",
+   "lat": 35.60796,
+   "lon": 139.6799,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/385252550"
+  },
+  {
+   "id": "osm-way-632670701",
+   "name": "駒沢大学 玉川校舎",
+   "lat": 35.6184,
+   "lon": 139.60723,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/632670701"
+  },
+  {
+   "id": "osm-way-689180015",
+   "name": "Track near 城北中央公園",
+   "lat": 35.75565,
+   "lon": 139.67288,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/689180015"
+  },
+  {
+   "id": "osm-way-95936011",
+   "name": "港区立 赤坂小学校",
+   "lat": 35.66921,
+   "lon": 139.73135,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/95936011",
+   "lit": true
+  },
+  {
+   "id": "osm-way-968068069",
+   "name": "Track near 横浜市立上末吉小学校",
+   "lat": 35.53283,
+   "lon": 139.6623,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/968068069"
+  },
+  {
+   "id": "osm-way-989278168",
+   "name": "大田区立大森第十中学校",
+   "lat": 35.58464,
+   "lon": 139.70051,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/989278168"
+  },
+  {
+   "id": "osm-way-989278170",
+   "name": "大田区立 雪谷中学校",
+   "lat": 35.59031,
+   "lon": 139.68927,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/989278170"
+  },
+  {
+   "id": "osm-way-990641083",
+   "name": "しながわ中央公園",
+   "lat": 35.60959,
+   "lon": 139.72838,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/990641083"
+  }
+ ]
+}

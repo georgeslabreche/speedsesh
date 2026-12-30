@@ -1,0 +1,19 @@
+name: Tokyo
+region: Asia
+timezone: Asia/Tokyo
+center: { lat: 35.6812, lon: 139.73 }
+radiusKm: 18
+zoom: 11
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: tokyo-station, name: Tokyo Station, lat: 35.6812, lon: 139.7671 }
+  - { id: shinjuku, name: Shinjuku, lat: 35.6896, lon: 139.7006 }
+  - { id: shibuya, name: Shibuya, lat: 35.658, lon: 139.7016 }
+  - { id: asakusa, name: Asakusa, lat: 35.7119, lon: 139.7967 }
+  - { id: ueno, name: Ueno, lat: 35.7138, lon: 139.777 }
+  - { id: ginza, name: Ginza, lat: 35.6717, lon: 139.765 }
+  - { id: roppongi, name: Roppongi, lat: 35.6628, lon: 139.7315 }
+  - { id: ikebukuro, name: Ikebukuro, lat: 35.7295, lon: 139.7109 }
+  - { id: shinagawa, name: Shinagawa, lat: 35.6285, lon: 139.7388 }
+  - { id: toyosu, name: Toyosu, lat: 35.655, lon: 139.796 }
+  - { id: haneda-airport, name: Haneda Airport, lat: 35.5494, lon: 139.7798 }

@@ -1,2 +1,77 @@
 # Track run groups. See docs/DATA-GUIDE.md before you edit this file.
-groups: []
+groups:
+  - id: phanos
+    name: Phanos
+    website: https://www.phanos.amsterdam/
+    social:
+      instagram: https://www.instagram.com/phanosamsterdam/
+      facebook: https://www.facebook.com/Phanos.amsterdam/
+    visitors: welcome
+    visitorNote: New athletes can train three times for free. Fill in the form on the website to plan the first session.
+    source: https://www.phanos.amsterdam/wegatletiek/
+    lastChecked: 2026-12-30
+    sessions:
+      - day: monday
+        time: "18:30"
+        tracks: [osm-relation-1717342]
+        workout: Training for 5 km to the marathon
+        note: This group is for beginners and advanced runners. In summer it often runs in the Amsterdamse Bos.
+      - day: tuesday
+        time: "19:15"
+        tracks: [osm-relation-1717342]
+        workout: Training for 10 km to the marathon
+        note: "The guideline for 10 km is under 42 minutes for men. During stadium events the club uses the track of ASV Arsenal at IJsbaanpad 50."
+      - day: wednesday
+        time: "18:30"
+        tracks: [osm-relation-1717342]
+        workout: Training for 5 km to the marathon
+        note: This group is for beginners and advanced runners. In summer it often runs in the Amsterdamse Bos.
+      - day: thursday
+        time: "19:15"
+        tracks: [osm-relation-1717342]
+        season: { from: "10-05", to: "04-25" }
+        workout: Training for 10 km to the marathon
+        note: From the end of April to the start of October this session is in the Amsterdamse Bos.
+
+  - id: av23
+    name: "AV'23"
+    website: https://www.av23.nl/
+    logo: { file: av23.png, source: "https://www.av23.nl/" }
+    visitors: welcome
+    visitorNote: You can join two trial sessions. You do not have to sign up. Arrive 5 to 10 minutes early and speak to the trainer.
+    source: https://www.av23.nl/hardlopen-baan-en-weg/
+    lastChecked: 2026-12-30
+    sessions:
+      - { day: monday, time: "19:30", tracks: [osm-relation-2413490], workout: Training for competitive runners, note: Meet on the far side of the track. }
+      - day: tuesday
+        time: "19:30"
+        tracks: [osm-relation-2413490]
+        workout: Training for recreational runners
+        note: You must be able to run for 30 minutes at an easy pace. The group sometimes runs on the road or in the park.
+      - { day: tuesday, time: "20:00", tracks: [osm-relation-2413490], workout: Training for competitive runners, note: Meet on the far side of the track. }
+      - { day: thursday, time: "19:00", tracks: [osm-relation-2413490], workout: Training for competitive runners, note: Meet on the far side of the track. }
+      - day: saturday
+        time: "09:00"
+        tracks: [osm-relation-2413490]
+        workout: Training for recreational runners
+        note: You must be able to run for 30 minutes at an easy pace. The group sometimes runs on the road or in the park.
+
+  - id: aac-amsterdam
+    name: AAC Amsterdam
+    website: https://www.aacamsterdam.nl/
+    social:
+      instagram: https://www.instagram.com/aacamsterdam/
+      facebook: https://www.facebook.com/aacamsterdam
+    logo: { file: aac-amsterdam.png, source: "https://www.aacamsterdam.nl/" }
+    visitors: welcome
+    visitorNote: You can train for two weeks with no commitment. Fill in the trial form on the website first.
+    source: https://www.aacamsterdam.nl/hardlopen
+    lastChecked: 2026-12-30
+    sessions:
+      - { day: monday, time: "19:00", tracks: [osm-relation-2144266], workout: General running training on the track }
+      - { day: wednesday, time: "19:00", tracks: [osm-relation-2144266], workout: General running training on the track }
+      - day: thursday
+        time: "19:00"
+        tracks: [osm-relation-2144266]
+        workout: Running training for faster athletes
+        note: The guideline for men is under 40 minutes for 10 km.

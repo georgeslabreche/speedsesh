@@ -7,3 +7,11 @@ zoom: 12
 # Start points for a visitor who does not share a location. Coordinates are approximate.
 areas:
   - { id: center, name: City center, lat: 35.0456, lon: -85.3097 }
+  - { id: northshore, name: NorthShore, lat: 35.0620, lon: -85.3070 }
+  - { id: southside, name: Southside, lat: 35.0340, lon: -85.3060 }
+  - { id: st-elmo, name: St. Elmo, lat: 35.0060, lon: -85.3290 }
+  - { id: highland-park, name: Highland Park, lat: 35.0320, lon: -85.2780 }
+  - { id: red-bank, name: Red Bank, lat: 35.1120, lon: -85.2940 }
+  - { id: brainerd, name: Brainerd, lat: 35.0200, lon: -85.2400 }
+  - { id: east-ridge, name: East Ridge, lat: 34.9900, lon: -85.2290 }
+  - { id: cha-airport, name: Chattanooga Airport (CHA), lat: 35.0353, lon: -85.2038 }

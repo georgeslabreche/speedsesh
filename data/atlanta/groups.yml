@@ -1,2 +1,20 @@
 # Track run groups. See docs/DATA-GUIDE.md before you edit this file.
-groups: []
+groups:
+  - id: atlanta-track-club-open-team
+    name: Atlanta Track Club Open Team
+    website: https://www.atlantatrackclub.org/open-team
+    social:
+      instagram: https://www.instagram.com/atlantatrackclub/
+      facebook: https://www.facebook.com/AtlantaTrackClub
+      x: https://x.com/ATLtrackclub
+    logo: { file: atlanta-track-club-open-team.png, source: "https://www.atlantatrackclub.org/open-team" }
+    visitors: members
+    visitorNote: The team is for Atlanta Track Club members aged 19 to 39. Speak with a team captain before you join.
+    source: https://www.atlantatrackclub.org/open-team
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "06:00"
+        tracks: [osm-relation-10354691]
+        workout: Intervals and tempo runs
+        note: The session is from 6:00 to 8:00 AM. There is usually a 5K and 10K workout and a half marathon and marathon workout.

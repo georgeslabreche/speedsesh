@@ -1,0 +1,15 @@
+name: Nagoya
+region: Asia
+timezone: Asia/Tokyo
+center: { lat: 35.16, lon: 136.92 }
+radiusKm: 15
+zoom: 12
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: nagoya-station, name: Nagoya Station, lat: 35.1709, lon: 136.8815 }
+  - { id: sakae, name: Sakae, lat: 35.17, lon: 136.908 }
+  - { id: kanayama, name: Kanayama, lat: 35.143, lon: 136.901 }
+  - { id: osu, name: Osu, lat: 35.159, lon: 136.902 }
+  - { id: nagoya-castle, name: Nagoya Castle, lat: 35.185, lon: 136.899 }
+  - { id: mizuho, name: Mizuho, lat: 35.123, lon: 136.942 }
+  - { id: chikusa, name: Chikusa, lat: 35.17, lon: 136.931 }

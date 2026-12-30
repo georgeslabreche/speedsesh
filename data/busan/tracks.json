@@ -1,0 +1,144 @@
+{
+ "tracks": [
+  {
+   "id": "osm-relation-16088261",
+   "name": "구덕운동장",
+   "lat": 35.11649,
+   "lon": 129.01451,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/16088261"
+  },
+  {
+   "id": "osm-way-1114984178",
+   "name": "부경대학교 대연캠퍼스",
+   "lat": 35.13284,
+   "lon": 129.10627,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1114984178"
+  },
+  {
+   "id": "osm-way-1299986431",
+   "name": "Unnamed track",
+   "lat": 35.0961,
+   "lon": 129.10262,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1299986431"
+  },
+  {
+   "id": "osm-way-1299986437",
+   "name": "Unnamed track",
+   "lat": 35.09793,
+   "lon": 129.10308,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1299986437"
+  },
+  {
+   "id": "osm-way-308833340",
+   "name": "Unnamed track",
+   "lat": 35.21187,
+   "lon": 128.95514,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/308833340"
+  },
+  {
+   "id": "osm-way-398697573",
+   "name": "강서체육공원",
+   "lat": 35.20822,
+   "lon": 128.9722,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/398697573"
+  },
+  {
+   "id": "osm-way-415939905",
+   "name": "Unnamed track",
+   "lat": 35.17011,
+   "lon": 128.97408,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/415939905"
+  },
+  {
+   "id": "osm-way-471355663",
+   "name": "Unnamed track",
+   "lat": 35.19062,
+   "lon": 128.97823,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/471355663"
+  },
+  {
+   "id": "osm-way-471705286",
+   "name": "운동장",
+   "lat": 35.18321,
+   "lon": 128.99904,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/471705286"
+  },
+  {
+   "id": "osm-way-478011615",
+   "name": "Unnamed track",
+   "lat": 35.21236,
+   "lon": 128.98995,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/478011615"
+  },
+  {
+   "id": "osm-way-506012322",
+   "name": "Unnamed track",
+   "lat": 35.18957,
+   "lon": 129.0557,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/506012322"
+  },
+  {
+   "id": "osm-way-628820610",
+   "name": "Unnamed track",
+   "lat": 35.29034,
+   "lon": 129.1052,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/628820610"
+  },
+  {
+   "id": "osm-way-667857625",
+   "name": "부산과학기술대학교",
+   "lat": 35.19516,
+   "lon": 129.00435,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/667857625"
+  },
+  {
+   "id": "osm-way-856786649",
+   "name": "동천고등학교",
+   "lat": 35.14436,
+   "lon": 129.08749,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/856786649"
+  }
+ ]
+}

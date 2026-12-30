@@ -1,0 +1,15 @@
+name: Casablanca
+region: Africa
+timezone: Africa/Casablanca
+center: { lat: 33.5731, lon: -7.62 }
+radiusKm: 15
+zoom: 12
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: centre-ville, name: Centre-ville, lat: 33.593, lon: -7.618 }
+  - { id: maarif, name: Maârif, lat: 33.579, lon: -7.635 }
+  - { id: gauthier, name: Gauthier, lat: 33.589, lon: -7.63 }
+  - { id: anfa, name: Anfa, lat: 33.593, lon: -7.665 }
+  - { id: ain-diab, name: Aïn Diab, lat: 33.592, lon: -7.688 }
+  - { id: bourgogne, name: Bourgogne, lat: 33.602, lon: -7.643 }
+  - { id: sidi-maarouf, name: Sidi Maârouf, lat: 33.525, lon: -7.64 }

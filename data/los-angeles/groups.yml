@@ -1,2 +1,90 @@
 # Track run groups. See docs/DATA-GUIDE.md before you edit this file.
-groups: []
+groups:
+  - id: track-club-la
+    name: Track Club LA
+    website: https://www.trackclubla.org/
+    social:
+      instagram: https://www.instagram.com/trackclubla/
+      facebook: https://www.facebook.com/groups/13059814765/
+    logo: { file: track-club-la.png, source: "https://www.trackclubla.org/" }
+    visitors: welcome
+    visitorNote: The club invites newcomers to come to a few workouts before they join. There is a separate workout for beginners.
+    source: https://www.trackclubla.org/
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "18:30"
+        tracks: [osm-relation-15601794]
+        workout: Coached intervals of about 3 miles
+        note: The warm-up starts at about 6:00 PM. The club posts each workout on its website.
+
+  - id: venice-run-club
+    name: Venice Run Club
+    website: https://venicerunclub.co/
+    social: { instagram: https://www.instagram.com/venicerunclub/ }
+    logo: { file: venice-run-club.png, source: "https://venicerunclub.co/", background: "#1b1b1f" }
+    visitors: welcome
+    visitorNote: Sign-up is open to everyone but is limited to 80 runners. It opens on the website each Sunday at 7:00 PM.
+    cost: Free
+    source: https://venicerunclub.co/products/track-tuesday-sign-up-oct-10-2023
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "19:30"
+        tracks: [osm-relation-7843593]
+        workout: Track workout of one hour
+        note: The track is at Culver City High School. You must sign up before you go.
+
+  - id: la-running-club
+    name: LA Running Club
+    website: https://www.larunningclub.com/
+    social:
+      instagram: https://www.instagram.com/larunningclub/
+      facebook: https://www.facebook.com/larunningclub
+    logo: { file: la-running-club.png, source: "https://www.larunningclub.com/" }
+    visitors: welcome
+    visitorNote: All paces are welcome. The club says that membership is not required for its activities. The limit is 50 people, first come, first served.
+    source: https://www.larunningclub.com/
+    lastChecked: 2026-12-30
+    sessions:
+      - day: wednesday
+        time: "19:00"
+        tracks: [osm-relation-7954246]
+        workout: Coached threshold workout
+        note: Other pages of the club still show 6:30 PM or Lincoln Middle School. Confirm the time and place with the club before you go.
+
+  - id: la-frontrunners
+    name: Los Angeles Frontrunners
+    website: https://www.lafrontrunners.com/
+    social:
+      instagram: https://www.instagram.com/losangelesfrontrunners/
+      facebook: https://www.facebook.com/groups/25906979404
+    logo: { file: la-frontrunners.png, source: "https://www.lafrontrunners.com/" }
+    visitors: welcome
+    visitorNote: All levels are welcome, and walkers can use the track too. New people can try one or two workouts before they buy a membership.
+    source: https://www.lafrontrunners.com/flyerstrack
+    lastChecked: 2026-12-30
+    sessions:
+      - day: thursday
+        time: "18:30"
+        tracks: [osm-relation-7633531]
+        starts: "2027-01-07"
+        workout: Coached track workout
+        note: Sessions at Occidental College start again on January 7, 2027. The club can move to a different track during college breaks, so check its website.
+
+  - id: silver-lake-track-club
+    name: Silver Lake Track Club
+    website: https://www.silverlaketrackclub.com/
+    social: { instagram: https://www.instagram.com/silverlaketrackclub/ }
+    logo: { file: silver-lake-track-club.png, source: "https://www.silverlaketrackclub.com/" }
+    visitors: welcome
+    visitorNote: All abilities and experience levels are welcome. You do not need to sign up.
+    cost: Free
+    source: https://www.silverlaketrackclub.com/run-schedule
+    lastChecked: 2026-12-30
+    sessions:
+      - day: thursday
+        time: "19:30"
+        tracks: [osm-relation-7663358]
+        workout: "Tempo and interval work for all paces, and an advanced group for 5K to marathon"
+        note: The place is Memorial Field in Burbank, next to John Burroughs High School.

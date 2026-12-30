@@ -1,2 +1,17 @@
 # Track run groups. See docs/DATA-GUIDE.md before you edit this file.
-groups: []
+groups:
+  - id: oak-city-run-club
+    name: Oak City Run Club
+    website: https://oakcityrunclub.com/
+    social: { instagram: https://www.instagram.com/oakcityrunclub/ }
+    logo: { file: oak-city-run-club.png, source: "https://oakcityrunclub.com/" }
+    visitors: welcome
+    visitorNote: No experience is necessary. The club has no tryout and no pace test.
+    source: https://oakcityrunclub.com/
+    lastChecked: 2026-12-30
+    sessions:
+      - day: wednesday
+        time: "18:30"
+        tracks: [osm-relation-6415968]
+        workout: Intervals at your own effort
+        note: Only on the first and third Wednesday of each month. The club posts last-minute changes in its GroupMe chat.

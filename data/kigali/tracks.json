@@ -1,0 +1,14 @@
+{
+ "tracks": [
+  {
+   "id": "osm-relation-20296482",
+   "name": "Track near Amahoro National Stadium",
+   "lat": -1.95522,
+   "lon": 30.1161,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/20296482"
+  }
+ ]
+}

@@ -1,0 +1,213 @@
+{
+ "tracks": [
+  {
+   "id": "osm-relation-11114486",
+   "name": "服部緑地陸上競技場",
+   "lat": 34.77919,
+   "lon": 135.48474,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/11114486"
+  },
+  {
+   "id": "osm-relation-11114487",
+   "name": "吹田市立総合運動場",
+   "lat": 34.77985,
+   "lon": 135.52257,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/11114487"
+  },
+  {
+   "id": "osm-relation-11114488",
+   "name": "千里山中央グラウンド",
+   "lat": 34.77508,
+   "lon": 135.51394,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/11114488"
+  },
+  {
+   "id": "osm-relation-11146335",
+   "name": "金岡公園陸上競技場",
+   "lat": 34.5705,
+   "lon": 135.50754,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/11146335",
+   "surface": "tartan"
+  },
+  {
+   "id": "osm-relation-13374485",
+   "name": "大阪経済大学 摂津キャンパス",
+   "lat": 34.76317,
+   "lon": 135.55123,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/13374485"
+  },
+  {
+   "id": "osm-relation-13460550",
+   "name": "多目的球技広場",
+   "lat": 34.66733,
+   "lon": 135.62897,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/13460550"
+  },
+  {
+   "id": "osm-relation-7828401",
+   "name": "ヤンマーフィールド長居",
+   "lat": 34.6113,
+   "lon": 135.51868,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/7828401",
+   "surface": "clay",
+   "lanes": 9
+  },
+  {
+   "id": "osm-relation-7840247",
+   "name": "ヤンマースタジアム長居",
+   "lat": 34.61409,
+   "lon": 135.5186,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/7840247",
+   "surface": "clay"
+  },
+  {
+   "id": "osm-relation-9730849",
+   "name": "大阪公立大学 杉本キャンパス",
+   "lat": 34.5885,
+   "lon": 135.50354,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/9730849"
+  },
+  {
+   "id": "osm-way-1050729119",
+   "name": "健都レールサイド公園",
+   "lat": 34.77233,
+   "lon": 135.53267,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1050729119"
+  },
+  {
+   "id": "osm-way-1157294124",
+   "name": "大阪学院大学",
+   "lat": 34.77041,
+   "lon": 135.5404,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1157294124"
+  },
+  {
+   "id": "osm-way-330738455",
+   "name": "Track near 東淡路南公園",
+   "lat": 34.73505,
+   "lon": 135.5172,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/330738455",
+   "surface": "asphalt"
+  },
+  {
+   "id": "osm-way-330738456",
+   "name": "Track near 東淡路南公園",
+   "lat": 34.7356,
+   "lon": 135.51668,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/330738456",
+   "surface": "asphalt"
+  },
+  {
+   "id": "osm-way-548490660",
+   "name": "ヤンマーフィールド長居",
+   "lat": 34.61123,
+   "lon": 135.51949,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/548490660",
+   "surface": "clay"
+  },
+  {
+   "id": "osm-way-645903480",
+   "name": "Unnamed track",
+   "lat": 34.70115,
+   "lon": 135.36555,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/645903480"
+  },
+  {
+   "id": "osm-way-722434331",
+   "name": "Track near 大阪市立今市中学校",
+   "lat": 34.73351,
+   "lon": 135.54872,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/722434331"
+  },
+  {
+   "id": "osm-way-749801072",
+   "name": "武庫川女子大付属中学校・高等学校",
+   "lat": 34.71168,
+   "lon": 135.36422,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/749801072"
+  },
+  {
+   "id": "osm-way-94120114",
+   "name": "ベイコム陸上競技場",
+   "lat": 34.73037,
+   "lon": 135.42192,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/94120114",
+   "surface": "tartan",
+   "lit": true
+  },
+  {
+   "id": "osm-way-996165996",
+   "name": "Unnamed track",
+   "lat": 34.75917,
+   "lon": 135.54087,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/996165996"
+  },
+  {
+   "id": "osm-way-996165998",
+   "name": "Unnamed track",
+   "lat": 34.75943,
+   "lon": 135.54092,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/996165998"
+  }
+ ]
+}

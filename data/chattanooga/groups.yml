@@ -1,2 +1,33 @@
 # Track run groups. See docs/DATA-GUIDE.md before you edit this file.
-groups: []
+groups:
+  - id: front-runner-athletics
+    name: Front Runner Athletics
+    website: https://frontrunnerathletics.com/content/homepage
+    logo: { file: front-runner-athletics.png, source: "https://frontrunnerathletics.com/content/homepage" }
+    visitors: welcome
+    visitorNote: The workout is open to everyone. All ability levels are welcome.
+    cost: Free
+    source: https://frontrunnerathletics.com/content/homepage
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "17:30"
+        tracks: [hixson-high-school]
+        workout: Group track workout
+        note: In June 2026 a local calendar listed this workout at Red Bank High School. The store now states Hixson High School. Confirm the place with the store.
+
+  - id: chattanooga-triathlon-club
+    name: Chattanooga Triathlon Club
+    website: https://www.chatttri.com/
+    social: { facebook: https://www.facebook.com/groups/ChattTriClubTraining }
+    logo: { file: chattanooga-triathlon-club.png, source: "https://www.chatttri.com/" }
+    visitors: unknown
+    visitorNote: All paces are welcome. The club does not state if visitors can join.
+    source: https://www.chatttri.com/
+    lastChecked: 2026-12-30
+    sessions:
+      - day: wednesday
+        time: "17:30"
+        tracks: [osm-relation-1082698]
+        workout: Speed workout
+        note: The session is from 5:30 to 6:30 PM, rain or shine. If a school activity uses the track, meet in the back parking lot of Red Bank Middle School.

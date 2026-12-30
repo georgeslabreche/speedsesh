@@ -1,2 +1,98 @@
 # Track run groups. See docs/DATA-GUIDE.md before you edit this file.
-groups: []
+groups:
+  - id: northeast-track-club
+    name: Northeast Track Club
+    website: https://www.netrackclub.com/
+    social: { instagram: https://www.instagram.com/ne_trackclub/ }
+    logo: { file: northeast-track-club.png, source: "https://www.netrackclub.com/" }
+    visitors: welcome
+    visitorNote: All paces are welcome. The club says "To join, just show up!"
+    cost: Free
+    source: https://www.netrackclub.com/run-calendar
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "19:00"
+        tracks: [osm-relation-3147200]
+        workout: Speed or track intervals of 4 to 6 miles
+        note: The club posts the details of each week on its home page.
+
+  - id: dc-road-runners
+    name: DC Road Runners
+    website: https://dcroadrunners.org/
+    social:
+      instagram: https://www.instagram.com/dcroadrunners/
+      facebook: https://www.facebook.com/DCRoadRunners
+      x: https://x.com/dcroadrunners
+    logo: { file: dc-road-runners.png, source: "https://dcroadrunners.org/" }
+    visitors: welcome
+    visitorNote: The workouts are open to all ability levels, and beginners are welcome. The club recommends about 20 miles a week before you start.
+    source: https://dcroadrunners.org/weekly-runs/wednesday-night-track-workout/
+    lastChecked: 2026-12-30
+    sessions:
+      - day: wednesday
+        time: "19:00"
+        tracks: [osm-relation-3143069]
+        workout: Coached stamina or interval workout
+        note: Warm up before 7 PM. The workout starts at 7:15 PM. Meet near the concession stand at the northwest corner of the track.
+      - day: thursday
+        time: "06:00"
+        tracks: [osm-relation-3148998]
+        workout: Coached stamina or interval workout
+        note: The track is at Yorktown High School. Most runners arrive at 5:40 AM to warm up.
+
+  - id: pacers-running
+    name: Pacers Running
+    website: https://runpacers.com/
+    social:
+      instagram: https://www.instagram.com/runpacers/
+      facebook: https://www.facebook.com/runpacers
+    logo: { file: pacers-running.png, source: "https://runpacers.com/" }
+    visitors: welcome
+    visitorNote: The store says that its social runs are for every runner, from new runners to experienced marathon runners.
+    cost: Free
+    source: https://runpacers.com/pages/social-runs-1
+    lastChecked: 2026-12-30
+    sessions:
+      - day: thursday
+        time: "18:30"
+        tracks: [osm-relation-8631523]
+        workout: Track workout
+        note: The track is at the Benjamin Banneker Recreation Center.
+
+  - id: dc-triathlon-club
+    name: DC Triathlon Club
+    website: https://www.dctriclub.org/
+    social:
+      instagram: https://www.instagram.com/dctriclub/
+      facebook: https://www.facebook.com/dctriclub
+      x: https://x.com/dctriclub
+    logo: { file: dc-triathlon-club.png, source: "https://www.dctriclub.org/" }
+    visitors: unknown
+    visitorNote: All levels are welcome. The page does not say if you must be a member.
+    source: https://www.dctriclub.org/event/tuesday-nova-track-workouts/2027-01-05/
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "18:15"
+        tracks: [osm-relation-3143069]
+        workout: Coached track workout
+        note: The coach can change the plan because of the weather. Check the club calendar before you go.
+
+  - id: light-horse-track-club
+    name: Light Horse Track Club
+    website: https://lighthorsetrackclub.org/
+    social:
+      instagram: https://www.instagram.com/lighthorsetrackclub/
+      facebook: https://www.facebook.com/lighthorsetrackclub
+    logo: { file: light-horse-track-club.png, source: "https://lighthorsetrackclub.org/" }
+    visitors: unknown
+    visitorNote: The club welcomes dedicated runners of all abilities. It does not mention visitors. It asks runners to register for the workout on Heylo.
+    source: https://lighthorsetrackclub.org/run-with-us/
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "06:30"
+        tracks: [osm-relation-2835648]
+        workout: Individual track workouts
+        note: The warm-up starts at about 6 AM. The times are approximate. Check the Heylo calendar before you go.

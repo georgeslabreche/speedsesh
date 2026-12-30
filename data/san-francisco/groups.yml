@@ -1,2 +1,91 @@
 # Track run groups. See docs/DATA-GUIDE.md before you edit this file.
-groups: []
+groups:
+  - id: marina-run-club
+    name: Marina Run Club
+    website: https://www.marinarunclub.com/
+    social: { instagram: https://www.instagram.com/marinarunclub_sf/ }
+    logo: { file: marina-run-club.png, source: "https://www.marinarunclub.com/", background: "#1b1b1f" }
+    visitors: welcome
+    visitorNote: Every pace is welcome. You do not need a membership to try a run.
+    cost: Free to try. Membership is $35 a month or $270 a year.
+    source: https://www.marinarunclub.com/
+    lastChecked: 2026-12-30
+    sessions:
+      - day: monday
+        time: "18:00"
+        tracks: [osm-relation-7001625]
+        workout: Track night
+        note: The club posts holiday and weather changes on Instagram. The workout is in the member portal.
+
+  - id: unseen-run-club
+    name: Unseen Run Club
+    website: https://www.strava.com/clubs/unseenrc
+    visitors: welcome
+    visitorNote: The club says that it welcomes "all paces, all bodies, and all stories."
+    source: https://www.strava.com/clubs/unseenrc
+    lastChecked: 2026-12-30
+    sessions:
+      - { day: monday, time: "18:30", tracks: [osm-relation-7001625], workout: Track workout }
+
+  - id: sf-road-runners-club
+    name: San Francisco Road Runners Club
+    website: https://www.sfrrc.org/
+    social:
+      instagram: https://www.instagram.com/sfrrc/
+      facebook: https://www.facebook.com/sfrrc/
+    logo: { file: sf-road-runners-club.png, source: "https://www.sfrrc.org/" }
+    visitors: welcome
+    visitorNote: All paces are welcome. If you are not a member, complete the online waiver of the club before you go.
+    cost: Membership is $15 a month or $140 a year. The website does not state a visitor fee.
+    source: https://www.sfrrc.org/tuesday
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "06:30"
+        tracks: [osm-relation-7001625]
+        starts: "2027-01-08"
+        workout: Coached track workout with drills
+        note: Meet at the southwest corner of the track. The club has a winter break until January 8, 2027.
+      - day: tuesday
+        time: "18:30"
+        tracks: [osm-relation-7001625]
+        starts: "2027-01-08"
+        workout: Coached track workout with drills
+        note: The club has a winter break until January 8, 2027.
+
+  - id: sf-tri-club
+    name: San Francisco Triathlon Club
+    website: https://sftriclub.org/
+    social:
+      instagram: https://www.instagram.com/sftriclub/
+      facebook: https://www.facebook.com/sftriclub
+    logo: { file: sf-tri-club.png, source: "https://sftriclub.org/", background: "#1b1b1f" }
+    visitors: welcome
+    visitorNote: Guests can join one track workout. Set up a trial account and register before you go.
+    cost: The trial workout is free. Later workouts are included with membership.
+    source: https://sftriclub.org/trial-workout/
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "18:45"
+        tracks: [osm-relation-7001625]
+        season: { from: "01-25", to: "11-25" }
+        workout: Coached intervals
+        note: The season is from late January to late November. The club can move to a different place if the stadium is not available.
+
+  - id: golden-gate-running-club
+    name: Golden Gate Running Club
+    website: https://www.goldengaterunningclub.org/
+    social: { instagram: https://www.instagram.com/goldengaterunningclub/ }
+    logo: { file: golden-gate-running-club.png, source: "https://www.goldengaterunningclub.org/" }
+    visitors: welcome
+    visitorNote: All levels are welcome. You can come to 3 runs before you become a member.
+    cost: "Free for the first 3 runs. Membership is $60 a year, or $30 for students, plus a $3.90 fee."
+    source: https://www.goldengaterunningclub.org/weekly-runs
+    lastChecked: 2026-12-30
+    sessions:
+      - day: wednesday
+        time: "18:15"
+        tracks: [osm-relation-7001625]
+        workout: Structured speed workout
+        note: Meet on the south side of the track by the bleachers.

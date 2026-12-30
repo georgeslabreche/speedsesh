@@ -1,0 +1,18 @@
+name: Cairo
+region: Africa
+timezone: Africa/Cairo
+center: { lat: 30.0444, lon: 31.27 }
+radiusKm: 24
+zoom: 11
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: downtown, name: Downtown, lat: 30.048, lon: 31.239 }
+  - { id: zamalek, name: Zamalek, lat: 30.062, lon: 31.221 }
+  - { id: garden-city, name: Garden City, lat: 30.036, lon: 31.231 }
+  - { id: dokki, name: Dokki, lat: 30.038, lon: 31.211 }
+  - { id: maadi, name: Maadi, lat: 29.96, lon: 31.258 }
+  - { id: heliopolis, name: Heliopolis, lat: 30.09, lon: 31.324 }
+  - { id: nasr-city, name: Nasr City, lat: 30.056, lon: 31.345 }
+  - { id: new-cairo, name: New Cairo, lat: 30.02, lon: 31.47 }
+  - { id: giza, name: Giza, lat: 29.987, lon: 31.165 }
+  - { id: cairo-international-airport, name: Cairo International Airport, lat: 30.1219, lon: 31.4056 }

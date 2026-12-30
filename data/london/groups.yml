@@ -1,2 +1,168 @@
 # Track run groups. See docs/DATA-GUIDE.md before you edit this file.
-groups: []
+groups:
+  - id: serpentine
+    name: Serpentine Running and Triathlon Club
+    website: https://www.serpentine.org.uk/
+    visitors: welcome
+    visitorNote: Runners with track experience can sign up for a small number of free trial sessions before they join. The club asks people with no track experience to start with a social run.
+    cost: No track fee
+    source: https://www.serpentine.org.uk/home/
+    lastChecked: 2026-12-30
+    sessions:
+      - day: monday
+        time: "19:00"
+        tracks: [osm-relation-3272375]
+        workout: Foundation session with intervals and drills
+        note: For runners who can run for 30 minutes and are new to structured intervals. The session ends at 8:15 PM.
+      - day: tuesday
+        time: "19:00"
+        tracks: [osm-relation-3272375]
+        workout: Endurance intervals
+        note: For runners with a time goal who run about 30 miles a week. Jog 1 km before the start. Meet at the main start line.
+
+  - id: london-frontrunners
+    name: London Frontrunners
+    website: https://londonfrontrunners.org/
+    social:
+      instagram: https://www.instagram.com/ldnfrontrunners/
+      facebook: https://www.facebook.com/londonfrontrunners/
+    logo: { file: london-frontrunners.png, source: "https://londonfrontrunners.org/", background: "#1b1b1f" }
+    visitors: unknown
+    visitorNote: LGBT+ club that is open to anyone. The track page does not state a guest policy. Tell the coach if it is your first track session.
+    cost: Track entry is £5.05 at Mile End and £6 at Battersea. The venue collects it.
+    source: https://londonfrontrunners.org/coaching/track-sessions/
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "18:50"
+        tracks: [osm-relation-3272211]
+        starts: "2027-01-04"
+        workout: Coached intervals and drills
+        note: Meet at the throwing cage at the far corner of the track. You must be able to run for an hour. Sessions start again after the holidays on January 4, 2027.
+      - day: thursday
+        time: "18:50"
+        tracks: [osm-relation-3272107]
+        starts: "2027-01-04"
+        workout: Coached intervals and drills
+        note: Meet on the paved area inside the track, before tennis court 14. This session has introductions for beginners.
+
+  - id: london-city-runners
+    name: London City Runners
+    website: https://www.londoncityrunners.com/
+    social:
+      instagram: https://www.instagram.com/londoncityrunners/
+      facebook: https://www.facebook.com/groups/londoncityrunners
+      x: https://x.com/cityrunnersclub
+    logo: { file: london-city-runners.png, source: "https://www.londoncityrunners.com/" }
+    visitors: welcome
+    visitorNote: Runners of all abilities can book one session. You must book before you go. You must be able to run 5K without a stop.
+    source: https://www.starrperformancecoaching.com/track-1
+    lastChecked: 2026-12-30
+    sessions:
+      - day: wednesday
+        time: "18:00"
+        tracks: [osm-relation-7816064]
+        starts: "2027-01-06"
+        workout: Coached intervals
+        note: For runners with a 5K best under 21 minutes. Warm up before the start. Sessions start again on January 6, 2027.
+      - day: wednesday
+        time: "18:45"
+        tracks: [osm-relation-7816064]
+        starts: "2027-01-06"
+        workout: Coached intervals
+        note: Open to all abilities. Warm up before the start. Sessions start again on January 6, 2027.
+
+  - id: tooting-run-club
+    name: Tooting Run Club
+    website: https://www.tootingrunclub.com/
+    social: { instagram: https://www.instagram.com/tootingrunclub/ }
+    logo: { file: tooting-run-club.png, source: "https://www.tootingrunclub.com/" }
+    visitors: welcome
+    visitorNote: Everyone aged 18 and over is welcome. You need an Eventbrite ticket for each session, and tickets can sell out.
+    cost: Free
+    source: https://www.tootingrunclub.com/track-session/
+    lastChecked: 2026-12-30
+    sessions:
+      - day: monday
+        time: "19:00"
+        tracks: [osm-way-13709918]
+        workout: Intervals in 4 pace groups
+        note: Sign in from 6:30 PM. The briefing for first-timers is at 6:45 PM.
+
+  - id: highgate-harriers
+    name: Highgate Harriers
+    website: https://www.highgateharriers.org.uk/
+    social:
+      instagram: https://www.instagram.com/highgate_harriers/
+      facebook: https://www.facebook.com/Highgate-Harriers-345585755466658/
+      x: https://x.com/highgateharrier
+    logo: { file: highgate-harriers.png, source: "https://www.highgateharriers.org.uk/" }
+    visitors: welcome
+    visitorNote: Prospective members can try a session. Book a trial slot on WebCollect first, because slots are limited.
+    source: https://www.highgateharriers.org.uk/adult-running
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "19:05"
+        tracks: [osm-relation-3272084]
+        workout: Intervals of 200 m to 1 mile
+        note: The middle distance group has no fixed standard. The club has other groups on the same evening.
+      - day: thursday
+        time: "19:00"
+        tracks: [osm-relation-3272084]
+        workout: Speed session for women
+        note: This group is for women only. The club has other groups on the same evening.
+
+  - id: mornington-chasers
+    name: Mornington Chasers
+    website: https://www.chaser.me.uk/
+    social:
+      instagram: https://www.instagram.com/morningtonchasers/
+      facebook: https://www.facebook.com/groups/morningtonchasers/
+      x: https://x.com/chasersldn
+    logo: { file: mornington-chasers.png, source: "https://www.chaser.me.uk/" }
+    visitors: members
+    visitorNote: Only members can join the session. A temporary membership for one month is available. Sign up on the club calendar.
+    cost: Temporary membership is £5 for one month. Members do not pay for the session.
+    source: https://www.chaser.me.uk/training/thursday.php
+    lastChecked: 2026-12-30
+    sessions:
+      - day: thursday
+        time: "19:15"
+        tracks: [osm-relation-3272084]
+        workout: Coached track workout
+        note: The warm-up starts at 7 PM. Some sessions are on the hills near the track. Look at the club calendar first.
+
+  - id: ldn-slct
+    name: LDN SLCT
+    website: https://ldnslct.com/
+    social: { instagram: https://www.instagram.com/ldn_slct/ }
+    logo: { file: ldn-slct.png, source: "https://ldnslct.com/" }
+    visitors: welcome
+    visitorNote: Everyone is welcome. You do not have to sign up.
+    source: https://ldnslct.com/
+    lastChecked: 2026-12-30
+    sessions:
+      - { day: tuesday, time: "18:45", tracks: [osm-relation-3272375], workout: Intervals and speed }
+
+  - id: best-athletics
+    name: Best Athletics
+    website: https://bestathletics.co.uk/
+    social: { instagram: https://www.instagram.com/best.athletics/ }
+    logo: { file: best-athletics.png, source: "https://bestathletics.co.uk/", background: "#1b1b1f" }
+    visitors: unknown
+    visitorNote: Team sessions are part of the membership. The website does not state a guest policy.
+    cost: Membership is £10 a month plus a £25 joining fee. The track guidance states a venue fee of £5.70.
+    source: https://bestathletics.co.uk/
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "07:00"
+        tracks: [osm-relation-3272107]
+        workout: Coached intervals
+        note: Meet at the bandstand. The warm-up starts at 7:10 AM.
+      - day: tuesday
+        time: "18:30"
+        tracks: [osm-relation-3272107]
+        workout: Coached intervals
+        note: The track guidance of the club says to meet at 6:15 PM for a warm-up at 6:20 PM. Arrive by 6:15 PM or ask the club.

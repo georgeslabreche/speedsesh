@@ -1,0 +1,14 @@
+name: Daegu
+region: Asia
+timezone: Asia/Seoul
+center: { lat: 35.86, lon: 128.6 }
+radiusKm: 14
+zoom: 12
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: dongseongno, name: Dongseongno, lat: 35.869, lon: 128.595 }
+  - { id: dongdaegu-station, name: Dongdaegu Station, lat: 35.8797, lon: 128.6286 }
+  - { id: suseong-lake, name: Suseong Lake, lat: 35.827, lon: 128.617 }
+  - { id: daegu-stadium, name: Daegu Stadium, lat: 35.83, lon: 128.69 }
+  - { id: duryu-park, name: Duryu Park, lat: 35.848, lon: 128.558 }
+  - { id: kyungpook-national-university, name: Kyungpook National University, lat: 35.89, lon: 128.612 }

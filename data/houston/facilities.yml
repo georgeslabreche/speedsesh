@@ -1,0 +1,25 @@
+# Tracks in YMCAs, private clubs and other facilities. See docs/DATA-GUIDE.md before you edit this file.
+facilities:
+  - id: tellepsen-family-downtown-ymca
+    name: Tellepsen Family Downtown YMCA
+    lat: 29.75229
+    lon: -95.37058
+    size: unknown
+    setting: indoor
+    access: private
+    accessNote: YMCA membership or a guest pass is necessary. You can request a guest pass on the website.
+    address: 808 Pease Street, Houston
+    website: https://ymcahouston.org/locations/tellepsen-family-downtown-ymca
+    source: https://ymcahouston.org/locations/tellepsen-family-downtown-ymca
+
+  - id: trotter-family-ymca
+    name: Trotter Family YMCA
+    lat: 29.75265
+    lon: -95.48196
+    size: unknown
+    setting: outdoor
+    access: private
+    accessNote: YMCA membership or a guest pass is necessary. You can request a guest pass on the website.
+    address: 1331 Augusta Drive, Houston
+    website: https://ymcahouston.org/locations/trotter-family-ymca
+    source: https://ymcahouston.org/locations/trotter-family-ymca

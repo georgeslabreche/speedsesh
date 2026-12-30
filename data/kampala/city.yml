@@ -1,0 +1,15 @@
+name: Kampala
+region: Africa
+timezone: Africa/Kampala
+center: { lat: 0.3163, lon: 32.5822 }
+radiusKm: 14
+zoom: 12
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: city-centre, name: City Centre, lat: 0.3163, lon: 32.5822 }
+  - { id: kololo, name: Kololo, lat: 0.33, lon: 32.595 }
+  - { id: nakasero, name: Nakasero, lat: 0.326, lon: 32.58 }
+  - { id: bugolobi, name: Bugolobi, lat: 0.319, lon: 32.62 }
+  - { id: ntinda, name: Ntinda, lat: 0.354, lon: 32.612 }
+  - { id: makerere, name: Makerere, lat: 0.334, lon: 32.568 }
+  - { id: muyenga, name: Muyenga, lat: 0.293, lon: 32.615 }

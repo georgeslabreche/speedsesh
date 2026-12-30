@@ -1,0 +1,16 @@
+name: Lagos
+region: Africa
+timezone: Africa/Lagos
+center: { lat: 6.5, lon: 3.38 }
+radiusKm: 20
+zoom: 11
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: lagos-island, name: Lagos Island, lat: 6.455, lon: 3.394 }
+  - { id: ikoyi, name: Ikoyi, lat: 6.452, lon: 3.435 }
+  - { id: victoria-island, name: Victoria Island, lat: 6.428, lon: 3.421 }
+  - { id: lekki-phase-1, name: Lekki Phase 1, lat: 6.447, lon: 3.472 }
+  - { id: surulere, name: Surulere, lat: 6.497, lon: 3.353 }
+  - { id: yaba, name: Yaba, lat: 6.512, lon: 3.378 }
+  - { id: ikeja, name: Ikeja, lat: 6.6018, lon: 3.3515 }
+  - { id: murtala-muhammed-international-airport, name: Murtala Muhammed International Airport, lat: 6.5774, lon: 3.3212 }

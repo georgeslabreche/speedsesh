@@ -1,2 +1,43 @@
 # Track run groups. See docs/DATA-GUIDE.md before you edit this file.
-groups: []
+groups:
+  - id: lg-mauerweg
+    name: LG Mauerweg Berlin
+    website: https://lgmauerweg.de/
+    logo: { file: lg-mauerweg.png, source: "https://lgmauerweg.de/" }
+    visitors: welcome
+    visitorNote: People who are not members can do a trial session.
+    cost: The session is included in the membership fee.
+    source: https://lgmauerweg.de/lgm-training/
+    lastChecked: 2026-12-30
+    sessions:
+      - day: wednesday
+        time: "18:30"
+        tracks: [osm-relation-3466768]
+        workout: "Intervals, repeats and running drills"
+        note: The session ends at 8 PM. The group sometimes leaves the stadium for hills or stairs.
+      - day: thursday
+        time: "18:30"
+        tracks: [osm-relation-3466768]
+        workout: "Intervals, repeats and running drills"
+        note: Meet at the small athletics stadium at Cantianstraße 24. The group sometimes leaves the stadium for hills or stairs.
+
+  - id: scc-berlin
+    name: SCC Berlin
+    website: https://www.scc-berlin-leichtathletik.de/
+    social: { facebook: https://www.facebook.com/sccberlinev }
+    logo: { file: scc-berlin.png, source: "https://www.scc-berlin-leichtathletik.de/" }
+    visitors: welcome
+    visitorNote: A trial of up to 4 weeks is possible before you join. Contact the trainer of the group first.
+    source: https://www.scc-berlin-leichtathletik.de/training/langstreckentraining
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "18:00"
+        tracks: [osm-relation-5390498]
+        workout: Long distance training in groups by target time
+        note: The groups use the track and also run in the Grunewald forest. One group trains indoors at Rudolf-Harbig-Halle in winter. Ask the trainer for the plan.
+      - day: thursday
+        time: "18:00"
+        tracks: [osm-relation-5390498]
+        workout: Long distance training in groups by target time
+        note: The groups use the track and also run in the Grunewald forest. One group trains indoors at Rudolf-Harbig-Halle in winter. Ask the trainer for the plan.

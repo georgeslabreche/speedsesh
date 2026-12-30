@@ -1,0 +1,14 @@
+name: Addis Ababa
+region: Africa
+timezone: Africa/Addis_Ababa
+center: { lat: 9.0108, lon: 38.7613 }
+radiusKm: 18
+zoom: 11
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: meskel-square, name: Meskel Square, lat: 9.0108, lon: 38.7613 }
+  - { id: bole, name: Bole, lat: 8.995, lon: 38.789 }
+  - { id: piassa, name: Piassa, lat: 9.035, lon: 38.752 }
+  - { id: kazanchis, name: Kazanchis, lat: 9.019, lon: 38.771 }
+  - { id: cmc, name: CMC, lat: 9.02, lon: 38.85 }
+  - { id: bole-international-airport, name: Bole International Airport, lat: 8.9779, lon: 38.7993 }

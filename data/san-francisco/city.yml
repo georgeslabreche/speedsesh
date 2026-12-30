@@ -7,3 +7,12 @@ zoom: 12
 # Start points for a visitor who does not share a location. Coordinates are approximate.
 areas:
   - { id: center, name: City center, lat: 37.765, lon: -122.44 }
+  - { id: union-square, name: Union Square, lat: 37.7880, lon: -122.4075 }
+  - { id: fishermans-wharf, name: "Fisherman's Wharf", lat: 37.8080, lon: -122.4170 }
+  - { id: soma, name: SoMa, lat: 37.7785, lon: -122.4056 }
+  - { id: mission, name: Mission District, lat: 37.7599, lon: -122.4148 }
+  - { id: castro, name: Castro, lat: 37.7609, lon: -122.4350 }
+  - { id: haight-ashbury, name: Haight-Ashbury, lat: 37.7692, lon: -122.4481 }
+  - { id: marina, name: Marina District, lat: 37.8030, lon: -122.4370 }
+  - { id: inner-sunset, name: Inner Sunset, lat: 37.7630, lon: -122.4660 }
+  - { id: richmond, name: Richmond District, lat: 37.7800, lon: -122.4730 }

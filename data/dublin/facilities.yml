@@ -1,0 +1,14 @@
+# Tracks in YMCAs, private clubs and other facilities. See docs/DATA-GUIDE.md before you edit this file.
+facilities:
+  - id: national-indoor-arena
+    name: Sport Ireland National Indoor Arena
+    lat: 53.39862
+    lon: -6.35948
+    size: full
+    setting: indoor
+    access: unknown
+    length: 200 m
+    accessNote: The arena hosts events and training. Ask about sessions that are open to the public.
+    address: "Snugborough Road, Blanchardstown, Dublin 15"
+    website: https://www.sportirelandcampus.ie/facilities/sport-ireland-national-indoor-arena
+    source: https://www.sportirelandcampus.ie/facilities/sport-ireland-national-indoor-arena

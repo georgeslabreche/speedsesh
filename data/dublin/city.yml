@@ -7,3 +7,15 @@ zoom: 12
 # Start points for a visitor who does not share a location. Coordinates are approximate.
 areas:
   - { id: center, name: City center, lat: 53.34, lon: -6.2603 }
+  - { id: temple-bar, name: Temple Bar, lat: 53.3455, lon: -6.2640 }
+  - { id: st-stephens-green, name: St Stephen's Green, lat: 53.3382, lon: -6.2591 }
+  - { id: docklands, name: Docklands, lat: 53.3470, lon: -6.2400 }
+  - { id: smithfield, name: Smithfield, lat: 53.3480, lon: -6.2785 }
+  - { id: drumcondra, name: Drumcondra, lat: 53.3700, lon: -6.2540 }
+  - { id: ballsbridge, name: Ballsbridge, lat: 53.3290, lon: -6.2300 }
+  - { id: ranelagh, name: Ranelagh, lat: 53.3240, lon: -6.2540 }
+  - { id: rathmines, name: Rathmines, lat: 53.3220, lon: -6.2650 }
+  - { id: clontarf, name: Clontarf, lat: 53.3640, lon: -6.2080 }
+  - { id: dundrum, name: Dundrum, lat: 53.2920, lon: -6.2450 }
+  - { id: dun-laoghaire, name: Dún Laoghaire, lat: 53.2940, lon: -6.1350 }
+  - { id: dub, name: Dublin Airport (DUB), lat: 53.4264, lon: -6.2499 }

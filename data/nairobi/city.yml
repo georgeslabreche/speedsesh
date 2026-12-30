@@ -1,0 +1,16 @@
+name: Nairobi
+region: Africa
+timezone: Africa/Nairobi
+center: { lat: -1.2864, lon: 36.8172 }
+radiusKm: 18
+zoom: 11
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: cbd, name: CBD, lat: -1.2864, lon: 36.8172 }
+  - { id: westlands, name: Westlands, lat: -1.2676, lon: 36.8108 }
+  - { id: kilimani, name: Kilimani, lat: -1.2906, lon: 36.7828 }
+  - { id: karen, name: Karen, lat: -1.3197, lon: 36.7073 }
+  - { id: lavington, name: Lavington, lat: -1.28, lon: 36.769 }
+  - { id: gigiri, name: Gigiri, lat: -1.233, lon: 36.805 }
+  - { id: kasarani, name: Kasarani, lat: -1.223, lon: 36.897 }
+  - { id: jomo-kenyatta-international-airport, name: Jomo Kenyatta International Airport, lat: -1.3192, lon: 36.9278 }

@@ -1,2 +1,116 @@
 # Track run groups. See docs/DATA-GUIDE.md before you edit this file.
-groups: []
+groups:
+  - id: crusaders-ac
+    name: Crusaders AC
+    website: https://www.crusadersac.ie/
+    social:
+      instagram: https://www.instagram.com/crusadersac/
+      facebook: https://www.facebook.com/CruRunners
+      x: https://x.com/crusadersac
+    logo: { file: crusaders-ac.png, source: "https://www.crusadersac.ie/" }
+    visitors: welcome
+    visitorNote: Adults can take a 14-day trial. Register online before you come. The club recommends Tuesday for a first session.
+    cost: The trial is free, with a €3 processing fee.
+    source: https://www.crusadersac.ie/training-times.html
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "18:45"
+        tracks: [osm-relation-5507362]
+        workout: Intervals in groups by level
+        note: Arrive at 6:30 PM to warm up.
+      - { day: thursday, time: "18:00", tracks: [osm-relation-5507362], workout: Sprint group }
+      - { day: saturday, time: "10:30", tracks: [osm-relation-5507362], workout: Sprint group }
+
+  - id: dublin-front-runners
+    name: Dublin Front Runners
+    website: https://dublinfrontrunners.ie/
+    social:
+      instagram: https://www.instagram.com/dublinfrontrunners/
+      facebook: https://www.facebook.com/DublinFrontRunnersAc/
+      x: https://x.com/DFRclub
+    logo: { file: dublin-front-runners.png, source: "https://dublinfrontrunners.ie/" }
+    visitors: welcome
+    visitorNote: A club for LGBTQIA+ runners and friends. The club says "All are welcome!"
+    cost: Membership is €56.50 a year. The website does not state a visitor fee.
+    source: https://dublinfrontrunners.ie/home-1-2
+    lastChecked: 2026-12-30
+    sessions:
+      - day: monday
+        time: "18:45"
+        tracks: [osm-relation-5507362]
+        workout: Coached track training
+        note: The session runs all year.
+
+  - id: clonliffe-harriers
+    name: Clonliffe Harriers
+    website: https://www.clonliffeharriersac.com/
+    logo: { file: clonliffe-harriers.png, source: "https://www.clonliffeharriersac.com/" }
+    visitors: unknown
+    visitorNote: The club has exclusive use of the stadium at these times. Contact the club before you come.
+    source: https://www.clonliffeharriersac.com/training/
+    lastChecked: 2026-12-30
+    sessions:
+      - { day: tuesday, time: "19:00", tracks: [osm-relation-3520516], workout: Senior middle distance and sprint groups }
+      - { day: thursday, time: "19:00", tracks: [osm-relation-3520516], workout: Senior middle distance and sprint groups }
+      - { day: sunday, time: "09:30", tracks: [osm-relation-3520516], workout: Senior sprints and field events }
+
+  - id: dundrum-south-dublin
+    name: Dundrum South Dublin AC (Meet Train Race)
+    website: https://www.dsdac.com/
+    social:
+      facebook: https://www.facebook.com/dsdathletic
+      x: https://x.com/dsdac
+    logo: { file: dundrum-south-dublin.png, source: "https://www.dsdac.com/" }
+    visitors: unknown
+    visitorNote: The club asks new runners to send the form on its website, or to come to the Sunday run in Marlay Park at 9:45 AM first.
+    source: https://www.dsdac.com/adult-meet-and-train
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "18:00"
+        tracks: [osm-relation-15430945]
+        workout: Coached speed work
+        note: The session is at the DSD campus. Some runners do a road loop. A second group does speed work at UCD at 7 PM. Ask the club where that group meets.
+      - day: saturday
+        time: "08:45"
+        tracks: [osm-relation-15430945]
+        workout: Coached speed work
+        note: The session is at the DSD campus.
+
+  - id: rathfarnham-wsaf
+    name: Rathfarnham WSAF AC
+    website: https://www.athleticsrathfarnham.ie/
+    social: { facebook: https://www.facebook.com/rathfarnham.ac }
+    logo: { file: rathfarnham-wsaf.png, source: "https://www.athleticsrathfarnham.ie/" }
+    visitors: welcome
+    visitorNote: New adults can try some sessions before they pay for membership. Email the club for the details of each session.
+    cost: Membership is €120 a year for seniors and masters.
+    source: https://www.athleticsrathfarnham.ie/training-masters
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "18:30"
+        tracks: [osm-way-51823637]
+        workout: Intervals, tempo and track
+        note: The club uses two venues, the Tallaght track and Loreto Park. Ask the club which one is in use.
+      - day: saturday
+        time: "10:00"
+        tracks: [osm-way-51823637]
+        workout: Track and cross country training
+        note: The club uses two venues, the Tallaght track and Tymon Park North. Ask the club which one is in use.
+
+  - id: lucan-harriers
+    name: Lucan Harriers
+    website: https://www.lucanharriers.com/
+    social: { instagram: https://www.instagram.com/lucanharriers/ }
+    logo: { file: lucan-harriers.png, source: "https://www.lucanharriers.com/" }
+    visitors: welcome
+    visitorNote: New runners can try a session or two before they join. At other times the track is for members only.
+    source: https://www.lucanharriers.com/senior-women
+    lastChecked: 2026-12-30
+    sessions:
+      - { day: monday, time: "18:00", tracks: [osm-way-46427942], workout: Sprints and middle distance }
+      - { day: tuesday, time: "19:00", tracks: [osm-way-46427942], workout: "Senior group, 5 km to marathon" }
+      - { day: thursday, time: "19:00", tracks: [osm-way-46427942], workout: Sprints and middle distance }
+      - { day: saturday, time: "09:30", tracks: [osm-way-46427942], workout: Sprints and middle distance }

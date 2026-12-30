@@ -1,2 +1,14 @@
 # Track run groups. See docs/DATA-GUIDE.md before you edit this file.
-groups: []
+groups:
+  - id: atomic-track-club
+    name: Atomic Track Club
+    website: https://atomicpt.com/atomic-track-club
+    social: { instagram: https://www.instagram.com/atomictrackclub/ }
+    visitors: welcome
+    visitorNote: All paces can come. The club says "just show up".
+    cost: Free
+    source: https://www.instagram.com/atomictrackclub/
+    lastChecked: 2026-12-30
+    sessions:
+      - { day: tuesday, time: "17:45", tracks: [osm-relation-12819725], workout: Track workout }
+      - { day: thursday, time: "06:15", tracks: [osm-relation-12819725], workout: Track workout }
