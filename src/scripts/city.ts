@@ -3,6 +3,7 @@ import 'leaflet/dist/leaflet.css';
 import { distanceMeters, type Point } from '../lib/geo';
 import type { City, Group, SiteTrack } from '../lib/schema';
 import { addDays, formatDate, formatTime, occurrences, todayIn, type Occurrence } from '../lib/sessions';
+import { RUNNER_SVG } from '../lib/runner';
 import { el } from './dom';
 
 type Data = { id: string; city: City; groups: Group[]; tracks: SiteTrack[]; base: string };
@@ -54,6 +55,11 @@ const distanceText = (p: Point) => {
 const directions = (t: SiteTrack) => `https://www.google.com/maps/dir/?api=1&destination=${t.lat},${t.lon}`;
 const link = (href: string, text: string, className = '') =>
   el('a', { href, class: className, target: '_blank', rel: 'noopener' }, text);
+const directionsButton = (t: SiteTrack) => {
+  const button = link(directions(t), 'Get directions', 'directions');
+  button.setAttribute('aria-label', `Get directions to ${t.name}`);
+  return button;
+};
 const submitUrl = (type: string, extra: Record<string, string>) =>
   `${base}/submit/?${new URLSearchParams({ type, city: city.name, ...extra })}`;
 
@@ -65,8 +71,9 @@ function setStart(point: Point | null, choice: string, message: string) {
   status.textContent = message;
   startMarker.clearLayers();
   if (point) {
-    L.circleMarker([point.lat, point.lon], { radius: 9, color: '#fff', weight: 3, fillColor: '#1d5fa8', fillOpacity: 1 })
-      .bindTooltip('Your start point').addTo(startMarker);
+    const icon = L.divIcon({ html: RUNNER_SVG, className: 'runner', iconSize: [40, 42] });
+    L.marker([point.lat, point.lon], { icon, alt: 'Your starting point', keyboard: false, interactive: false })
+      .addTo(startMarker);
     map.setView([point.lat, point.lon], 13);
   }
 }
@@ -94,7 +101,8 @@ function sessionCard({ group, session }: Occurrence) {
         el('p', {}, session.workout),
       )),
       el('ul', { class: 'venues' }, ...venues.map((t) => el('li', {},
-        link(directions(t), t.name), distanceText(t) && ` ${distanceText(t)}`,
+        el('span', {}, el('strong', {}, t.name), distanceText(t) && ` ${distanceText(t)}`),
+        directionsButton(t),
         t.notice && el('span', { class: 'notice' }, t.notice),
       ))),
       !one && el('p', { class: 'notice' }, 'The venue changes. Ask the club before you travel.'),
@@ -136,8 +144,9 @@ function trackCard(t: SiteTrack) {
           el('p', {}, 'Start a weekly meetup and we will list it.'),
           el('a', { class: 'button', href: submitUrl('start-group', { track: t.name, trackId: t.id }) }, 'Start a group here'),
         ),
+    directionsButton(t),
     el('p', { class: 'actions' },
-      link(directions(t), 'Directions'), t.website && link(t.website, 'Website'), link(t.source, 'Source'),
+      t.website && link(t.website, 'Website'), link(t.source, 'Source'),
       el('a', { href: submitUrl('correct-track', { track: t.name, trackId: t.id }) }, 'Correct this'),
     ),
   );
@@ -157,13 +166,16 @@ function drawMarkers(visible: SiteTrack[]) {
   for (const t of visible) {
     const club = groupsAt.has(t.id);
     L.circleMarker([t.lat, t.lon], {
-      radius: club ? 10 : 6, color: '#fff', weight: 2, fillColor: club ? '#b93f26' : '#4a5a55', fillOpacity: 0.95, bubblingMouseEvents: false,
+      radius: 8, color: '#fff', weight: 2, fillColor: club ? '#b93f26' : '#4a5a55', fillOpacity: 0.95, bubblingMouseEvents: false,
     })
       .bindPopup(() => el('div', { class: 'popup' },
         el('strong', {}, t.name),
         el('span', {}, `${ACCESS[t.access]}. ${SETTING[t.setting]}. ${SIZE[t.size]}.`),
-        ...(groupsAt.get(t.id) ?? []).map((g) => el('span', {}, link(g.website, g.name))),
-        link(directions(t), 'Directions'),
+        club && el('div', { class: 'here' },
+          el('strong', {}, 'Clubs that run here'),
+          ...groupsAt.get(t.id)!.map((g) => el('p', {}, logo(g), link(g.website, g.name))),
+        ),
+        directionsButton(t),
       ))
       .addTo(markers);
   }

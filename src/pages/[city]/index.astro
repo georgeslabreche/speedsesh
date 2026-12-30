@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { loadCities } from '../../lib/cities';
+import { RUNNER_SVG } from '../../lib/runner';
 import { formatTime } from '../../lib/sessions';
 export async function getStaticPaths() {
   return (await loadCities()).map((data) => ({ params: { city: data.id }, props: data }));
@@ -9,12 +10,12 @@ const { id, city, groups, tracks } = Astro.props;
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const payload = JSON.stringify({ id, city, groups, tracks, base }).replace(/</g, '\\u003c');
 ---
-<Base wide title={`Track sessions and running tracks in ${city.name}`} description={`Find a track workout to join in ${city.name}, and the closest running track to where you stay.`}>
+<Base wide title={`Track sessions and running tracks in ${city.name}`} description={`Find a track workout to join in ${city.name}, and the closest running track to your starting point.`}>
   <h1>Run on a track in {city.name}</h1>
   <form id="trip" class="trip">
     <label>First day <input type="date" name="from" required /></label>
     <label>Last day <input type="date" name="to" required /></label>
-    <label class="near">Where you stay
+    <label class="near">Your starting point
       <select name="near">
         <option value="">Choose an area</option>
         {city.areas.map((a) => <option value={a.id}>{a.name}</option>)}
@@ -42,7 +43,14 @@ const payload = JSON.stringify({ id, city, groups, tracks, base }).replace(/</g,
         <ul>{groups.map((g) => g.sessions.map((s) => <li><a href={g.website}>{g.name}</a>: {s.day}, {formatTime(s.time)}, {tracks.find((t) => t.id === s.tracks[0])?.name}</li>))}</ul>
       </noscript>
     </section>
-    <div class="map-wrap"><div id="map" role="region" aria-label="Map of tracks"></div></div>
+    <div class="map-wrap">
+      <div id="map" role="region" aria-label="Map of tracks"></div>
+      <ul class="legend">
+        <li><i class="dot club"></i>A club runs here</li>
+        <li><i class="dot"></i>No known club</li>
+        <li><span class="runner" set:html={RUNNER_SVG} />Your starting point</li>
+      </ul>
+    </div>
   </div>
   <script type="application/json" id="data" set:html={payload} />
   <script>import '../../scripts/city';</script>

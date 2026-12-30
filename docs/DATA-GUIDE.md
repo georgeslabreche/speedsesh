@@ -31,3 +31,10 @@ Add the track id and the new values to `corrections.yml`. Do not edit `tracks.js
 ```sh
 npm run import:tracks
 ```
+
+The import uses OpenStreetMap, the NYC Parks running track directory and the NYC Athletic Facilities dataset. It applies these rules:
+
+- An outdoor track must be at least about 200 meters long. This removes playground and schoolyard loops.
+- A small track in a playground is not included.
+- Indoor tracks and tracks at private facilities have no minimum length.
+- A full-size track is about 400 meters outdoors or 200 meters indoors.
