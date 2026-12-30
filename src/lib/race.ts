@@ -36,6 +36,15 @@ const smooth = (from: number, to: number, value: number) => {
   return x * x * (3 - 2 * x);
 };
 
+/** Keeps the result for each object, because each frame uses it. */
+function once<K extends object, V>(calculate: (key: K) => V): (key: K) => V {
+  const results = new WeakMap<K, V>();
+  return (key) => {
+    if (!results.has(key)) results.set(key, calculate(key));
+    return results.get(key)!;
+  };
+}
+
 const GAP = 21;
 export const RUNNERS = 5;
 /** Gap that the runner in the lead makes before the finish line, and before an injury. */
@@ -135,7 +144,7 @@ const move = (line: number[], { from, to }: Pass) => {
   return result;
 };
 /** Slots from front to back after the passes. */
-const lineAfter = (passes: Pass[]) => passes.reduce(move, Array.from({ length: RUNNERS }, (_, i) => i));
+const lineAfter = once((passes: Pass[]) => passes.reduce(move, Array.from({ length: RUNNERS }, (_, i) => i)));
 
 export function newRace(random: () => number = Math.random): Race {
   const pick = (count: number) => Math.floor(random() * count);
@@ -175,13 +184,13 @@ function isClear(race: Race): boolean {
 }
 
 /** Slots in their order after the break and before an injury. */
-const breakOrder = ({ breakSlot, passes }: Race) => [breakSlot, ...lineAfter(passes).filter((slot) => slot !== breakSlot)];
+const breakOrder = once(({ breakSlot, passes }: Race) => [breakSlot, ...lineAfter(passes).filter((slot) => slot !== breakSlot)]);
 /** Slots in their order at the finish line. */
-const finishOrder = (race: Race) => {
+const finishOrder = once((race: Race) => {
   const slots = breakOrder(race);
   if (race.injuredSlot !== null) return [...slots.filter((slot) => slot !== race.injuredSlot), race.injuredSlot];
   return race.kick === null ? slots : move(slots, { from: race.kick + 1, to: race.kick });
-};
+});
 
 /** The runners from first to last at the finish line. */
 export const standings = (race: Race): number[] => finishOrder(race).map((slot) => race.order[slot]);
@@ -277,16 +286,8 @@ function finishOf(race: Race, slot: number) {
 const brakeTime = (race: Race, slot: number) =>
   (2 * race.stops[finishOrder(race).indexOf(slot)].distance) / finishOf(race, slot).pace;
 /** Time when the last runner is in the final pose. */
-export function settledAt(race: Race): number {
-  let time = settled.get(race);
-  if (time === undefined) {
-    time = READY + POSE_TIME + Math.max(...race.order.map((_, slot) => finishOf(race, slot).time + brakeTime(race, slot)));
-    settled.set(race, time);
-  }
-  return time;
-}
-/** The result for each race, because each frame uses it. */
-const settled = new WeakMap<Race, number>();
+export const settledAt = once((race: Race) =>
+  READY + POSE_TIME + Math.max(...race.order.map((_, slot) => finishOf(race, slot).time + brakeTime(race, slot))));
 /** Length of one race, from the start to the next start. */
 export const cycleOf = (race: Race) => settledAt(race) + HOLD + LINE_UP_TIME;
 

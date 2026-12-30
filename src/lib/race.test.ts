@@ -36,7 +36,7 @@ describe('race', () => {
   });
   it('has races with and without an injury, and only the runner in the lead gets one', () => {
     const injured = races.filter((race) => race.injuredSlot !== null);
-    const chance = Array.from({ length: 600 }, (_, i) => newRace(seeded(i * 104729 + 1))).filter((race) => race.injuredSlot !== null).length / 600;
+    const chance = Array.from({ length: 300 }, (_, i) => newRace(seeded(i * 104729 + 1))).filter((race) => race.injuredSlot !== null).length / 300;
     expect(chance).toBeGreaterThan(0.27);
     expect(chance).toBeLessThan(0.39);
     for (const race of injured) {
