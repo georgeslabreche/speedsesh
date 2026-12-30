@@ -65,7 +65,7 @@ function setStart(point: Point | null, choice: string, message: string) {
   startMarker.clearLayers();
   if (point) {
     L.circleMarker([point.lat, point.lon], { radius: 9, color: '#fff', weight: 3, fillColor: '#1d5fa8', fillOpacity: 1 })
-      .bindTooltip('Your start point').addTo(startMarker);
+      .bindTooltip('Your starting point').addTo(startMarker);
     map.setView([point.lat, point.lon], 13);
   }
 }
