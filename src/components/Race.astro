@@ -12,7 +12,7 @@ const start = (n: number, cx: number, from: number) => {
 };
 ---
 <div class="race">
-  <svg id="race" viewBox="0 0 519 320" role="img" aria-label="A race on a running track. The last runner passes the group and wins.">
+  <svg id="race" viewBox="0 0 519 320" role="img" aria-label="Five runners race on a track. One of them passes the group and wins. Then they line up and race again.">
     <path d={oval(edge(lanes))} fill="#b93f26" />
     <path d={oval(inner)} fill="#2f6b4a" />
     <g fill="none" stroke="#fff" stroke-opacity="0.85">
@@ -22,8 +22,7 @@ const start = (n: number, cx: number, from: number) => {
         {numbers.map((n) => <path d={start(n, left, -Math.PI / 2)} />)}
         <path d={`M${left} ${middle + inner}v${lane * lanes}`} />
       </g>
-      <path d={`M${right} ${middle + inner}v${lane * lanes}`} stroke-width="5" stroke-opacity="1" />
-      <path d={`M${right} ${middle + inner}v${lane * lanes}`} stroke="#18211e" stroke-width="5" stroke-dasharray="3.25" />
+      <path d={`M${right} ${middle + inner}v${lane * lanes}`} stroke-width="2.5" stroke-opacity="1" />
       <g stroke-opacity="0.45"><rect x={left + 12} y={middle - 58} width={right - left - 24} height="116" /><path d={`M${(left + right) / 2} ${middle - 58}v116`} /><circle cx={(left + right) / 2} cy={middle} r="20" /></g>
     </g>
     <g fill="#fff" font-size="9" font-weight="600" text-anchor="middle">
@@ -31,65 +30,81 @@ const start = (n: number, cx: number, from: number) => {
     </g>
     <g id="runners"></g>
   </svg>
-  <button type="button" id="race-again" hidden>Run it again</button>
 </div>
 <script>
-  import { RUN_TIME, pointOnTrack, runnersAt, type Runner } from '../lib/race';
+  import { CYCLE, newRace, pointOnTrack, runnersAt } from '../lib/race';
+  import { DROPS, bodyPath, dropsOf, poseOf } from '../lib/poses';
+
+  const SIZE = 1.2;
+  /** Hair or hat of each runner, around the center of the head. */
+  const LOOKS = [
+    { color: '#ffd23f', hair: '<path class="hair" d="M-3.4 -1.2L3.4 -1.2"/>' },
+    { color: '#5cc8ff', hair: '<path class="hair" d="M-3 -1.5Q-8 -2 -8 3"/>' },
+    { color: '#ff9bdc', hair: '<circle class="bun" r="2" cx="-2.5" cy="-4.2"/>' },
+    { color: '#a6e34d', hair: '<path class="hair" d="M-3 -2L6.5 -2"/>' },
+    { color: '#fff', hair: '<path class="hair" d="M-2.6 -3L-3 -6M0 -3.8L0 -7M2.6 -3L3 -6"/>' },
+  ];
 
   const layer = document.getElementById('runners')!;
-  const again = document.getElementById('race-again') as HTMLButtonElement;
-  const figures = runnersAt(0).map((_, i) => {
+  const figures = LOOKS.map(({ color, hair }) => {
     const g = document.createElementNS('http://www.w3.org/2000/svg', 'g');
-    g.innerHTML = '<path class="outline"/><path class="body"/><circle r="3.6" cy="-29"/>';
-    g.setAttribute('class', i === 0 ? 'figure winner' : 'figure');
-    return g;
+    g.setAttribute('class', 'figure');
+    g.style.setProperty('--kit', color);
+    g.innerHTML = `<path class="outline"/><path class="body"/><g class="head"><circle r="3.6"/>${hair}</g>${'<circle class="drop"/>'.repeat(DROPS)}`;
+    const [outline, body] = g.querySelectorAll('path');
+    return { g, outline, body, head: g.querySelector('.head')!, drops: [...g.querySelectorAll('.drop')] };
   });
 
-  const n = (v: number) => v.toFixed(1);
-  /** Limb with a joint. The angles are from straight down, in radians. */
-  const limb = (x: number, y: number, upper: number, lower: number, length: number) => {
-    const [jx, jy] = [x + Math.sin(upper) * length, y + Math.cos(upper) * length];
-    return `M${n(x)} ${n(y)}L${n(jx)} ${n(jy)}L${n(jx + Math.sin(lower) * length)} ${n(jy + Math.cos(lower) * length)}`;
-  };
+  let race = newRace();
+  let next = newRace();
 
-  function pose(r: Runner, index: number) {
-    const swing = Math.sin(r.distance / 5.5 + index * 1.3) * Math.max(0.25, r.speed);
-    const leg = (s: number) => limb(-1, -13, s * 0.9 + 0.15, s * 0.9 - 0.45 - Math.max(0, -s) * 0.7, 6.8);
-    const arm = (s: number) => limb(1, -23, s * 0.9, s * 0.9 + 1.3, 4.8);
-    const arms = r.celebrates ? 'M1 -23L-5 -29L-7 -36M1 -23L7 -29L9 -36' : arm(swing) + arm(-swing);
-    return `M2 -26L-1 -13${leg(swing)}${leg(-swing)}${arms}`;
-  }
-
-  function draw(t: number) {
-    const states = runnersAt(t).map((r, i) => ({ r, i, p: pointOnTrack(r.distance, r.lane) }));
-    for (const { r, i, p } of states) {
-      const d = pose(r, i);
-      figures[i].querySelectorAll('path').forEach((path) => path.setAttribute('d', d));
-      figures[i].setAttribute('transform', `translate(${n(p.x)} ${n(p.y)}) scale(${p.forward} 1)`);
+  function draw(time: number) {
+    const states = runnersAt(race, next, time).map((r, id) => ({ r, id, p: pointOnTrack(r.distance, r.lane) }));
+    for (const { r, id, p } of states) {
+      const { g, outline, body, head, drops } = figures[id];
+      const pose = poseOf(r, id, time);
+      const d = bodyPath(pose);
+      outline.setAttribute('d', d);
+      body.setAttribute('d', d);
+      head.setAttribute('transform', `translate(${pose.head.map((v) => v.toFixed(1)).join(' ')})`);
+      g.setAttribute('transform', `translate(${p.x.toFixed(1)} ${p.y.toFixed(1)}) scale(${p.forward * r.heading * SIZE} ${SIZE})`);
+      const visible = dropsOf(r, pose, time);
+      drops.forEach((el, i) => {
+        const drop = visible[i];
+        el.setAttribute('class', `drop ${drop?.kind ?? ''}`);
+        el.setAttribute('r', String(drop?.r ?? 0));
+        if (!drop) return;
+        el.setAttribute('cx', drop.x.toFixed(1));
+        el.setAttribute('cy', drop.y.toFixed(1));
+        el.setAttribute('opacity', drop.opacity.toFixed(2));
+      });
     }
     // A runner that is lower in the picture is in front.
-    layer.append(...states.sort((a, b) => a.p.y - b.p.y).map(({ i }) => figures[i]));
+    layer.append(...states.sort((a, b) => a.p.y - b.p.y).map(({ id }) => figures[id].g));
   }
 
-  let frame = 0;
-  function run() {
-    cancelAnimationFrame(frame);
-    again.hidden = true;
-    let begin: number | null = null;
-    const step = (now: number) => {
-      begin ??= now;
-      const t = Math.min(RUN_TIME, (now - begin) / 1000);
-      draw(t);
-      if (t < RUN_TIME) frame = requestAnimationFrame(step);
-      else again.hidden = false;
-    };
-    frame = requestAnimationFrame(step);
-  }
-  again.addEventListener('click', run);
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    draw(RUN_TIME);
-    again.hidden = false;
+    draw(17);
   } else {
-    run();
+    let time = 0;
+    let before = 0;
+    let frame = 0;
+    const step = (now: number) => {
+      // The limit prevents a jump after the browser stops the page in the background.
+      time += Math.min(0.05, (now - before) / 1000);
+      before = now;
+      if (time >= CYCLE) {
+        time -= CYCLE;
+        [race, next] = [next, newRace()];
+      }
+      draw(time);
+      frame = requestAnimationFrame(step);
+    };
+    draw(0);
+    // The race runs only while it is on the screen.
+    new IntersectionObserver(([entry]) => {
+      cancelAnimationFrame(frame);
+      if (entry.isIntersecting) frame = requestAnimationFrame((now) => { before = now; step(now); });
+    }).observe(document.getElementById('race')!);
   }
 </script>
