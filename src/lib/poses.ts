@@ -11,7 +11,8 @@ const mix = (a: Pose, b: Pose, amount: number) =>
 const along = ([x, y]: Point, angle: number, length: number): Point => [x + Math.sin(angle) * length, y + Math.cos(angle) * length];
 
 function running(r: Runner, id: number): Pose {
-  const swing = Math.sin(r.distance / 5.5 + id * 1.3) * r.speed;
+  // A longer stride and a lean show the higher speed.
+  const swing = Math.sin(r.distance / (5.5 + 3 * r.blast) + id * 1.3) * r.speed * (1 + 0.35 * r.blast);
   const hip: Point = [-1, -13];
   const neck: Point = [1.5, -25];
   const leg = (s: number): [Point, Point] => {
@@ -19,14 +20,15 @@ function running(r: Runner, id: number): Pose {
     return [knee, along(knee, s * 0.9 - (0.45 + Math.max(0, -s) * 0.7) * r.speed, 6.8)];
   };
   const arm = (s: number): [Point, Point] => {
-    const elbow = along([1, -23], s * 0.9, 5);
+    const elbow = along([1 + 2.5 * r.blast, -23], s * 0.9, 5);
     return [elbow, along(elbow, s * 0.9 + 0.2 + 1.1 * r.speed, 5)];
   };
   const [kneeA, footA] = leg(swing);
   const [kneeB, footB] = leg(-swing);
   const [elbowA, handA] = arm(-swing);
   const [elbowB, handB] = arm(swing);
-  return { head: [2, -29.5], neck, hip, kneeA, footA, kneeB, footB, elbowA, handA, elbowB, handB };
+  neck[0] += 3 * r.blast;
+  return { head: [2 + 4 * r.blast, -29.5 + r.blast], neck, hip, kneeA, footA, kneeB, footB, elbowA, handA, elbowB, handB };
 }
 
 /** The injured runner hops on one leg and holds the back of the other thigh. */
@@ -119,7 +121,7 @@ export const bodyPath = (p: Pose) =>
   line(p.neck, p.hip) + line(p.hip, p.kneeA, p.footA) + line(p.hip, p.kneeB, p.footB) + line(p.neck, p.elbowA, p.handA) + line(p.neck, p.elbowB, p.handB);
 
 /** Tears, breath of the runners who gasp, and the burst at the moment of the injury. */
-export type Drop = { kind: 'tear' | 'breath' | 'burst'; x: number; y: number; r: number; opacity: number };
+export type Drop = { kind: 'tear' | 'breath' | 'burst' | 'dust'; x: number; y: number; r: number; opacity: number };
 export const DROPS = 4;
 export function dropsOf(r: Runner, pose: Pose, time: number): Drop[] {
   const burst = r.sinceInjury / 0.7;
@@ -128,6 +130,12 @@ export function dropsOf(r: Runner, pose: Pose, time: number): Drop[] {
       const angle = -0.4 - i * 0.8;
       const reach = 5 + burst * 14;
       return { kind: 'burst', x: Math.cos(angle) * reach, y: -10 + Math.sin(angle) * reach, r: 2.6 * (1 - burst / 2), opacity: 1 };
+    });
+  }
+  if (r.blast > 0 && r.sinceInjury < 0) {
+    return Array.from({ length: DROPS }, (_, i) => {
+      const age = (time * 3 + i / DROPS) % 1;
+      return { kind: 'dust', x: -6 - age * 24, y: -1 - age * 7 * ((i % 2) + 0.4), r: 1.5 + age * 3, opacity: 0.85 * r.blast * (1 - age) };
     });
   }
   const cries = r.place === 1 || r.injured;
