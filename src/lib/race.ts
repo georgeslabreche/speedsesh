@@ -1,3 +1,5 @@
+import { randomFinales, type FinaleName } from './finales';
+
 /** Shape of the track drawing, in SVG units. The proportions agree with a standard 400-meter track. */
 export const TRACK = { left: 158, right: 361, middle: 160, inner: 88, lane: 13, lanes: 5 };
 
@@ -136,6 +138,8 @@ export type Race = {
   kick: number | null;
   /** Where each place stops after the finish line. */
   stops: Stop[];
+  /** Reaction of each place to the result. */
+  finales: FinaleName[];
 };
 
 const move = (line: number[], { from, to }: Pass) => {
@@ -153,7 +157,7 @@ export function newRace(random: () => number = Math.random): Race {
     const j = pick(i + 1);
     [order[i], order[j]] = [order[j], order[i]];
   }
-  const injury = random();
+  const chance = random();
   const draw = (): Race => {
     const passes = PASS_TIMES.map(() => {
       const from = 1 + pick(RUNNERS - 1);
@@ -161,14 +165,15 @@ export function newRace(random: () => number = Math.random): Race {
     });
     // The runner who takes the lead is in one of the last three positions, so there is always a long pass.
     const breakSlot = lineAfter(passes)[RUNNERS - 3 + pick(3)];
-    const injuredSlot = injury < INJURY_CHANCE ? breakSlot : null;
+    const injuredSlot = chance < INJURY_CHANCE ? breakSlot : null;
     const kick = injuredSlot === null && random() < 0.7 ? 1 + pick(RUNNERS - 2) : null;
-    return { order, passes, breakSlot, injuredSlot, kick, stops: [] };
+    return { order, passes, breakSlot, injuredSlot, kick, stops: [], finales: [] };
   };
   // Two passes can overlap in time. Draw again when one runner would go through a different runner.
   let race = draw();
   for (let tries = 0; tries < 100 && !isClear(race); tries++) race = draw();
-  return { ...race, stops: randomStops(random, race.injuredSlot !== null) };
+  const injury = race.injuredSlot !== null;
+  return { ...race, stops: randomStops(random, injury), finales: randomFinales(random, RUNNERS, injury) };
 }
 
 /** Smallest distance between two runners during the race, in SVG units. */
@@ -208,6 +213,7 @@ export type Runner = {
   reaction: number;
   celebrates: boolean;
   injured: boolean;
+  finale: FinaleName;
   /** How much the runner limps, from 0 to 1. */
   limp: number;
   /** How much the runner is in the break, from 0 to 1. */
@@ -292,8 +298,8 @@ export const settledAt = once((race: Race) =>
 export const cycleOf = (race: Race) => settledAt(race) + HOLD + LINE_UP_TIME;
 
 /** The runner who claps looks at the injured runner, or at the winner. */
-function facing({ stops, injuredSlot }: Race, place: number): 1 | -1 {
-  if (place !== 3) return 1;
+function facing({ stops, injuredSlot, finales }: Race, place: number): 1 | -1 {
+  if (finales[place] !== 'clap') return 1;
   const [me, other] = [stops[place], stops[injuredSlot === null ? 0 : RUNNERS - 1]].map((stop) => pointOnTrack(stop.distance, stop.lane));
   return (other.x > me.x ? 1 : -1) === me.forward ? 1 : -1;
 }
@@ -309,7 +315,7 @@ export function runnersAt(race: Race, next: Race, time: number): Runner[] {
     const injured = slot === race.injuredSlot;
     const sinceInjury = injured ? t - INJURY_TIME : -1;
     const finish = finishOf(race, slot);
-    const state = { place, injured, sinceInjury, heading: 1 as 1 | -1, reaction: 0, celebrates: false, limp: 0, blast: 0 };
+    const state = { place, injured, finale: race.finales[place], sinceInjury, heading: 1 as 1 | -1, reaction: 0, celebrates: false, limp: 0, blast: 0 };
 
     if (t < finish.time) {
       if (sinceInjury <= 0) {

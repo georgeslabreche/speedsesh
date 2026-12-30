@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest';
+import { INJURED, VICTORY } from './finales';
 import { FINISH, HALF_TURN, RUNNERS, cycleOf, newRace, pointOnTrack, runnersAt, standings, startAngle, type Race } from './race';
 
 /** Repeatable random numbers. */
@@ -78,6 +79,14 @@ describe('race', () => {
     for (const t of times(0.05, races[1])) {
       for (const r of runnersAt(races[1], races[2], t)) if (r.celebrates) expect([r.place, r.distance >= FINISH]).toEqual([0, true]);
     }
+  });
+  it('gives each runner a different reaction that agrees with the result', () => {
+    for (const race of races) {
+      expect(VICTORY).toContain(race.finales[0]);
+      expect(INJURED.includes(race.finales.at(-1)!)).toBe(race.injuredSlot !== null);
+      expect(new Set(race.finales).size).toBe(RUNNERS);
+    }
+    expect(new Set(races.map((race) => race.finales[0])).size).toBeGreaterThan(4);
   });
   it('uses different places for the reactions, and the figures do not overlap', () => {
     const spots = races.map((race) => race.stops.map((stop) => pointOnTrack(stop.distance, stop.lane)));
