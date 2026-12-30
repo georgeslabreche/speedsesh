@@ -36,8 +36,9 @@ describe('race', () => {
   });
   it('has races with and without an injury, and only the runner in the lead gets one', () => {
     const injured = races.filter((race) => race.injuredSlot !== null);
-    expect(injured.length).toBeGreaterThan(0);
-    expect(injured.length).toBeLessThan(races.length);
+    const chance = Array.from({ length: 600 }, (_, i) => newRace(seeded(i * 104729 + 1))).filter((race) => race.injuredSlot !== null).length / 600;
+    expect(chance).toBeGreaterThan(0.27);
+    expect(chance).toBeLessThan(0.39);
     for (const race of injured) {
       const id = race.order[race.injuredSlot!];
       const states = runnersAt(race, races[0], 11);
@@ -93,16 +94,11 @@ describe('race', () => {
     }
   });
   it('does not make a runner jump, also from one race to the next', () => {
-    const place = (race: Race, next: Race, t: number, id: number) => {
-      const r = runnersAt(race, next, t)[id];
-      return pointOnTrack(r.distance, r.lane);
-    };
+    const spots = (race: Race, next: Race, t: number) => runnersAt(race, next, t).map((r) => pointOnTrack(r.distance, r.lane));
     for (let i = 0; i < races.length - 2; i++) {
-      for (let id = 0; id < RUNNERS; id++) {
-        const path = [...times(0.05, races[i]).map((t) => place(races[i], races[i + 1], t, id)), place(races[i + 1], races[i + 2], 0, id)];
-        const steps = path.slice(1).map((p, n) => Math.hypot(p.x - path[n].x, p.y - path[n].y));
-        expect(Math.max(...steps)).toBeLessThan(13);
-      }
+      const path = [...times(0.05, races[i]).map((t) => spots(races[i], races[i + 1], t)), spots(races[i + 1], races[i + 2], 0)];
+      const steps = path.slice(1).flatMap((at, n) => at.map((p, id) => Math.hypot(p.x - path[n][id].x, p.y - path[n][id].y)));
+      expect(Math.max(...steps)).toBeLessThan(13);
     }
   });
 });

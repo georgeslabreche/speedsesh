@@ -70,6 +70,7 @@ const PACE = (FINISH - slotDistance(0)) / build(SPRINT_TIME);
 
 /** An injury to the runner in the lead occurs before the finish line. After it, the runner limps and crosses the finish line at a fixed time. */
 const INJURY_TIME = 10.1;
+const INJURY_CHANCE = 0.33;
 const SLOW_DOWN = 0.6;
 const LIMP_FINISH = 16;
 const LIMP_LANE = 3;
@@ -151,7 +152,7 @@ export function newRace(random: () => number = Math.random): Race {
     });
     // The runner who takes the lead is in one of the last three positions, so there is always a long pass.
     const breakSlot = lineAfter(passes)[RUNNERS - 3 + pick(3)];
-    const injuredSlot = injury < 0.5 ? breakSlot : null;
+    const injuredSlot = injury < INJURY_CHANCE ? breakSlot : null;
     const kick = injuredSlot === null && random() < 0.7 ? 1 + pick(RUNNERS - 2) : null;
     return { order, passes, breakSlot, injuredSlot, kick, stops: [] };
   };
@@ -276,8 +277,16 @@ function finishOf(race: Race, slot: number) {
 const brakeTime = (race: Race, slot: number) =>
   (2 * race.stops[finishOrder(race).indexOf(slot)].distance) / finishOf(race, slot).pace;
 /** Time when the last runner is in the final pose. */
-export const settledAt = (race: Race) =>
-  READY + POSE_TIME + Math.max(...race.order.map((_, slot) => finishOf(race, slot).time + brakeTime(race, slot)));
+export function settledAt(race: Race): number {
+  let time = settled.get(race);
+  if (time === undefined) {
+    time = READY + POSE_TIME + Math.max(...race.order.map((_, slot) => finishOf(race, slot).time + brakeTime(race, slot)));
+    settled.set(race, time);
+  }
+  return time;
+}
+/** The result for each race, because each frame uses it. */
+const settled = new WeakMap<Race, number>();
 /** Length of one race, from the start to the next start. */
 export const cycleOf = (race: Race) => settledAt(race) + HOLD + LINE_UP_TIME;
 
