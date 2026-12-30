@@ -42,17 +42,24 @@ describe('race', () => {
     for (const race of races.filter((r) => r.injuredSlot !== null)) {
       const id = race.order[race.injuredSlot!];
       expect(standings(race).at(-1)).toBe(id);
-      const states = runnersAt(race, races[0], 8.9);
+      const states = runnersAt(race, races[0], 10.7);
       if (race.injuredSlot === race.breakSlot) expect(Math.max(...states.map((r) => r.distance))).toBe(states[id].distance);
     }
   });
-  it('keeps the runners in lane 1 except the runner who breaks away and the injured runner', () => {
+  it('changes the order of the runners before one of them breaks away', () => {
+    const line = (race: Race, t: number) => {
+      const states = runnersAt(race, races[0], t);
+      return [...race.order].sort((a, b) => states[b].distance - states[a].distance).join();
+    };
+    const changed = races.filter((race) => new Set([3.9, 5.3, 6.7, 8].map((t) => line(race, t))).size >= 3);
+    expect(changed.length).toBeGreaterThan(races.length / 2);
+  });
+  it('does not let a runner go through a different runner', () => {
     for (const race of races) {
-      const apart = [race.breakSlot, race.injuredSlot].map((slot) => race.order[slot ?? -1]);
-      for (const t of times(0.05).filter((t) => t > 4.5 && t < 11)) {
-        runnersAt(race, races[0], t).forEach((r, id) => {
-          if (!apart.includes(id) && r.distance < FINISH) expect(r.lane).toBe(1);
-        });
+      const end = race.injuredSlot === null ? 13 : 10.8;
+      for (const t of times(0.1).filter((t) => t > 4 && t < end)) {
+        const at = runnersAt(race, races[0], t).map((r) => pointOnTrack(r.distance, r.lane));
+        at.forEach((p, i) => at.slice(i + 1).forEach((q) => expect(Math.hypot(p.x - q.x, p.y - q.y)).toBeGreaterThan(8)));
       }
     }
   });
