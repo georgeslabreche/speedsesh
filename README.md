@@ -1,6 +1,8 @@
 # Track Finder
 
-A static website that helps runners find the closest running track and the closest track run group. The first release covers New York City. The goal is 20 US running cities.
+A static website that helps runners find the closest running track and the closest track run group. It covers cities in the United States, Europe, South America, Africa and Asia.
+
+Open the site: https://georgeslabreche.github.io/track-finder/
 
 ## Data
 
@@ -16,3 +18,7 @@ npm run dev
 ```
 
 Run `npm run check`, `npm test` and `npm run build` before you open a pull request. Each change needs a GitHub issue. Pull requests are squash merged.
+
+## Publish
+
+Each merge to `main` starts the `Publish` workflow. It checks, tests and builds the site and then publishes it on GitHub Pages.
