@@ -45,6 +45,8 @@ const MINIMUM_DIAGONAL = 15;
 /** Diagonal, in meters, of the smallest outdoor track that the site shows. It agrees with a 200 m loop. */
 const MINIMUM_OUTDOOR_DIAGONAL = 90;
 const MINIMUM_OUTDOOR_MILES = 0.12;
+/** Diagonal, in meters, of the largest place that can name a track. The bounds of a larger park include other streets. */
+const MAXIMUM_PLACE_DIAGONAL = 1200;
 /** Maximum distance, in meters, between an official track and its OpenStreetMap shape. */
 const OFFICIAL_MATCH_DISTANCE = 200;
 /** Maximum distance, in meters, between a city facility and its OpenStreetMap shape. */
@@ -89,7 +91,7 @@ export function nameFor(track: OsmElement, places: OsmElement[]): string {
   if (track.tags.name) return track.tags.name;
   const c = center(track.bounds!);
   const around = places
-    .filter((p) => p.bounds && contains(p.bounds, c))
+    .filter((p) => p.bounds && diagonal(p.bounds) <= MAXIMUM_PLACE_DIAGONAL && contains(p.bounds, c))
     .sort((a, b) => diagonal(a.bounds!) - diagonal(b.bounds!));
   if (around.length) return around[0].tags.name;
   const near = places
