@@ -1,2 +1,15 @@
 # Track run groups. See docs/DATA-GUIDE.md before you edit this file.
-groups: []
+groups:
+  - id: endurance-colombia
+    name: Endurance Colombia
+    website: https://endurance.com.co/
+    social:
+      instagram: https://www.instagram.com/enduranceteam.co/
+      facebook: https://www.facebook.com/endurancecolombia
+    logo: { file: endurance-colombia.png, source: "https://endurance.com.co/club-de-entrenamiento/" }
+    visitors: unknown
+    visitorNote: New runners first have a video call with the head coach. Track access is part of the program. The website does not state a rule for visitors.
+    source: https://endurance.com.co/club-de-entrenamiento/
+    lastChecked: 2026-12-30
+    sessions:
+      - { day: wednesday, time: "06:00", tracks: [osm-relation-5144248], workout: Coached track session }

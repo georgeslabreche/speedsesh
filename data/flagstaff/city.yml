@@ -7,3 +7,10 @@ zoom: 13
 # Start points for a visitor who does not share a location. Coordinates are approximate.
 areas:
   - { id: center, name: City center, lat: 35.1983, lon: -111.6513 }
+  - { id: downtown, name: Downtown, lat: 35.1978, lon: -111.6485 }
+  - { id: southside, name: Southside, lat: 35.1940, lon: -111.6480 }
+  - { id: nau, name: Northern Arizona University, lat: 35.1885, lon: -111.6540 }
+  - { id: sunnyside, name: Sunnyside, lat: 35.2100, lon: -111.6280 }
+  - { id: east-flagstaff, name: East Flagstaff, lat: 35.2210, lon: -111.5950 }
+  - { id: woodlands-village, name: Woodlands Village, lat: 35.1800, lon: -111.6700 }
+  - { id: ponderosa-trails, name: Ponderosa Trails, lat: 35.1520, lon: -111.6790 }

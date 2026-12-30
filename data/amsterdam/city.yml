@@ -7,3 +7,12 @@ zoom: 12
 # Start points for a visitor who does not share a location. Coordinates are approximate.
 areas:
   - { id: center, name: City center, lat: 52.36, lon: 4.9 }
+  - { id: centraal-station, name: Centraal Station, lat: 52.3791, lon: 4.9003 }
+  - { id: jordaan, name: Jordaan, lat: 52.3747, lon: 4.8805 }
+  - { id: de-pijp, name: De Pijp, lat: 52.3547, lon: 4.8937 }
+  - { id: museumkwartier, name: Museumkwartier, lat: 52.3584, lon: 4.8811 }
+  - { id: oud-west, name: Oud-West, lat: 52.3659, lon: 4.8695 }
+  - { id: amsterdam-oost, name: Amsterdam-Oost, lat: 52.3597, lon: 4.9268 }
+  - { id: amsterdam-noord, name: Amsterdam-Noord, lat: 52.3906, lon: 4.9187 }
+  - { id: zuidas, name: Zuidas, lat: 52.3389, lon: 4.8728 }
+  - { id: ams, name: Schiphol Airport, lat: 52.3105, lon: 4.7683 }

@@ -1,0 +1,26 @@
+# Tracks in YMCAs, private clubs and other facilities. See docs/DATA-GUIDE.md before you edit this file.
+facilities:
+  - id: decatur-family-ymca
+    name: Decatur Family YMCA
+    lat: 33.78738
+    lon: -84.30739
+    size: unknown
+    setting: indoor
+    access: private
+    accessNote: YMCA membership or a day pass can be necessary. Ask the branch.
+    address: "1100 Clairemont Avenue, Decatur"
+    website: https://ymcaatlanta.org/locations/decatur-family-ymca
+    source: https://ymcaatlanta.org/locations/decatur-family-ymca
+
+  - id: georgia-tech-crc
+    name: Georgia Tech Campus Recreation Center
+    lat: 33.77553
+    lon: -84.40395
+    size: unknown
+    setting: indoor
+    access: private
+    accessNote: University facility. Ask about guest access.
+    address: "750 Ferst Drive NW, Atlanta"
+    website: https://crc.gatech.edu/facilities-equipment/
+    source: https://crc.gatech.edu/facilities-equipment/
+

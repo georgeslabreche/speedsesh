@@ -7,3 +7,14 @@ zoom: 11
 # Start points for a visitor who does not share a location. Coordinates are approximate.
 areas:
   - { id: center, name: City center, lat: 41.8781, lon: -87.6598 }
+  - { id: the-loop, name: The Loop, lat: 41.8819, lon: -87.6278 }
+  - { id: river-north, name: River North, lat: 41.8924, lon: -87.6341 }
+  - { id: streeterville, name: Streeterville, lat: 41.8930, lon: -87.6200 }
+  - { id: west-loop, name: West Loop, lat: 41.8825, lon: -87.6470 }
+  - { id: lincoln-park, name: Lincoln Park, lat: 41.9214, lon: -87.6513 }
+  - { id: lakeview, name: Lakeview, lat: 41.9400, lon: -87.6530 }
+  - { id: wicker-park, name: Wicker Park, lat: 41.9088, lon: -87.6796 }
+  - { id: uptown, name: Uptown, lat: 41.9660, lon: -87.6550 }
+  - { id: hyde-park, name: Hyde Park, lat: 41.7943, lon: -87.5907 }
+  - { id: oak-park, name: Oak Park, lat: 41.8850, lon: -87.7845 }
+  - { id: midway-airport, name: Midway Airport, lat: 41.7868, lon: -87.7522 }

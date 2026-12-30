@@ -1,0 +1,12 @@
+name: Iten and Eldoret
+region: Africa
+timezone: Africa/Nairobi
+center: { lat: 0.59, lon: 35.39 }
+radiusKm: 26
+zoom: 10
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: iten, name: Iten, lat: 0.6703, lon: 35.5081 }
+  - { id: eldoret-town, name: Eldoret town, lat: 0.5143, lon: 35.2698 }
+  - { id: kapsabet-road-eldoret, name: "Kapsabet Road, Eldoret", lat: 0.49, lon: 35.26 }
+  - { id: eldoret-international-airport, name: Eldoret International Airport, lat: 0.4045, lon: 35.2389 }

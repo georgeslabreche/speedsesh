@@ -7,3 +7,14 @@ zoom: 12
 # Start points for a visitor who does not share a location. Coordinates are approximate.
 areas:
   - { id: center, name: City center, lat: 38.7369, lon: -9.1427 }
+  - { id: baixa, name: "Baixa / Chiado", lat: 38.711, lon: -9.139 }
+  - { id: alfama, name: "Alfama", lat: 38.712, lon: -9.13 }
+  - { id: principe-real, name: "Príncipe Real", lat: 38.716, lon: -9.149 }
+  - { id: avenida, name: "Avenida da Liberdade", lat: 38.72, lon: -9.1455 }
+  - { id: saldanha, name: "Saldanha", lat: 38.735, lon: -9.145 }
+  - { id: campo-de-ourique, name: "Campo de Ourique", lat: 38.718, lon: -9.166 }
+  - { id: alcantara, name: "Alcântara", lat: 38.705, lon: -9.175 }
+  - { id: belem, name: "Belém", lat: 38.697, lon: -9.206 }
+  - { id: alvalade, name: "Alvalade", lat: 38.753, lon: -9.144 }
+  - { id: parque-das-nacoes, name: "Parque das Nações", lat: 38.768, lon: -9.095 }
+  - { id: aeroporto, name: "Aeroporto de Lisboa", lat: 38.77, lon: -9.129 }

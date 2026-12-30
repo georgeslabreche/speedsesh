@@ -7,3 +7,11 @@ zoom: 13
 # Start points for a visitor who does not share a location. Coordinates are approximate.
 areas:
   - { id: center, name: City center, lat: 40.015, lon: -105.2705 }
+  - { id: downtown, name: Downtown / Pearl Street, lat: 40.018, lon: -105.278 }
+  - { id: university-hill, name: University Hill, lat: 40.0075, lon: -105.276 }
+  - { id: cu-boulder, name: CU Boulder, lat: 40.0076, lon: -105.2659 }
+  - { id: north-boulder, name: North Boulder, lat: 40.048, lon: -105.281 }
+  - { id: south-boulder, name: South Boulder, lat: 39.983, lon: -105.249 }
+  - { id: table-mesa, name: Table Mesa, lat: 39.985, lon: -105.26 }
+  - { id: chautauqua, name: Chautauqua, lat: 39.999, lon: -105.281 }
+  - { id: gunbarrel, name: Gunbarrel, lat: 40.064, lon: -105.19 }

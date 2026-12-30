@@ -7,3 +7,14 @@ zoom: 11
 # Start points for a visitor who does not share a location. Coordinates are approximate.
 areas:
   - { id: center, name: City center, lat: 34.0522, lon: -118.32 }
+  - { id: downtown, name: Downtown (DTLA), lat: 34.0450, lon: -118.2520 }
+  - { id: koreatown, name: Koreatown, lat: 34.0618, lon: -118.3000 }
+  - { id: hollywood, name: Hollywood, lat: 34.1000, lon: -118.3290 }
+  - { id: west-hollywood, name: West Hollywood, lat: 34.0900, lon: -118.3700 }
+  - { id: silver-lake, name: Silver Lake, lat: 34.0870, lon: -118.2700 }
+  - { id: santa-monica, name: Santa Monica, lat: 34.0195, lon: -118.4912 }
+  - { id: venice, name: Venice, lat: 33.9900, lon: -118.4600 }
+  - { id: culver-city, name: Culver City, lat: 34.0211, lon: -118.3965 }
+  - { id: burbank, name: Burbank, lat: 34.1808, lon: -118.3090 }
+  - { id: pasadena, name: Pasadena, lat: 34.1478, lon: -118.1445 }
+  - { id: airport, name: Los Angeles International Airport (LAX), lat: 33.9430, lon: -118.4080 }

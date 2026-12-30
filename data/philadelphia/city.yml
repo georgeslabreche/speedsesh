@@ -7,3 +7,12 @@ zoom: 12
 # Start points for a visitor who does not share a location. Coordinates are approximate.
 areas:
   - { id: center, name: City center, lat: 39.98, lon: -75.16 }
+  - { id: center-city, name: Center City, lat: 39.9520, lon: -75.1640 }
+  - { id: old-city, name: Old City, lat: 39.9510, lon: -75.1440 }
+  - { id: university-city, name: University City, lat: 39.9530, lon: -75.1930 }
+  - { id: fishtown, name: Fishtown, lat: 39.9720, lon: -75.1340 }
+  - { id: fairmount, name: Fairmount, lat: 39.9670, lon: -75.1730 }
+  - { id: south-philly, name: South Philly, lat: 39.9250, lon: -75.1650 }
+  - { id: manayunk, name: Manayunk, lat: 40.0260, lon: -75.2240 }
+  - { id: chestnut-hill, name: Chestnut Hill, lat: 40.0760, lon: -75.2070 }
+  - { id: phl-airport, name: Philadelphia International Airport, lat: 39.8744, lon: -75.2424 }

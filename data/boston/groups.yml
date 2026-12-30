@@ -1,2 +1,122 @@
 # Track run groups. See docs/DATA-GUIDE.md before you edit this file.
-groups: []
+groups:
+  - id: heartbreak-hill-running-company
+    name: Heartbreak Hill Running Company
+    website: https://heartbreak.run/pages/boston
+    social:
+      instagram: https://www.instagram.com/heartbreak.run/
+      facebook: https://www.facebook.com/heartbreakhillrunningcompany/
+      x: https://x.com/heartbreakrunco
+    logo: { file: heartbreak-hill-running-company.png, source: "https://heartbreak.run/" }
+    visitors: unknown
+    visitorNote: The store lists this as a free weekly session with six pace groups. It does not mention visitors.
+    cost: Free
+    source: https://heartbreak.run/pages/boston
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "06:34"
+        tracks: [reggie-lewis-center]
+        season: { from: "01-01", to: "04-20" }
+        workout: Coached track workout with pacers
+        note: From January to the Boston Marathon in April.
+      - day: tuesday
+        time: "06:34"
+        tracks: [osm-relation-10076749]
+        season: { from: "06-01", to: "10-12" }
+        workout: Coached track workout with pacers
+        note: From June to the Chicago Marathon in October. The page says only MIT. Confirm the track with the store.
+
+  - id: somerville-road-runners
+    name: Somerville Road Runners
+    website: https://www.srr.org/
+    social:
+      instagram: https://www.instagram.com/somervilleroadrunners/
+      facebook: https://www.facebook.com/groups/somervilleroadunners/
+      x: https://x.com/SomervilleRR
+    logo: { file: somerville-road-runners.png, source: "https://www.srr.org/", background: "#1b1b1f" }
+    visitors: welcome
+    visitorNote: You can come to a session as a guest to try the club. Regular attendance needs a membership.
+    cost: Membership is $50 a year. The website does not state a guest fee.
+    source: https://www.srr.org/track
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "19:30"
+        tracks: [mit-johnson-track]
+        starts: "2027-01-05"
+        workout: Coached track workout
+        note: The club plans to start again on January 5, 2027 after a break. The page says only MIT, and the home page says indoors. In fall 2026 the workout was at Tufts at 7 PM.
+
+  - id: community-running
+    name: Community Running
+    website: https://communityrunning.org/
+    social:
+      instagram: https://www.instagram.com/communityrunning/
+      facebook: https://www.facebook.com/CommunityRunning/
+    logo: { file: community-running.png, source: "https://communityrunning.org/" }
+    visitors: welcome
+    visitorNote: Everyone can come and try the club. After 2 workouts, the club asks you to join.
+    cost: Free for the first 2 workouts. Membership is $200 a year or $120 for six months.
+    source: https://communityrunning.org/our-weekly-workouts/
+    lastChecked: 2026-12-30
+    sessions:
+      - day: monday
+        time: "19:15"
+        tracks: [mit-johnson-track, osm-relation-10076749]
+        workout: Coached workout for short and long distances
+        note: Indoors at the Johnson Athletic Center from November to about mid April. Outdoors at the MIT track for the rest of the year.
+      - day: wednesday
+        time: "19:15"
+        tracks: [mit-johnson-track, osm-relation-3475108]
+        workout: Coached workout for short and long distances
+        note: Indoors at the Johnson Athletic Center from November to about mid April. In the 2026 outdoor season the club used the Harvard track from April 22. Confirm the 2027 dates.
+
+  - id: cambridge-running-club
+    name: Cambridge Running Club
+    website: https://www.cambridgerunning.org/
+    social:
+      instagram: https://www.instagram.com/cambridgerunning/
+      facebook: https://www.facebook.com/groups/2385139298
+    logo: { file: cambridge-running-club.png, source: "https://www.cambridgerunning.org/" }
+    visitors: unknown
+    visitorNote: Prospective members can try a Thursday workout. Fill out the trial form first. The website does not mention short-term visitors.
+    source: https://www.cambridgerunning.org/join/
+    lastChecked: 2026-12-30
+    sessions:
+      - day: thursday
+        time: "19:30"
+        tracks: [mit-johnson-track]
+        season: { from: "11-01", to: "04-15" }
+        workout: Coached track workout in pace groups
+        note: Winter only. The club does not state the dates of the season.
+      - day: thursday
+        time: "19:00"
+        tracks: [osm-relation-3475108]
+        season: { from: "04-16", to: "10-31" }
+        workout: Coached track workout in pace groups
+        note: Summer only. The club does not state the dates of the season.
+
+  - id: forest-hills-runners
+    name: Forest Hills Runners
+    website: https://fhrunners.com/
+    social: { instagram: https://www.instagram.com/fhrunners/ }
+    logo: { file: forest-hills-runners.png, source: "https://fhrunners.com/" }
+    visitors: welcome
+    visitorNote: All levels are welcome, and no track experience is necessary.
+    cost: Free
+    source: https://fhrunners.com/run-with-us/
+    lastChecked: 2026-12-30
+    sessions:
+      - day: thursday
+        time: "19:30"
+        tracks: [reggie-lewis-center]
+        season: { from: "11-15", to: "03-31" }
+        workout: Track night. Bring a workout or join another runner.
+        note: Winter only. The club does not state the dates of the season.
+      - day: thursday
+        time: "19:00"
+        tracks: [osm-relation-11905419]
+        season: { from: "04-01", to: "11-14" }
+        workout: Track night. Bring a workout or join another runner.
+        note: Not in winter. Meet near the picnic tables on the southwest side of the track.

@@ -19,7 +19,9 @@ The site has no database. Each city has a folder in `data/`. The build reads the
 4. Do not include `cost` when the club does not state it.
 5. Add the `social` addresses of the club for `instagram`, `facebook` and `x`. Leave out a network when the club has no profile there.
 6. Use a 24-hour time in quotation marks, for example `"18:30"`.
-7. Set `source` to the page that states the schedule. Set `lastChecked` to the date of the check.
+7. Set `season` when the club runs only in some months, for example `season: { from: "05-01", to: "09-30" }`. If the club does not state the dates, use approximate dates and say so in `note`.
+8. Set `starts` to the first date after a break, for example `starts: "2027-01-05"`.
+9. Set `source` to the page that states the schedule. Set `lastChecked` to the date of the check.
 
 Put the logo in `public/logos/` as a PNG file. Take the logo from the website of the club and record that page in `logo.source`. Remove the logo if the club requests it.
 

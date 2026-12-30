@@ -1,2 +1,70 @@
 # Track run groups. See docs/DATA-GUIDE.md before you edit this file.
-groups: []
+groups:
+  - id: tmirce-atx
+    name: "The Most Informal Running Club Ever: Austin"
+    website: https://www.meetup.com/austin-informal-running-club-home-of-tmirce-atx/
+    social: { facebook: https://www.facebook.com/groups/tmirceatx/ }
+    visitors: welcome
+    visitorNote: Runners of all abilities are welcome. RSVP on Meetup.
+    source: https://www.meetup.com/austin-informal-running-club-home-of-tmirce-atx/
+    lastChecked: 2026-12-30
+    sessions:
+      - day: monday
+        time: "19:30"
+        tracks: [osm-relation-8300714]
+        workout: Speed work
+        note: The club returned to this track after a period at a different track. Check Meetup for the place before you go.
+
+  - id: ship-of-fools
+    name: The Ship of Fools
+    website: https://alsshipoffools.com/
+    social:
+      instagram: https://www.instagram.com/atxrunners/
+      facebook: https://www.facebook.com/FreeRunningClubATX
+    logo: { file: ship-of-fools.png, source: "https://atxrunners.org" }
+    visitors: welcome
+    visitorNote: The group says that newcomers are always welcome. Sign the online waiver before your first workout.
+    cost: Free
+    source: https://alsshipoffools.com/weekly-runs/tuesdays/
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "18:00"
+        tracks: [osm-relation-12400376]
+        workout: Drills and repeats of 400 to 1600 meters
+        note: Meet at West 10th Street and Norwalk Lane, a short walk from the O. Henry Middle School track. The group does not name the track on its page. A 2026 event page gives West 10th Street and Wayside Drive as the meeting point. Read the plan for the week on the website before you go.
+
+  - id: trackrat-sprint-club
+    name: TRACKRAT Sprint Club
+    website: https://www.trackratsprint.club/
+    social:
+      instagram: https://www.instagram.com/trackratsprintclub/
+      x: https://x.com/trackratsprints
+    logo: { file: trackrat-sprint-club.png, source: "https://www.trackratsprint.club/" }
+    visitors: welcome
+    visitorNote: All speeds are welcome. Sign the waiver once and then come to a session.
+    cost: Free
+    source: https://www.trackratsprint.club/schedule
+    lastChecked: 2026-12-30
+    sessions:
+      - day: sunday
+        time: "08:30"
+        tracks: [osm-relation-16256156]
+        workout: "Sprints, ladders and speed work of up to 400 meters"
+        note: The warm-up is from 8:30 to 9:00 AM and the workout is from 9:00 to 10:00 AM. The Thursday workout is paused until spring.
+
+  - id: adult-track-club
+    name: Adult Track Club
+    website: https://sweatpals.com/event/adult-track-club
+    social: { instagram: https://www.instagram.com/adult_track_club/ }
+    visitors: welcome
+    visitorNote: Adults of all levels are welcome. Book on SweatPals.
+    cost: Donation
+    source: https://sweatpals.com/event/adult-track-club
+    lastChecked: 2026-12-30
+    sessions:
+      - day: sunday
+        time: "13:30"
+        tracks: [osm-relation-8298847]
+        workout: Drills and sprints of 60 to 200 meters
+        note: The time comes from the event page of the club on SweatPals. Confirm it there before you go.

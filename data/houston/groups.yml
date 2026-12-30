@@ -1,2 +1,81 @@
 # Track run groups. See docs/DATA-GUIDE.md before you edit this file.
-groups: []
+groups:
+  - id: houston-harriers
+    name: Houston Harriers
+    website: https://www.houstonharriers.com/
+    social: { instagram: https://www.instagram.com/houstonharriers/ }
+    logo: { file: houston-harriers.png, source: "https://www.houstonharriers.com/" }
+    visitors: welcome
+    visitorNote: The Heylo page of the club says that newcomers are always welcome.
+    source: https://www.houstonharriers.com/
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "18:00"
+        tracks: [osm-relation-8275803]
+        season: { from: "10-01", to: "06-30" }
+        workout: Coached track workout
+        note: October to June only. There is no session at Christmas or New Year. Warm up before 6:00 PM, because the workout starts promptly. In the other months the club runs hills near Buffalo Bayou.
+
+  - id: soleties-run-club
+    name: SoleTies Run Club
+    website: https://soletiesrunclub.com/
+    social: { instagram: https://www.instagram.com/soleties.runclub/ }
+    logo: { file: soleties-run-club.png, source: "https://soletiesrunclub.com/" }
+    visitors: welcome
+    visitorNote: The weekly runs are open to all. The club asks you to sign a waiver.
+    cost: Free
+    source: https://soletiesrunclub.com/
+    lastChecked: 2026-12-30
+    sessions:
+      - day: monday
+        time: "19:00"
+        tracks: [osm-relation-18619433]
+        workout: Speed intervals
+        note: The club calls the place "Memorial Track". Memorial Park has two timing tracks. Ask the club if you are not sure which one is in use.
+
+  - id: runners-high-club
+    name: Runner's High Club
+    website: https://runsignup.com/Race/RunnersHighClubTrainingprograms
+    logo: { file: runners-high-club.png, source: "https://runsignup.com/Race/RunnersHighClubTrainingprograms/Page-24" }
+    visitors: unknown
+    visitorNote: The track workouts are part of a paid marathon and half marathon program. Ask the club about guests.
+    source: https://runsignup.com/Race/RunnersHighClubTrainingprograms/Page-24
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "05:30"
+        tracks: [osm-relation-18619433]
+        season: { from: "09-01", to: "12-31" }
+        workout: Coached track workout
+        note: September to the end of December only. Warm up for 20 to 30 minutes before you arrive.
+      - day: tuesday
+        time: "18:30"
+        tracks: [osm-relation-18619433]
+        season: { from: "09-01", to: "12-31" }
+        workout: Coached track workout
+        note: September to the end of December only. Warm up for 20 to 30 minutes before you arrive.
+
+  - id: in-flight-running
+    name: In Flight Running
+    website: https://www.inflightrunning.com/
+    social:
+      instagram: https://www.instagram.com/inflightrunning/
+      facebook: https://www.facebook.com/inflightrunning
+      x: https://x.com/inflightrunning
+    logo: { file: in-flight-running.png, source: "https://www.inflightrunning.com/" }
+    visitors: members
+    visitorNote: The club is for members only and does not offer drop-in runs.
+    source: https://www.inflightrunning.com/where-we-run-houston-tx
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "05:15"
+        tracks: [osm-relation-18619433]
+        workout: Coached intervals of 200 to 1600 meters
+        note: Every other Tuesday in season. On the other Tuesdays the club runs hills.
+      - day: tuesday
+        time: "18:00"
+        tracks: [osm-relation-18619433]
+        workout: Coached intervals of 200 to 1600 meters
+        note: Every other Tuesday in season. On the other Tuesdays the club runs hills.

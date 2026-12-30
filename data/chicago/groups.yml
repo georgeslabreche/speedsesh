@@ -1,2 +1,95 @@
 # Track run groups. See docs/DATA-GUIDE.md before you edit this file.
-groups: []
+groups:
+  - id: 2sday
+    name: 2SDAY
+    website: https://www.instagram.com/2sday.545/
+    social: { instagram: https://www.instagram.com/2sday.545/ }
+    visitors: unknown
+    visitorNote: The group describes itself as friends who run on the track. It gives a WhatsApp link on Instagram.
+    source: https://www.instagram.com/2sday.545/
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "05:45"
+        tracks: [osm-relation-4719243]
+        workout: Group track session
+        note: The group calls it the Montrose Track. Check Instagram before you go in winter.
+
+  - id: cara-tuesday-night-track
+    name: CARA Tuesday Night Track
+    website: https://www.cararuns.org/tracktuesday
+    social:
+      instagram: https://www.instagram.com/cararuns/
+      facebook: https://www.facebook.com/ChicagoAreaRunnersAssociation
+    logo: { file: cara-tuesday-night-track.png, source: "https://www.cararuns.org/" }
+    visitors: welcome
+    visitorNote: The workouts are open to everyone, and all paces are welcome. Sign up on the website.
+    cost: Free. The club suggests a donation of $35.
+    source: https://www.cararuns.org/tracktuesday
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "18:30"
+        tracks: [osm-relation-2388400]
+        season: { from: "03-10", to: "10-13" }
+        workout: Coached intervals of 1.5 to 3 miles in pace groups
+        note: Not in winter. The 2026 sessions were from March 10 to October 13, with short breaks. The page does not give the 2027 dates.
+
+  - id: cara-winter-marathon-training
+    name: CARA Winter Marathon Training
+    website: https://www.cararuns.org/wintermarathon
+    social:
+      instagram: https://www.instagram.com/cararuns/
+      facebook: https://www.facebook.com/ChicagoAreaRunnersAssociation
+    logo: { file: cara-winter-marathon-training.png, source: "https://www.cararuns.org/" }
+    visitors: members
+    visitorNote: The track workouts are for people who register for the training program.
+    cost: The program is $200, or $170 for CARA members.
+    source: https://www.cararuns.org/wintermarathon
+    lastChecked: 2026-12-30
+    sessions:
+      - day: wednesday
+        time: "18:30"
+        tracks: [osm-relation-4719243]
+        season: { from: "12-21", to: "04-25" }
+        workout: Coached track workout
+        note: The program is from December 21, 2026 to April 25, 2027.
+
+  - id: grit-endurance
+    name: Grit Endurance
+    website: https://www.gritendurance.com/
+    social: { instagram: https://www.instagram.com/gritendurance/ }
+    logo: { file: grit-endurance.png, source: "https://www.gritendurance.com/" }
+    visitors: members
+    visitorNote: The workouts are included with the membership. The page does not mention single visits.
+    cost: $199 a year
+    source: https://www.gritendurance.com/track
+    lastChecked: 2026-12-30
+    sessions:
+      - day: wednesday
+        time: "06:00"
+        tracks: [osm-relation-4719243]
+        season: { from: "04-01", to: "10-31" }
+        workout: Coached speed workout for all levels
+        note: April to October only. The page gives the place as Montrose and Lake Shore Drive. Confirm the meeting point.
+      - day: wednesday
+        time: "18:00"
+        tracks: [osm-relation-15450001]
+        season: { from: "04-01", to: "10-31" }
+        workout: Coached speed workout for all levels
+        note: April to October only.
+
+  - id: oak-park-runners-club
+    name: Oak Park Runners Club
+    website: https://runsignup.com/MemberOrg/OakParkRunnersClub
+    logo: { file: oak-park-runners-club.png, source: "https://runsignup.com/MemberOrg/OakParkRunnersClub" }
+    visitors: unknown
+    source: https://runsignup.com/MemberOrg/OakParkRunnersClub/Page/MapsSchedule
+    lastChecked: 2026-12-30
+    sessions:
+      - day: wednesday
+        time: "18:30"
+        tracks: [osm-relation-2641646]
+        season: { from: "04-01", to: "10-31" }
+        workout: Weekly club session at the track
+        note: April to October only. From January to March the club meets at Lindberg Park, not at a track.

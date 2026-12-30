@@ -1,0 +1,19 @@
+name: Seoul
+region: Asia
+timezone: Asia/Seoul
+center: { lat: 37.55, lon: 126.99 }
+radiusKm: 17
+zoom: 11
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: myeongdong, name: Myeongdong, lat: 37.5636, lon: 126.985 }
+  - { id: jongno, name: Jongno, lat: 37.5704, lon: 126.992 }
+  - { id: hongdae, name: Hongdae, lat: 37.5563, lon: 126.9236 }
+  - { id: itaewon, name: Itaewon, lat: 37.5345, lon: 126.9946 }
+  - { id: gangnam, name: Gangnam, lat: 37.4979, lon: 127.0276 }
+  - { id: jamsil, name: Jamsil, lat: 37.5133, lon: 127.1001 }
+  - { id: yeouido, name: Yeouido, lat: 37.5216, lon: 126.9242 }
+  - { id: seongsu, name: Seongsu, lat: 37.5446, lon: 127.056 }
+  - { id: dongdaemun, name: Dongdaemun, lat: 37.571, lon: 127.0095 }
+  - { id: mokdong, name: Mokdong, lat: 37.53, lon: 126.875 }
+  - { id: gimpo-international-airport, name: Gimpo International Airport, lat: 37.5587, lon: 126.7945 }

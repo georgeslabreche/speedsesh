@@ -7,3 +7,11 @@ zoom: 12
 # Start points for a visitor who does not share a location. Coordinates are approximate.
 areas:
   - { id: center, name: City center, lat: -33.4489, lon: -70.63 }
+  - { id: santiago-centro, name: Santiago Centro, lat: -33.4400, lon: -70.6530 }
+  - { id: lastarria, name: Barrio Lastarria, lat: -33.4380, lon: -70.6400 }
+  - { id: bellavista, name: Barrio Bellavista, lat: -33.4325, lon: -70.6350 }
+  - { id: providencia, name: Providencia, lat: -33.4260, lon: -70.6130 }
+  - { id: el-golf, name: El Golf, lat: -33.4150, lon: -70.5980 }
+  - { id: las-condes, name: Las Condes, lat: -33.4080, lon: -70.5670 }
+  - { id: vitacura, name: Vitacura, lat: -33.3900, lon: -70.5750 }
+  - { id: nunoa, name: Ñuñoa, lat: -33.4560, lon: -70.5950 }

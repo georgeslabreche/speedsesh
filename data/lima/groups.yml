@@ -1,2 +1,36 @@
 # Track run groups. See docs/DATA-GUIDE.md before you edit this file.
-groups: []
+groups:
+  - id: crema-runners
+    name: Crema Runners
+    website: https://docs.google.com/forms/d/e/1FAIpQLSeBcbMw1fkJVT6GKAQBGhbERrDPaGNG-RvYfFsT252Uwq7ZfA/viewform
+    social: { instagram: https://www.instagram.com/cremarunnersoficial/ }
+    visitors: welcome
+    visitorNote: Basic, intermediate and advanced runners can come. Sign up with the form of the club.
+    source: https://docs.google.com/forms/d/e/1FAIpQLSeBcbMw1fkJVT6GKAQBGhbERrDPaGNG-RvYfFsT252Uwq7ZfA/viewform
+    lastChecked: 2026-12-30
+    sessions:
+      - { day: wednesday, time: "20:00", tracks: [osm-relation-9219756], workout: Speed intervals and technique with a coach }
+      - { day: friday, time: "20:00", tracks: [osm-relation-9219756], workout: Speed intervals and technique with a coach }
+
+  - id: penta-run
+    name: Penta Run
+    website: https://sites.google.com/view/pentarunperu
+    social:
+      instagram: https://www.instagram.com/pentarunperu/
+      facebook: https://www.facebook.com/pentarunperu
+    visitors: unknown
+    visitorNote: Training is free. The page gives WhatsApp numbers for questions but does not state a rule for visitors.
+    cost: Free
+    source: https://sites.google.com/view/pentarunperu/sedes/jes%C3%BAs-mar%C3%ADa
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "20:00"
+        tracks: [osm-relation-15470940]
+        workout: Group training
+        note: Meet at 7:30 PM at the athletics track in Campo de Marte. Use the entrance on Jirón Nazca.
+      - day: thursday
+        time: "20:00"
+        tracks: [osm-relation-15470940]
+        workout: Group training
+        note: Meet at 7:30 PM at the athletics track in Campo de Marte. Use the entrance on Jirón Nazca.

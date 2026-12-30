@@ -1,0 +1,16 @@
+name: Osaka
+region: Asia
+timezone: Asia/Tokyo
+center: { lat: 34.67, lon: 135.5 }
+radiusKm: 15
+zoom: 12
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: umeda, name: Umeda, lat: 34.7025, lon: 135.4959 }
+  - { id: namba, name: Namba, lat: 34.667, lon: 135.501 }
+  - { id: shinsaibashi, name: Shinsaibashi, lat: 34.675, lon: 135.501 }
+  - { id: shin-osaka, name: Shin-Osaka, lat: 34.7335, lon: 135.5002 }
+  - { id: tennoji, name: Tennoji, lat: 34.6466, lon: 135.5133 }
+  - { id: osaka-castle, name: Osaka Castle, lat: 34.6873, lon: 135.5262 }
+  - { id: nagai, name: Nagai, lat: 34.61, lon: 135.518 }
+  - { id: bay-area, name: Bay Area, lat: 34.6545, lon: 135.429 }

@@ -1,2 +1,50 @@
 # Track run groups. See docs/DATA-GUIDE.md before you edit this file.
-groups: []
+groups:
+  - id: san-diego-track-club
+    name: San Diego Track Club
+    website: https://www.sandiegotrackclub.org/
+    social:
+      instagram: https://www.instagram.com/sandiegotrackclub/
+      facebook: https://www.facebook.com/SanDiegoTrackClub
+    logo: { file: san-diego-track-club.png, source: "https://www.sandiegotrackclub.org/" }
+    visitors: welcome
+    visitorNote: The club says that people who are new to San Diego or visiting can join a workout.
+    cost: Free to try. Runners who come regularly are encouraged to become members.
+    source: https://organizations.hakuapp.com/sites/organization_sites/189491713802c3494fa3/blogs/819
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "18:00"
+        tracks: [osm-relation-7854374]
+        starts: "2027-01-12"
+        workout: "Coached intervals, with groups A, B and C"
+        note: On January 5, 2027 the session is at Mission Bay High School. From January 12 it is at San Diego State University. The track season is from fall to early June. The venue can change, so check the Strava page of the club.
+
+  - id: la-jolla-track-club
+    name: La Jolla Track Club
+    website: https://www.strava.com/clubs/1206817
+    social: { instagram: https://www.instagram.com/ljtrackclub/ }
+    visitors: unknown
+    visitorNote: The club says that the workouts are for all fitness levels. It does not state a visitor policy.
+    source: https://www.strava.com/clubs/1206817
+    lastChecked: 2026-12-30
+    sessions:
+      - { day: tuesday, time: "17:30", tracks: [osm-relation-5318981], workout: Track workout }
+
+  - id: tri-club-san-diego
+    name: Triathlon Club of San Diego
+    website: https://www.triclubsandiego.org/
+    social:
+      instagram: https://www.instagram.com/triclubsandiego/
+      facebook: https://www.facebook.com/triclubsandiego/
+    logo: { file: tri-club-san-diego.png, source: "https://www.triclubsandiego.org/" }
+    visitors: unknown
+    visitorNote: The workout is for all levels and you do not need to RSVP. The club does not state if people who are not members can come.
+    source: https://www.triclubsandiego.org/calendar/events/611-track-workout/20261231
+    lastChecked: 2026-12-30
+    sessions:
+      - day: thursday
+        time: "06:30"
+        tracks: [osm-relation-5318981]
+        workout: Coached track workout of about one hour
+        note: The club calendar lists this session only until December 31, 2026. Check the calendar for dates in 2027.

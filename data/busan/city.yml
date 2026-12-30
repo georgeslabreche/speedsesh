@@ -1,0 +1,16 @@
+name: Busan
+region: Asia
+timezone: Asia/Seoul
+center: { lat: 35.17, lon: 129.09 }
+radiusKm: 16
+zoom: 11
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: haeundae, name: Haeundae, lat: 35.1631, lon: 129.1636 }
+  - { id: gwangalli, name: Gwangalli, lat: 35.1532, lon: 129.1186 }
+  - { id: seomyeon, name: Seomyeon, lat: 35.1578, lon: 129.06 }
+  - { id: nampo-dong, name: Nampo-dong, lat: 35.0979, lon: 129.035 }
+  - { id: busan-station, name: Busan Station, lat: 35.1151, lon: 129.0415 }
+  - { id: centum-city, name: Centum City, lat: 35.169, lon: 129.131 }
+  - { id: sajik, name: Sajik, lat: 35.194, lon: 129.061 }
+  - { id: gimhae-international-airport, name: Gimhae International Airport, lat: 35.1795, lon: 128.9382 }

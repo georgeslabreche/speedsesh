@@ -1,2 +1,91 @@
 # Track run groups. See docs/DATA-GUIDE.md before you edit this file.
-groups: []
+groups:
+  - id: flow-run-club
+    name: Flow Run Club
+    website: https://www.strava.com/clubs/flowrunningclub
+    visitors: welcome
+    visitorNote: All levels are welcome.
+    cost: Free
+    source: https://www.strava.com/clubs/flowrunningclub
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "19:30"
+        tracks: [osm-relation-3103140]
+        workout: Track intervals
+        note: Look at the Strava page of the club before you go.
+
+  - id: front-runners-de-paris
+    name: Front Runners de Paris
+    website: https://frontrunnersparis.org/
+    social: { instagram: https://www.instagram.com/front_runners_paris/ }
+    logo: { file: front-runners-de-paris.png, source: "https://frontrunnersparis.org/" }
+    visitors: welcome
+    visitorNote: LGBTQIA+ club that is open to everyone, at all paces and levels. You can do one trial session with no commitment.
+    source: https://frontrunnersparis.org/entrainements/
+    lastChecked: 2026-12-30
+    sessions:
+      - day: thursday
+        time: "19:25"
+        tracks: [osm-relation-3136150, osm-relation-3134913]
+        workout: Short or long intervals on the track
+        note: The club uses Stade Alain-Mimoun and Stade Léo-Lagrange on Thursdays. Ask which one has the track session. Changing rooms open at 7 PM. There is no session on public holidays.
+
+  - id: athletic-coeur-de-fond
+    name: Athlétic Cœur de Fond
+    website: https://coeurdefond.fr/
+    social:
+      instagram: https://www.instagram.com/athleticoeurdefond/
+      facebook: https://www.facebook.com/athleticcoeurdefond
+    logo: { file: athletic-coeur-de-fond.png, source: "https://coeurdefond.fr/course-a-pied/" }
+    visitors: welcome
+    visitorNote: One free trial session is possible, but places are limited. Send the club a message first. You must be able to run 7 km at an easy pace.
+    source: https://coeurdefond.fr/course-a-pied/
+    lastChecked: 2026-12-30
+    sessions:
+      - day: wednesday
+        time: "19:30"
+        tracks: [osm-relation-3136150]
+        workout: Short intervals
+        note: Arrive 10 minutes early to change. In spring and summer the group can go to the Bois de Vincennes.
+
+  - id: escxv
+    name: ESCXV
+    website: https://esc15.fr/
+    social:
+      instagram: https://www.instagram.com/escxvrunning/
+      facebook: https://www.facebook.com/groups/esc15captrail/
+    logo: { file: escxv.png, source: "https://esc15.fr/" }
+    visitors: welcome
+    visitorNote: One trial session is possible before you join. Ask the club first.
+    cost: €220 for the 2026/2027 season
+    source: https://esc15.fr/course-a-pied-trail
+    lastChecked: 2026-12-30
+    sessions:
+      - { day: tuesday, time: "19:30", tracks: [osm-relation-3135917], workout: "Intervals, pace work and strength" }
+      - { day: thursday, time: "20:00", tracks: [osm-relation-3135917], workout: "Intervals, pace work and strength" }
+
+  - id: paris-universite-club
+    name: Paris Université Club
+    website: https://puc.paris/
+    social:
+      instagram: https://www.instagram.com/puc.paris/
+      facebook: https://www.facebook.com/puc.paris
+      x: https://x.com/puc_1906
+    logo: { file: paris-universite-club.png, source: "https://puc.paris/" }
+    visitors: unknown
+    visitorNote: Adults of all levels can join the club. The page does not state a guest policy.
+    cost: €400 for the first season
+    source: https://puc.paris/athletisme-paris-universite-club/cours-adultes-athletisme-paris-universite-club
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "18:45"
+        tracks: [osm-relation-3103046, osm-relation-3103055]
+        workout: Middle and long distance training
+        note: Stade Charléty has two tracks. Ask the club which one is in use.
+      - day: thursday
+        time: "18:45"
+        tracks: [osm-relation-3103046, osm-relation-3103055]
+        workout: Middle and long distance training
+        note: Stade Charléty has two tracks. Ask the club which one is in use.

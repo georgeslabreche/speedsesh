@@ -1,0 +1,683 @@
+{
+ "tracks": [
+  {
+   "id": "osm-relation-13284665",
+   "name": "올림픽 주경기장",
+   "lat": 37.51585,
+   "lon": 127.07271,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/13284665",
+   "surface": "tartan"
+  },
+  {
+   "id": "osm-relation-14428117",
+   "name": "서울삼육중고등학교",
+   "lat": 37.59562,
+   "lon": 127.12581,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/14428117"
+  },
+  {
+   "id": "osm-relation-14616091",
+   "name": "바람아래 육상트랙",
+   "lat": 37.59029,
+   "lon": 127.1635,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/14616091"
+  },
+  {
+   "id": "osm-relation-15331766",
+   "name": "양정중고등학교",
+   "lat": 37.53394,
+   "lon": 126.88693,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/15331766",
+   "surface": "tartan"
+  },
+  {
+   "id": "osm-relation-15833111",
+   "name": "혜원여자중고학교",
+   "lat": 37.59369,
+   "lon": 127.09661,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/15833111"
+  },
+  {
+   "id": "osm-relation-15911103",
+   "name": "서울종암초등학교",
+   "lat": 37.58181,
+   "lon": 127.0315,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/15911103"
+  },
+  {
+   "id": "osm-relation-16540227",
+   "name": "가천대학교 글로벌캠퍼스",
+   "lat": 37.45509,
+   "lon": 127.13518,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/16540227",
+   "lanes": 4
+  },
+  {
+   "id": "osm-relation-16563305",
+   "name": "태릉선수촌",
+   "lat": 37.63581,
+   "lon": 127.10396,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/16563305",
+   "lanes": 6
+  },
+  {
+   "id": "osm-relation-16564923",
+   "name": "광양중고등학교",
+   "lat": 37.53023,
+   "lon": 127.08607,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/16564923"
+  },
+  {
+   "id": "osm-relation-20130180",
+   "name": "대운동장",
+   "lat": 37.46477,
+   "lon": 126.95011,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/20130180",
+   "surface": "tartan"
+  },
+  {
+   "id": "osm-relation-21000451",
+   "name": "running",
+   "lat": 37.50483,
+   "lon": 127.07604,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/21000451",
+   "surface": "tartan"
+  },
+  {
+   "id": "osm-relation-6163484",
+   "name": "반포종합운동장",
+   "lat": 37.50058,
+   "lon": 126.99422,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/6163484",
+   "surface": "tartan",
+   "lanes": 3
+  },
+  {
+   "id": "osm-relation-8277783",
+   "name": "Track near 봉림중학교",
+   "lat": 37.48016,
+   "lon": 126.93671,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/8277783"
+  },
+  {
+   "id": "osm-relation-8898601",
+   "name": "보조경기장",
+   "lat": 37.51709,
+   "lon": 127.07091,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/8898601"
+  },
+  {
+   "id": "osm-relation-8972497",
+   "name": "한체대 트랙",
+   "lat": 37.51872,
+   "lon": 127.13116,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/8972497"
+  },
+  {
+   "id": "osm-relation-9231408",
+   "name": "메인 스타디움",
+   "lat": 37.5305,
+   "lon": 126.88302,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/9231408"
+  },
+  {
+   "id": "osm-way-1024377946",
+   "name": "동원중학교",
+   "lat": 37.60356,
+   "lon": 127.10827,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1024377946"
+  },
+  {
+   "id": "osm-way-1039520594",
+   "name": "손기정체육공원",
+   "lat": 37.55629,
+   "lon": 126.96602,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1039520594"
+  },
+  {
+   "id": "osm-way-1056397035",
+   "name": "숭실중고등학교",
+   "lat": 37.59256,
+   "lon": 126.90488,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1056397035"
+  },
+  {
+   "id": "osm-way-1056399351",
+   "name": "신진자동차고등학교",
+   "lat": 37.59834,
+   "lon": 126.91822,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1056399351"
+  },
+  {
+   "id": "osm-way-1065109004",
+   "name": "전일중학교",
+   "lat": 37.58123,
+   "lon": 127.05861,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1065109004"
+  },
+  {
+   "id": "osm-way-1074708306",
+   "name": "Track near 구리초등학교",
+   "lat": 37.60174,
+   "lon": 127.14947,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1074708306"
+  },
+  {
+   "id": "osm-way-1100678345",
+   "name": "서울상봉초등학교",
+   "lat": 37.59804,
+   "lon": 127.08371,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1100678345"
+  },
+  {
+   "id": "osm-way-1100891486",
+   "name": "동국대학교 사범대학부속 중고등학교",
+   "lat": 37.57755,
+   "lon": 127.07516,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1100891486"
+  },
+  {
+   "id": "osm-way-1105346653",
+   "name": "중화고등학교",
+   "lat": 37.60444,
+   "lon": 127.08284,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1105346653"
+  },
+  {
+   "id": "osm-way-1106446044",
+   "name": "중랑초등학교",
+   "lat": 37.58916,
+   "lon": 127.07579,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1106446044"
+  },
+  {
+   "id": "osm-way-1116270718",
+   "name": "Track near 선정고등학교",
+   "lat": 37.61808,
+   "lon": 126.9089,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1116270718"
+  },
+  {
+   "id": "osm-way-1116270725",
+   "name": "Track near 선일여자고등학교",
+   "lat": 37.61936,
+   "lon": 126.91245,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1116270725"
+  },
+  {
+   "id": "osm-way-1117616017",
+   "name": "구리고등학교",
+   "lat": 37.58836,
+   "lon": 127.14045,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1117616017"
+  },
+  {
+   "id": "osm-way-1117616026",
+   "name": "구리중학교",
+   "lat": 37.58949,
+   "lon": 127.14133,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1117616026"
+  },
+  {
+   "id": "osm-way-1117616044",
+   "name": "부양초등학교",
+   "lat": 37.59013,
+   "lon": 127.14215,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1117616044"
+  },
+  {
+   "id": "osm-way-1126411194",
+   "name": "Unnamed track",
+   "lat": 37.44871,
+   "lon": 127.0231,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1126411194"
+  },
+  {
+   "id": "osm-way-1186830131",
+   "name": "여의도고등학교",
+   "lat": 37.52499,
+   "lon": 126.93355,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1186830131"
+  },
+  {
+   "id": "osm-way-1212918337",
+   "name": "관문체육공원",
+   "lat": 37.44143,
+   "lon": 126.997,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1212918337"
+  },
+  {
+   "id": "osm-way-1215657673",
+   "name": "서울용두초등학교",
+   "lat": 37.5757,
+   "lon": 127.02902,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1215657673"
+  },
+  {
+   "id": "osm-way-1215661124",
+   "name": "Track near 대광고등학교",
+   "lat": 37.57795,
+   "lon": 127.02385,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1215661124"
+  },
+  {
+   "id": "osm-way-1216941192",
+   "name": "경복고등학교",
+   "lat": 37.58691,
+   "lon": 126.97075,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1216941192"
+  },
+  {
+   "id": "osm-way-1356777142",
+   "name": "Unnamed track",
+   "lat": 37.56226,
+   "lon": 126.93342,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1356777142"
+  },
+  {
+   "id": "osm-way-1380575771",
+   "name": "자양고등학교",
+   "lat": 37.53553,
+   "lon": 127.07305,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1380575771"
+  },
+  {
+   "id": "osm-way-1381930932",
+   "name": "숭실대학교",
+   "lat": 37.49731,
+   "lon": 126.95609,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1381930932"
+  },
+  {
+   "id": "osm-way-1419339657",
+   "name": "진성고등학교",
+   "lat": 37.46938,
+   "lon": 126.87769,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1419339657"
+  },
+  {
+   "id": "osm-way-1474040151",
+   "name": "한국외국어대학교 서울캠퍼스",
+   "lat": 37.59717,
+   "lon": 127.05961,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1474040151"
+  },
+  {
+   "id": "osm-way-1491395217",
+   "name": "노량진근린공원(대방공원)",
+   "lat": 37.50717,
+   "lon": 126.92739,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1491395217",
+   "surface": "paved"
+  },
+  {
+   "id": "osm-way-1491395237",
+   "name": "노량진근린공원(대방공원)",
+   "lat": 37.51069,
+   "lon": 126.9293,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1491395237"
+  },
+  {
+   "id": "osm-way-1506851093",
+   "name": "광희중학교",
+   "lat": 37.55155,
+   "lon": 127.03465,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1506851093"
+  },
+  {
+   "id": "osm-way-1507365594",
+   "name": "살곶이체육공원",
+   "lat": 37.55384,
+   "lon": 127.04759,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1507365594"
+  },
+  {
+   "id": "osm-way-1535557628",
+   "name": "Unnamed track",
+   "lat": 37.62787,
+   "lon": 127.09985,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1535557628"
+  },
+  {
+   "id": "osm-way-173925503",
+   "name": "보라매공원",
+   "lat": 37.49262,
+   "lon": 126.92005,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/173925503"
+  },
+  {
+   "id": "osm-way-224706129",
+   "name": "서울시립대학교",
+   "lat": 37.58543,
+   "lon": 127.05666,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/224706129"
+  },
+  {
+   "id": "osm-way-309623057",
+   "name": "송곡여중, 송곡여고, 송곡관광고",
+   "lat": 37.60613,
+   "lon": 127.10446,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/309623057"
+  },
+  {
+   "id": "osm-way-408858831",
+   "name": "Unnamed track",
+   "lat": 37.51702,
+   "lon": 127.00745,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/408858831"
+  },
+  {
+   "id": "osm-way-469283527",
+   "name": "초안산근린공원",
+   "lat": 37.64848,
+   "lon": 127.04097,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/469283527"
+  },
+  {
+   "id": "osm-way-470159991",
+   "name": "광명시민체육관",
+   "lat": 37.46185,
+   "lon": 126.87178,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/470159991"
+  },
+  {
+   "id": "osm-way-474377417",
+   "name": "Unnamed track",
+   "lat": 37.54322,
+   "lon": 126.87788,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/474377417"
+  },
+  {
+   "id": "osm-way-474788564",
+   "name": "서울강서고등학교",
+   "lat": 37.53637,
+   "lon": 126.86634,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/474788564"
+  },
+  {
+   "id": "osm-way-497993581",
+   "name": "Unnamed track",
+   "lat": 37.52776,
+   "lon": 127.0195,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/497993581"
+  },
+  {
+   "id": "osm-way-560246007",
+   "name": "문영학원",
+   "lat": 37.47287,
+   "lon": 126.95102,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/560246007"
+  },
+  {
+   "id": "osm-way-685249830",
+   "name": "덕양중학교",
+   "lat": 37.60428,
+   "lon": 126.87181,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/685249830",
+   "lanes": 6
+  },
+  {
+   "id": "osm-way-686378735",
+   "name": "Unnamed track",
+   "lat": 37.65947,
+   "lon": 126.89311,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/686378735",
+   "lanes": 3
+  },
+  {
+   "id": "osm-way-701390872",
+   "name": "상문고등학교",
+   "lat": 37.48018,
+   "lon": 127.00452,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/701390872",
+   "lit": false
+  },
+  {
+   "id": "osm-way-840256360",
+   "name": "한국항공대학교",
+   "lat": 37.60084,
+   "lon": 126.86653,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/840256360",
+   "surface": "tartan",
+   "lanes": 2
+  },
+  {
+   "id": "osm-way-875733806",
+   "name": "Unnamed track",
+   "lat": 37.53295,
+   "lon": 126.91245,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/875733806",
+   "lanes": 4
+  },
+  {
+   "id": "osm-way-885531740",
+   "name": "보인중·고등학교",
+   "lat": 37.49809,
+   "lon": 127.13845,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/885531740"
+  },
+  {
+   "id": "osm-way-923278822",
+   "name": "녹지운동장",
+   "lat": 37.59138,
+   "lon": 127.02501,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/923278822",
+   "lanes": 6
+  },
+  {
+   "id": "osm-way-926512608",
+   "name": "한국방송통신대학교",
+   "lat": 37.57745,
+   "lon": 127.00336,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/926512608",
+   "lanes": 2
+  },
+  {
+   "id": "osm-way-933888458",
+   "name": "녹천교 체육시설",
+   "lat": 37.64471,
+   "lon": 127.05604,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/933888458",
+   "surface": "paved",
+   "lit": true
+  }
+ ]
+}

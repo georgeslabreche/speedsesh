@@ -7,3 +7,13 @@ zoom: 12
 # Start points for a visitor who does not share a location. Coordinates are approximate.
 areas:
   - { id: center, name: City center, lat: 44.97, lon: -93.23 }
+  - { id: downtown-minneapolis, name: Downtown Minneapolis, lat: 44.977, lon: -93.27 }
+  - { id: north-loop, name: North Loop, lat: 44.988, lon: -93.278 }
+  - { id: northeast, name: Northeast, lat: 45.003, lon: -93.248 }
+  - { id: dinkytown, name: Dinkytown, lat: 44.981, lon: -93.236 }
+  - { id: uptown, name: Uptown, lat: 44.949, lon: -93.298 }
+  - { id: longfellow, name: Longfellow, lat: 44.94, lon: -93.22 }
+  - { id: downtown-saint-paul, name: Downtown Saint Paul, lat: 44.947, lon: -93.093 }
+  - { id: cathedral-hill, name: Cathedral Hill, lat: 44.9465, lon: -93.117 }
+  - { id: highland-park, name: Highland Park, lat: 44.918, lon: -93.177 }
+  - { id: msp-airport, name: MSP Airport, lat: 44.882, lon: -93.207 }

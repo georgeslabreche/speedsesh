@@ -1,0 +1,12 @@
+facilities:
+  - id: ketchum-downtown-ymca
+    name: Ketchum-Downtown YMCA
+    lat: 34.05222
+    lon: -118.25386
+    size: unknown
+    setting: indoor
+    access: private
+    accessNote: YMCA membership or a guest pass can be necessary. Ask the branch.
+    address: 401 South Hope Street, Los Angeles
+    website: https://www.ymcala.org/locations/ketchum-downtown-ymca/
+    source: https://www.ymcala.org/locations/ketchum-downtown-ymca/

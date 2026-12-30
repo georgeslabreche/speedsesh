@@ -1,0 +1,15 @@
+name: Kyoto
+region: Asia
+timezone: Asia/Tokyo
+center: { lat: 35.0, lon: 135.76 }
+radiusKm: 12
+zoom: 12
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: kyoto-station, name: Kyoto Station, lat: 34.9858, lon: 135.7588 }
+  - { id: kawaramachi, name: Kawaramachi, lat: 35.0037, lon: 135.769 }
+  - { id: gion, name: Gion, lat: 35.0037, lon: 135.778 }
+  - { id: karasuma-oike, name: Karasuma Oike, lat: 35.011, lon: 135.759 }
+  - { id: arashiyama, name: Arashiyama, lat: 35.013, lon: 135.678 }
+  - { id: demachiyanagi, name: Demachiyanagi, lat: 35.03, lon: 135.773 }
+  - { id: fushimi, name: Fushimi, lat: 34.936, lon: 135.761 }

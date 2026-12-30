@@ -1,2 +1,41 @@
 # Track run groups. See docs/DATA-GUIDE.md before you edit this file.
-groups: []
+groups:
+  - id: velez-running
+    name: Vélez Sarsfield Running
+    website: https://velez.com.ar/deportes/actividades/atletismo
+    social:
+      instagram: https://www.instagram.com/velez/
+      facebook: https://www.facebook.com/velezsarsfield
+      x: https://x.com/Velez
+    logo: { file: velez-running.png, source: "https://velez.com.ar/deportes/actividades/atletismo" }
+    visitors: unknown
+    visitorNote: The running group is for people aged 15 or older. The page does not say if you must be a club member. Ask the club before you go.
+    source: https://velez.com.ar/deportes/actividades/atletismo
+    lastChecked: 2026-12-30
+    sessions:
+      - { day: monday, time: "19:00", tracks: [osm-relation-9994983], workout: Running group, note: The session ends at 9 PM. }
+      - { day: tuesday, time: "08:00", tracks: [osm-relation-9994983], workout: Running group, note: The session ends at 9 AM. }
+      - { day: wednesday, time: "19:00", tracks: [osm-relation-9994983], workout: Running group, note: The session ends at 9 PM. }
+      - { day: thursday, time: "08:00", tracks: [osm-relation-9994983], workout: Running group, note: The session ends at 9 AM. }
+      - { day: friday, time: "19:00", tracks: [osm-relation-9994983], workout: Running group, note: The session ends at 9 PM. }
+      - { day: saturday, time: "10:00", tracks: [osm-relation-9994983], workout: Running group, note: The session ends at 11 AM. }
+
+  - id: buenos-aires-corre-lugano
+    name: Buenos Aires Corre (Lugano)
+    website: https://buenosaires.gob.ar/gcaba_historico/jefaturadegabinete/deportes/running
+    visitors: welcome
+    visitorNote: The city program is open to all levels. You must sign up on the city website first.
+    cost: Free
+    source: https://buenosaires.gob.ar/gcaba_historico/jefaturadegabinete/deportes/running
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "19:00"
+        tracks: [osm-relation-13999705, osm-relation-13999704]
+        workout: Coached group training
+        note: Meet at the auxiliary athletics track in Parque Olímpico. The park has two tracks. The schedule page has no date, so confirm the time when you sign up.
+      - day: thursday
+        time: "19:00"
+        tracks: [osm-relation-13999705, osm-relation-13999704]
+        workout: Coached group training
+        note: Meet at the auxiliary athletics track in Parque Olímpico. The park has two tracks. The schedule page has no date, so confirm the time when you sign up.

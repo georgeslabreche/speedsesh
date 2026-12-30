@@ -1,2 +1,32 @@
 # Track run groups. See docs/DATA-GUIDE.md before you edit this file.
-groups: []
+groups:
+  - id: santiago-runners
+    name: Santiago Runners
+    website: https://www.santiagorunners.cl/
+    social: { instagram: https://www.instagram.com/stgorunners/ }
+    logo: { file: santiago-runners.png, source: "https://www.santiagorunners.cl/" }
+    visitors: unknown
+    visitorNote: Training plans are annual and you join with a form. The website does not say if a visitor can come to one session.
+    source: https://www.santiagorunners.cl/entrenamiento
+    lastChecked: 2026-12-30
+    sessions:
+      - { day: tuesday, time: "19:00", tracks: [osm-way-263742645], workout: Intervals and pace work, note: The track is at a private school. Contact the club before you go. }
+      - { day: thursday, time: "19:00", tracks: [osm-way-263742645], workout: Intervals and pace work, note: The track is at a private school. Contact the club before you go. }
+
+  - id: full-runners
+    name: Full Runners
+    website: https://fullrunners.org/
+    social:
+      facebook: https://www.facebook.com/fullrunners
+      x: https://x.com/FullRunners
+    visitors: unknown
+    visitorNote: Track access is part of a paid plan. The website does not state a rule for visitors.
+    cost: The plan with track access is CLP 65,000 a month or CLP 195,000 for three months. The minimum payment is three months.
+    source: https://fullrunners.org/services-2/
+    lastChecked: 2026-12-30
+    sessions:
+      - day: wednesday
+        time: "19:30"
+        tracks: [osm-relation-9517960]
+        workout: Track workout
+        note: The track is in Club Manquehue, a private club. The schedule page was last changed in March 2025, so confirm the time.

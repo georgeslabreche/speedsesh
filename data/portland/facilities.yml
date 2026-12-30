@@ -1,0 +1,27 @@
+# Tracks in YMCAs, private clubs and other facilities. See docs/DATA-GUIDE.md before you edit this file.
+facilities:
+  - id: psu-campus-rec
+    name: Portland State University Campus Rec
+    lat: 45.51128
+    lon: -122.68225
+    size: small
+    setting: indoor
+    access: private
+    length: 1/11 mile
+    lanes: 3
+    accessNote: For Campus Rec members and their guests. A guest must come with a member and pays $9 a day.
+    address: 1800 SW 6th Avenue, Portland
+    website: https://www.pdx.edu/recreation/rec-center
+    source: https://www.pdx.edu/recreation/rec-center
+
+  - id: multnomah-athletic-club
+    name: Multnomah Athletic Club
+    lat: 45.52067
+    lon: -122.69233
+    size: unknown
+    setting: indoor
+    access: private
+    accessNote: Private club. Ask the club about guest access.
+    address: 1849 SW Salmon Street, Portland
+    website: https://themac.com/
+    source: https://themac.com/

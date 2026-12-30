@@ -1,2 +1,38 @@
-# Track run groups. See docs/DATA-GUIDE.md before you edit this file.
-groups: []
+groups:
+  - id: runner-trainer
+    name: Runner Trainer
+    website: https://www.runnertrainer.it/
+    social: { instagram: https://www.instagram.com/runnertrainer/, facebook: https://www.facebook.com/runnertrainer.it/ }
+    logo: { file: runner-trainer.png, source: "https://www.runnertrainer.it/" }
+    visitors: welcome
+    visitorNote: The club invites runners of all levels to try the group sessions. Contact the club before you go.
+    source: https://www.runnertrainer.it/corso-corsa/allenamenti-corsa-outdoor/
+    lastChecked: 2026-12-30
+    sessions:
+      - { day: monday, time: "18:30", tracks: [osm-relation-9203414], workout: Track running session with two coaches }
+      - { day: wednesday, time: "18:30", tracks: [osm-relation-9203414], workout: Running session with two coaches }
+      - { day: thursday, time: "18:30", tracks: [osm-relation-9203414], workout: Running session with two coaches }
+      - { day: friday, time: "18:30", tracks: [osm-relation-9203414], workout: Track and field session for sprinters }
+
+  - id: podistica-solidarieta
+    name: Podistica Solidarietà
+    website: https://www.podisticasolidarieta.it/
+    social: { instagram: https://www.instagram.com/podisticasolidarieta/, x: https://x.com/podisticasolid }
+    visitors: welcome
+    visitorNote: Friends and runners from other clubs can join at any level. You need a federation membership or a medical certificate for competitive sport.
+    cost: "The first three lessons are free. After that, a weekly plan with one or two track lessons is €25 a month."
+    source: https://podisticasolidarieta.it/podistica/home.nsf/web-notiziesoc/19B9394DAAFCDD88C1258A0200498F31
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "18:00"
+        tracks: [osm-relation-9203414, osm-relation-8821741]
+        season: { from: "09-01", to: "06-30" }
+        workout: "Strength and mobility, then technique work on the track"
+        note: The season is September 2026 to June 2027. The club uses two stadiums. Ask which one to go to.
+      - day: thursday
+        time: "18:00"
+        tracks: [osm-relation-9203414, osm-relation-8821741]
+        season: { from: "09-01", to: "06-30" }
+        workout: "Strength and mobility, then technique work on the track"
+        note: The season is September 2026 to June 2027. The club uses two stadiums. Ask which one to go to.

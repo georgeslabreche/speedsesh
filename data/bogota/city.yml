@@ -7,3 +7,12 @@ zoom: 11
 # Start points for a visitor who does not share a location. Coordinates are approximate.
 areas:
   - { id: center, name: City center, lat: 4.66, lon: -74.09 }
+  - { id: la-candelaria, name: La Candelaria, lat: 4.5970, lon: -74.0730 }
+  - { id: chapinero, name: Chapinero, lat: 4.6460, lon: -74.0630 }
+  - { id: zona-g, name: Zona G, lat: 4.6530, lon: -74.0560 }
+  - { id: zona-t, name: Zona T, lat: 4.6670, lon: -74.0530 }
+  - { id: parque-93, name: Parque de la 93, lat: 4.6767, lon: -74.0483 }
+  - { id: usaquen, name: Usaquén, lat: 4.6950, lon: -74.0310 }
+  - { id: teusaquillo, name: Teusaquillo, lat: 4.6320, lon: -74.0730 }
+  - { id: salitre, name: Ciudad Salitre, lat: 4.6550, lon: -74.1080 }
+  - { id: el-dorado, name: Aeropuerto El Dorado (BOG), lat: 4.7016, lon: -74.1469 }

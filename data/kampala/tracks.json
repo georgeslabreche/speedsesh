@@ -1,0 +1,36 @@
+{
+ "tracks": [
+  {
+   "id": "osm-relation-15448189",
+   "name": "Mandela National Stadium",
+   "lat": 0.34724,
+   "lon": 32.65886,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/15448189"
+  },
+  {
+   "id": "osm-relation-8997306",
+   "name": "Mutesa II - Wankulukuku Stadium",
+   "lat": 0.28405,
+   "lon": 32.54837,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/8997306",
+   "surface": "ground",
+   "lanes": 1
+  },
+  {
+   "id": "osm-relation-8997343",
+   "name": "Unnamed track",
+   "lat": 0.34824,
+   "lon": 32.66074,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/8997343"
+  }
+ ]
+}

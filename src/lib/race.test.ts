@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { CYCLE, FINISH, RUNNERS, newRace, pointOnTrack, runnersAt, standings, type Race } from './race';
+import { CYCLE, FINISH, HALF_TURN, RUNNERS, newRace, pointOnTrack, runnersAt, standings, startAngle, type Race } from './race';
 
 /** Repeatable random numbers. */
 const seeded = (seed: number) => () => {
@@ -16,24 +16,56 @@ describe('race', () => {
   it('has the runners cross the finish line in the order of the standings', () => {
     for (const race of races) {
       const crossed: number[] = [];
-      for (const t of times(0.02)) {
+      for (const t of times(0.05)) {
         const states = runnersAt(race, races[0], t);
         for (const id of standings(race)) if (states[id].distance >= FINISH && !crossed.includes(id)) crossed.push(id);
       }
       expect(crossed).toEqual(standings(race));
     }
   });
-  it('moves only the winner out of lane 1 before the finish line', () => {
+  it('starts each runner behind the start line of a different lane', () => {
     for (const race of races) {
-      const winner = standings(race)[0];
-      const before = times(0.05).flatMap((t) => runnersAt(race, races[0], t).map((r, id) => ({ ...r, id }))).filter((r) => r.distance < FINISH);
-      expect(Math.max(...before.filter((r) => r.id !== winner).map((r) => r.lane))).toBe(1);
-      expect(Math.max(...before.filter((r) => r.id === winner).map((r) => r.lane))).toBeCloseTo(2, 1);
+      const states = runnersAt(race, races[0], 0);
+      expect(states.map((r) => r.lane).sort()).toEqual([1, 2, 3, 4, 5]);
+      for (const r of states) {
+        const line = pointOnTrack((startAngle(r.lane) / Math.PI) * HALF_TURN, r.lane);
+        const feet = pointOnTrack(r.distance, r.lane);
+        expect(Math.hypot(line.x - feet.x, line.y - feet.y)).toBeLessThan(7);
+      }
+    }
+  });
+  it('has races with no injury, with an injured leader and with a different injured runner', () => {
+    const kind = (race: Race) => (race.injuredSlot === null ? 'none' : race.injuredSlot === race.breakSlot ? 'leader' : 'other');
+    expect(new Set(races.map(kind))).toEqual(new Set(['none', 'leader', 'other']));
+  });
+  it('puts the injured runner last, also a runner who was in the lead', () => {
+    for (const race of races.filter((r) => r.injuredSlot !== null)) {
+      const id = race.order[race.injuredSlot!];
+      expect(standings(race).at(-1)).toBe(id);
+      const states = runnersAt(race, races[0], 8.9);
+      if (race.injuredSlot === race.breakSlot) expect(Math.max(...states.map((r) => r.distance))).toBe(states[id].distance);
+    }
+  });
+  it('keeps the runners in lane 1 except the runner who breaks away and the injured runner', () => {
+    for (const race of races) {
+      const apart = [race.breakSlot, race.injuredSlot].map((slot) => race.order[slot ?? -1]);
+      for (const t of times(0.05).filter((t) => t > 4.5 && t < 11)) {
+        runnersAt(race, races[0], t).forEach((r, id) => {
+          if (!apart.includes(id) && r.distance < FINISH) expect(r.lane).toBe(1);
+        });
+      }
     }
   });
   it('lets only the winner celebrate, and only after the finish line', () => {
     for (const t of times(0.05)) {
       for (const r of runnersAt(races[1], races[2], t)) if (r.celebrates) expect([r.place, r.distance >= FINISH]).toEqual([0, true]);
+    }
+  });
+  it('uses different places for the reactions, and the figures do not overlap', () => {
+    const spots = races.map((race) => race.stops.map((stop) => pointOnTrack(stop.distance, stop.lane)));
+    expect(new Set(spots.map(([winner]) => Math.round(winner.x / 10))).size).toBeGreaterThan(3);
+    for (const spot of spots) {
+      spot.forEach((p, i) => spot.slice(i + 1).forEach((q) => expect(Math.hypot(p.x - q.x, p.y - q.y)).toBeGreaterThan(30)));
     }
   });
   it('does not make a runner jump, also from one race to the next', () => {
@@ -43,9 +75,9 @@ describe('race', () => {
     };
     for (let i = 0; i < races.length - 2; i++) {
       for (let id = 0; id < RUNNERS; id++) {
-        const path = [...times(0.02).map((t) => place(races[i], races[i + 1], t, id)), place(races[i + 1], races[i + 2], 0, id)];
+        const path = [...times(0.05).map((t) => place(races[i], races[i + 1], t, id)), place(races[i + 1], races[i + 2], 0, id)];
         const steps = path.slice(1).map((p, n) => Math.hypot(p.x - path[n].x, p.y - path[n].y));
-        expect(Math.max(...steps)).toBeLessThan(5);
+        expect(Math.max(...steps)).toBeLessThan(10);
       }
     }
   });

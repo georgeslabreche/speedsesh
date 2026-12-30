@@ -7,3 +7,13 @@ zoom: 12
 # Start points for a visitor who does not share a location. Coordinates are approximate.
 areas:
   - { id: center, name: City center, lat: -34.6037, lon: -58.43 }
+  - { id: palermo, name: Palermo, lat: -34.5795, lon: -58.4260 }
+  - { id: recoleta, name: Recoleta, lat: -34.5885, lon: -58.3950 }
+  - { id: belgrano, name: Belgrano, lat: -34.5620, lon: -58.4560 }
+  - { id: nunez, name: Núñez, lat: -34.5450, lon: -58.4630 }
+  - { id: puerto-madero, name: Puerto Madero, lat: -34.6110, lon: -58.3630 }
+  - { id: san-telmo, name: San Telmo, lat: -34.6210, lon: -58.3730 }
+  - { id: microcentro, name: Microcentro, lat: -34.6040, lon: -58.3780 }
+  - { id: villa-crespo, name: Villa Crespo, lat: -34.5990, lon: -58.4430 }
+  - { id: caballito, name: Caballito, lat: -34.6190, lon: -58.4400 }
+  - { id: aeroparque, name: Aeroparque Jorge Newbery (AEP), lat: -34.5592, lon: -58.4156 }

@@ -7,3 +7,15 @@ zoom: 12
 # Start points for a visitor who does not share a location. Coordinates are approximate.
 areas:
   - { id: center, name: City center, lat: 47.63, lon: -122.3321 }
+  - { id: downtown, name: Downtown, lat: 47.6080, lon: -122.3350 }
+  - { id: belltown, name: Belltown, lat: 47.6147, lon: -122.3450 }
+  - { id: south-lake-union, name: South Lake Union, lat: 47.6256, lon: -122.3370 }
+  - { id: capitol-hill, name: Capitol Hill, lat: 47.6205, lon: -122.3210 }
+  - { id: queen-anne, name: Queen Anne, lat: 47.6370, lon: -122.3570 }
+  - { id: fremont, name: Fremont, lat: 47.6510, lon: -122.3500 }
+  - { id: ballard, name: Ballard, lat: 47.6680, lon: -122.3840 }
+  - { id: green-lake, name: Green Lake, lat: 47.6800, lon: -122.3280 }
+  - { id: u-district, name: University District, lat: 47.6610, lon: -122.3130 }
+  - { id: columbia-city, name: Columbia City, lat: 47.5595, lon: -122.2865 }
+  - { id: west-seattle, name: West Seattle Junction, lat: 47.5612, lon: -122.3868 }
+  - { id: bellevue, name: Downtown Bellevue, lat: 47.6150, lon: -122.2000 }

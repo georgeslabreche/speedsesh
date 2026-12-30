@@ -7,3 +7,14 @@ zoom: 11
 # Start points for a visitor who does not share a location. Coordinates are approximate.
 areas:
   - { id: center, name: City center, lat: 32.78, lon: -117.15 }
+  - { id: downtown, name: Downtown, lat: 32.7157, lon: -117.1611 }
+  - { id: gaslamp, name: Gaslamp Quarter, lat: 32.7115, lon: -117.1600 }
+  - { id: north-park, name: North Park, lat: 32.7480, lon: -117.1300 }
+  - { id: hillcrest, name: Hillcrest, lat: 32.7480, lon: -117.1640 }
+  - { id: mission-valley, name: Mission Valley, lat: 32.7680, lon: -117.1500 }
+  - { id: ocean-beach, name: Ocean Beach, lat: 32.7480, lon: -117.2480 }
+  - { id: pacific-beach, name: Pacific Beach, lat: 32.7970, lon: -117.2400 }
+  - { id: la-jolla, name: La Jolla, lat: 32.8470, lon: -117.2740 }
+  - { id: college-area, name: College Area, lat: 32.7720, lon: -117.0700 }
+  - { id: coronado, name: Coronado, lat: 32.6859, lon: -117.1831 }
+  - { id: airport, name: San Diego International Airport (SAN), lat: 32.7336, lon: -117.1897 }

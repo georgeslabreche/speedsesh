@@ -1,0 +1,396 @@
+{
+ "tracks": [
+  {
+   "id": "osm-relation-10224709",
+   "name": "Unnamed track",
+   "lat": 30.06578,
+   "lon": 31.49993,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/10224709",
+   "lit": true
+  },
+  {
+   "id": "osm-relation-14321752",
+   "name": "ملعب ميت عقبة",
+   "lat": 30.06246,
+   "lon": 31.20285,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/14321752"
+  },
+  {
+   "id": "osm-relation-15727327",
+   "name": "إستاد القاهرة الدولي",
+   "lat": 30.06912,
+   "lon": 31.3123,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/15727327"
+  },
+  {
+   "id": "osm-relation-16659619",
+   "name": "نادي القطامية بتروسبورت الرياضي",
+   "lat": 30.02613,
+   "lon": 31.44804,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/16659619"
+  },
+  {
+   "id": "osm-relation-16685807",
+   "name": "ستاد كلية الزراعة",
+   "lat": 30.01563,
+   "lon": 31.21034,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/16685807"
+  },
+  {
+   "id": "osm-relation-16685951",
+   "name": "ستاد الجامعة الامريكية",
+   "lat": 30.0165,
+   "lon": 31.50298,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/16685951"
+  },
+  {
+   "id": "osm-relation-16686190",
+   "name": "Unnamed track",
+   "lat": 30.03345,
+   "lon": 31.2047,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/16686190"
+  },
+  {
+   "id": "osm-relation-16692526",
+   "name": "Unnamed track",
+   "lat": 30.03222,
+   "lon": 31.20535,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/16692526"
+  },
+  {
+   "id": "osm-relation-16701408",
+   "name": "Unnamed track",
+   "lat": 30.07821,
+   "lon": 31.28765,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/16701408"
+  },
+  {
+   "id": "osm-relation-16742074",
+   "name": "ستاد المقاولون العرب",
+   "lat": 30.05116,
+   "lon": 31.297,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/16742074"
+  },
+  {
+   "id": "osm-relation-16756286",
+   "name": "Unnamed track",
+   "lat": 29.86755,
+   "lon": 31.31307,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/16756286"
+  },
+  {
+   "id": "osm-relation-16772266",
+   "name": "Unnamed track",
+   "lat": 30.17691,
+   "lon": 31.43328,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/16772266"
+  },
+  {
+   "id": "osm-relation-18344592",
+   "name": "Unnamed track",
+   "lat": 30.0522,
+   "lon": 31.31453,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/18344592"
+  },
+  {
+   "id": "osm-relation-2461755",
+   "name": "إستاد الكلية الحربية بالقاهرة",
+   "lat": 30.11108,
+   "lon": 31.36757,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/2461755"
+  },
+  {
+   "id": "osm-relation-2461801",
+   "name": "Track near ستاد السلام",
+   "lat": 30.17444,
+   "lon": 31.43508,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/2461801"
+  },
+  {
+   "id": "osm-relation-5233184",
+   "name": "Unnamed track",
+   "lat": 30.05101,
+   "lon": 31.2203,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/5233184"
+  },
+  {
+   "id": "osm-relation-8839372",
+   "name": "Unnamed track",
+   "lat": 30.08123,
+   "lon": 31.29812,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/8839372"
+  },
+  {
+   "id": "osm-relation-9131623",
+   "name": "Unnamed track",
+   "lat": 30.01826,
+   "lon": 31.37549,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/9131623"
+  },
+  {
+   "id": "osm-relation-9131624",
+   "name": "ستاد 30 يونيو",
+   "lat": 30.01993,
+   "lon": 31.37373,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/9131624"
+  },
+  {
+   "id": "osm-way-1056765500",
+   "name": "Unnamed track",
+   "lat": 30.11904,
+   "lon": 31.3479,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1056765500"
+  },
+  {
+   "id": "osm-way-1120526374",
+   "name": "Unnamed track",
+   "lat": 29.99517,
+   "lon": 31.3391,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1120526374"
+  },
+  {
+   "id": "osm-way-1120526382",
+   "name": "Unnamed track",
+   "lat": 29.99447,
+   "lon": 31.33383,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1120526382"
+  },
+  {
+   "id": "osm-way-1120526383",
+   "name": "Unnamed track",
+   "lat": 29.99476,
+   "lon": 31.33317,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1120526383"
+  },
+  {
+   "id": "osm-way-1120526401",
+   "name": "نادى القطامية جاردنز",
+   "lat": 29.98615,
+   "lon": 31.33049,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1120526401"
+  },
+  {
+   "id": "osm-way-1120526402",
+   "name": "نادي الصيد - القطامية",
+   "lat": 29.98686,
+   "lon": 31.33203,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1120526402"
+  },
+  {
+   "id": "osm-way-1121174732",
+   "name": "Lycée Français du Caire , Merag Branch",
+   "lat": 29.98172,
+   "lon": 31.31429,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1121174732"
+  },
+  {
+   "id": "osm-way-1122573560",
+   "name": "Track near مركز شباب التجمع الاول",
+   "lat": 30.06183,
+   "lon": 31.44781,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1122573560"
+  },
+  {
+   "id": "osm-way-1122578943",
+   "name": "Unnamed track",
+   "lat": 30.04892,
+   "lon": 31.41647,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1122578943"
+  },
+  {
+   "id": "osm-way-1123274059",
+   "name": "Unnamed track",
+   "lat": 30.06539,
+   "lon": 31.40229,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1123274059"
+  },
+  {
+   "id": "osm-way-1123858086",
+   "name": "نادي الطيران",
+   "lat": 30.04144,
+   "lon": 31.4896,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1123858086"
+  },
+  {
+   "id": "osm-way-1131696632",
+   "name": "Unnamed track",
+   "lat": 30.0207,
+   "lon": 31.36443,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1131696632"
+  },
+  {
+   "id": "osm-way-1132504326",
+   "name": "النادي الأهلى",
+   "lat": 30.0705,
+   "lon": 31.35855,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1132504326"
+  },
+  {
+   "id": "osm-way-1322685314",
+   "name": "المدرسة الألمانية الانجيلية الثانوية",
+   "lat": 30.03245,
+   "lon": 31.20981,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1322685314"
+  },
+  {
+   "id": "osm-way-1424525575",
+   "name": "نادي الصيد - الدقي",
+   "lat": 30.04684,
+   "lon": 31.20347,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1424525575",
+   "lit": true
+  },
+  {
+   "id": "osm-way-391301231",
+   "name": "Unnamed track",
+   "lat": 30.07926,
+   "lon": 31.45147,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/391301231"
+  },
+  {
+   "id": "osm-way-392345860",
+   "name": "Unnamed track",
+   "lat": 30.06015,
+   "lon": 31.38754,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/392345860"
+  },
+  {
+   "id": "osm-way-504456606",
+   "name": "The International School of Choueifat",
+   "lat": 30.00082,
+   "lon": 31.40553,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/504456606"
+  },
+  {
+   "id": "osm-way-641996043",
+   "name": "Unnamed track",
+   "lat": 29.96794,
+   "lon": 31.06206,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/641996043"
+  },
+  {
+   "id": "osm-way-736505275",
+   "name": "Unnamed track",
+   "lat": 30.02027,
+   "lon": 31.49105,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/736505275"
+  }
+ ]
+}

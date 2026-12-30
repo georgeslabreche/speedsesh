@@ -1,0 +1,138 @@
+{
+ "tracks": [
+  {
+   "id": "osm-relation-14400176",
+   "name": "Vygekraal Stadium",
+   "lat": -33.96956,
+   "lon": 18.52378,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/14400176",
+   "surface": "tartan",
+   "lanes": 8,
+   "lit": true
+  },
+  {
+   "id": "osm-relation-14537921",
+   "name": "Bellville Athletics Stadium",
+   "lat": -33.88117,
+   "lon": 18.63317,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/14537921",
+   "surface": "tartan",
+   "lanes": 8,
+   "lit": true
+  },
+  {
+   "id": "osm-relation-16741543",
+   "name": "Rooikrans Sports Ground",
+   "lat": -34.0591,
+   "lon": 18.49462,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/16741543",
+   "surface": "grass"
+  },
+  {
+   "id": "osm-relation-16786685",
+   "name": "Durbanville High School",
+   "lat": -33.83118,
+   "lon": 18.64228,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/16786685",
+   "surface": "grass"
+  },
+  {
+   "id": "osm-relation-17046360",
+   "name": "Parow North Athletics Track",
+   "lat": -33.89431,
+   "lon": 18.58383,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/17046360",
+   "surface": "tartan"
+  },
+  {
+   "id": "osm-relation-17064876",
+   "name": "Stellenberg High School",
+   "lat": -33.86332,
+   "lon": 18.66321,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/17064876",
+   "surface": "grass"
+  },
+  {
+   "id": "osm-relation-20685105",
+   "name": "Koshuis Jan van Riebeeck",
+   "lat": -33.93386,
+   "lon": 18.4004,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/20685105"
+  },
+  {
+   "id": "osm-relation-8791866",
+   "name": "Green Point Athletics Stadium",
+   "lat": -33.90541,
+   "lon": 18.40875,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/8791866",
+   "lanes": 10,
+   "lit": true
+  },
+  {
+   "id": "osm-relation-8888193",
+   "name": "Unnamed track",
+   "lat": -33.93506,
+   "lon": 18.63414,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/8888193"
+  },
+  {
+   "id": "osm-relation-8888194",
+   "name": "CPUT Athletics Stadium",
+   "lat": -33.93158,
+   "lon": 18.64502,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/8888194",
+   "surface": "tartan"
+  },
+  {
+   "id": "osm-way-1051918894",
+   "name": "Lower De Waal Park",
+   "lat": -33.93534,
+   "lon": 18.41299,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1051918894",
+   "surface": "fine_gravel"
+  },
+  {
+   "id": "osm-way-476408277",
+   "name": "Rhodes High School",
+   "lat": -33.94512,
+   "lon": 18.47944,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/476408277"
+  }
+ ]
+}

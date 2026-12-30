@@ -1,2 +1,74 @@
 # Track run groups. See docs/DATA-GUIDE.md before you edit this file.
-groups: []
+groups:
+  - id: portland-running-company
+    name: Portland Running Company
+    website: https://portlandrunning.com/
+    social:
+      instagram: https://www.instagram.com/portlandrunningco/
+      facebook: https://www.facebook.com/portlandrunningcompany
+      x: https://x.com/PortlandRunning
+    visitors: welcome
+    visitorNote: All group runs are free and open to all. You sign a waiver the first time. No dogs.
+    cost: Free
+    source: https://portlandrunning.com/pages/weekly-group-runs
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "18:30"
+        tracks: [osm-relation-7288638]
+        workout: Group interval workout
+        note: Meet on the track at 6:15 PM. The workout starts at 6:30 PM and lasts 60 to 75 minutes. The store posts the workout on Facebook each week.
+
+  - id: team-red-lizard
+    name: Team Red Lizard
+    website: https://redlizardrunning.com/
+    logo: { file: team-red-lizard.png, source: "https://redlizardrunning.com/" }
+    visitors: welcome
+    visitorNote: You do not have to be a member to try the runs. The club sets no limit on guest visits.
+    source: https://redlizardrunning.com/group-runs/
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "18:15"
+        tracks: [osm-relation-7288638]
+        workout: Coached track workout of 3 to 7 miles
+        note: Warm up before 6:15 PM. Optional drills start at 6:05 PM. Meet at the picnic table near the parking lot. No workout on Christmas, New Year's Day and July 4.
+      - day: friday
+        time: "18:15"
+        tracks: [osm-relation-7288638]
+        workout: Speed workout of 3 to 7 miles in a small group
+        note: The club sometimes cancels this session. Look at its Facebook page or Slack before you go.
+      - day: saturday
+        time: "09:00"
+        tracks: [osm-relation-7288638]
+        workout: Speed workout in a small group
+        note: In the fall this session moves to the grass in different parks. The club sometimes cancels it. Look at its Facebook page or Slack before you go.
+
+  - id: team-athena
+    name: Team Athena
+    website: https://www.teamathena.org/
+    social:
+      instagram: https://www.instagram.com/runteamathena/
+      facebook: https://www.facebook.com/TeamAthena/
+    logo: { file: team-athena.png, source: "https://www.teamathena.org/" }
+    visitors: welcome
+    visitorNote: A club for women. You can try up to 3 practices before you join. Send an email to the club before you come.
+    cost: Membership is $175 a year. The first 3 practices are a trial.
+    source: https://www.teamathena.org/track-and-other-workouts
+    lastChecked: 2026-12-30
+    sessions:
+      - { day: tuesday, time: "17:45", tracks: [osm-relation-7288638], workout: Track workout }
+
+  - id: run-trg
+    name: Run TRG
+    website: https://www.therecoverygym.org/run-trg/
+    social:
+      instagram: https://www.instagram.com/therecoverygym/
+      facebook: https://www.facebook.com/The-Recovery-Gym-1071073399747455/
+      x: https://x.com/TheRecoveryGym
+    visitors: welcome
+    visitorNote: The run club of The Recovery Gym, for people in recovery and their community. All skill and experience levels are welcome.
+    source: https://www.portlandalano.org/events
+    lastChecked: 2026-12-30
+    sessions:
+      - { day: tuesday, time: "18:00", tracks: [osm-relation-7288638], workout: Track run of about one hour }

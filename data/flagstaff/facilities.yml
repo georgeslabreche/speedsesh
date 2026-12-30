@@ -1,0 +1,15 @@
+facilities:
+  - id: walkup-skydome
+    name: Walkup Skydome (NAU Indoor Track)
+    lat: 35.18051
+    lon: -111.6529
+    size: full
+    setting: indoor
+    access: private
+    length: 300 m
+    surface: Mondo
+    lanes: 6
+    accessNote: University venue. Ask Northern Arizona University about access outside club practices and events.
+    address: 1701 South San Francisco Street, Flagstaff
+    website: https://nauathletics.com/facilities/walkup-skydome/4
+    source: https://nauathletics.com/facilities/walkup-skydome/4

@@ -1,0 +1,97 @@
+{
+ "tracks": [
+  {
+   "id": "osm-relation-14326158",
+   "name": "Kipchoge Keino Stadium",
+   "lat": 0.5258,
+   "lon": 35.28025,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/14326158",
+   "surface": "tartan",
+   "lanes": 8
+  },
+  {
+   "id": "osm-relation-15999290",
+   "name": "Unnamed track",
+   "lat": 0.48264,
+   "lon": 35.29975,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/15999290"
+  },
+  {
+   "id": "osm-way-1122127000",
+   "name": "Unnamed track",
+   "lat": 0.50376,
+   "lon": 35.27501,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1122127000"
+  },
+  {
+   "id": "osm-way-1122127039",
+   "name": "Potters Academy",
+   "lat": 0.50575,
+   "lon": 35.2759,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1122127039"
+  },
+  {
+   "id": "osm-way-1376081260",
+   "name": "Kamariny Track 417m CLOSED",
+   "lat": 0.64879,
+   "lon": 35.51009,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1376081260"
+  },
+  {
+   "id": "osm-way-295051325",
+   "name": "Unnamed track",
+   "lat": 0.57152,
+   "lon": 35.30646,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/295051325"
+  },
+  {
+   "id": "osm-way-916118882",
+   "name": "Iten Sports Ground",
+   "lat": 0.67113,
+   "lon": 35.50642,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/916118882"
+  },
+  {
+   "id": "osm-way-916119798",
+   "name": "Yokot Track 400m",
+   "lat": 0.62486,
+   "lon": 35.48415,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/916119798"
+  },
+  {
+   "id": "osm-way-916120048",
+   "name": "Tambach Track 400m",
+   "lat": 0.59367,
+   "lon": 35.52519,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/916120048",
+   "surface": "clay"
+  }
+ ]
+}

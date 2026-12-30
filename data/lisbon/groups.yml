@@ -1,2 +1,27 @@
-# Track run groups. See docs/DATA-GUIDE.md before you edit this file.
-groups: []
+groups:
+  - id: alcance
+    name: Alcance Run & Triathlon
+    website: https://www.alcanceclub.com/
+    social: { instagram: https://www.instagram.com/alcanceclub/ }
+    logo: { file: alcance.png, source: "https://www.alcanceclub.com/" }
+    visitors: members
+    visitorNote: The track session is part of the paid plans. The open session of the club in Lisbon is on Monday and is not on a track.
+    cost: "€30 a month, with a minimum of three months"
+    source: https://www.alcanceclub.com/planos-de-treino
+    lastChecked: 2026-12-30
+    sessions:
+      - { day: thursday, time: "19:30", tracks: [osm-way-589670012], workout: Track intervals in pace groups }
+
+  - id: marcha-corrida-lumiar
+    name: Centro de Marcha e Corrida Lisboa-Lumiar
+    website: https://fpatletismo.pt/pnmc/
+    social: { instagram: https://www.instagram.com/fpatletismo/, facebook: https://www.facebook.com/fpatletismo, x: https://x.com/fpatletismo }
+    logo: { file: marcha-corrida-lumiar.png, source: "https://fpatletismo.pt/" }
+    visitors: welcome
+    visitorNote: Anyone can join this walking and running program of the Portuguese athletics federation, with or without experience. You must register for the year on the federation website.
+    cost: "About €15 a year, insurance included"
+    source: https://fpatletismo.pt/pnmc/
+    lastChecked: 2026-12-30
+    sessions:
+      - { day: tuesday, time: "19:00", tracks: [osm-relation-7300123], workout: Coached walking and running, note: The session ends at 9 PM. }
+      - { day: thursday, time: "19:00", tracks: [osm-relation-7300123], workout: Coached walking and running, note: The session ends at 9 PM. }

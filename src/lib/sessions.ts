@@ -21,13 +21,20 @@ export function nowIn(timezone: string, now = new Date()): Moment {
   };
 }
 
+function isOn({ season, starts }: Group['sessions'][number], date: string): boolean {
+  if (starts && date < starts) return false;
+  if (!season) return true;
+  const day = date.slice(5);
+  return season.from <= season.to ? day >= season.from && day <= season.to : day >= season.from || day <= season.to;
+}
+
 /** Each session between two dates, both included, in time order. The range is limited to 31 days. A session before `now` is left out. */
 export function occurrences(groups: Group[], from: string, to: string, now?: Moment): Occurrence[] {
   const result: Occurrence[] = [];
   for (let date = from, n = 0; date <= to && n < 31; date = addDays(date, 1), n++) {
     const day = DAYS[toDate(date).getUTCDay()];
     for (const group of groups) {
-      for (const session of group.sessions) if (session.day === day) result.push({ date, group, session });
+      for (const session of group.sessions) if (session.day === day && isOn(session, date)) result.push({ date, group, session });
     }
   }
   return result

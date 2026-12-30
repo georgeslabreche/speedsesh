@@ -7,3 +7,13 @@ zoom: 13
 # Start points for a visitor who does not share a location. Coordinates are approximate.
 areas:
   - { id: center, name: City center, lat: 48.8566, lon: 2.3522 }
+  - { id: le-marais, name: Le Marais, lat: 48.8589, lon: 2.3598 }
+  - { id: quartier-latin, name: Quartier latin, lat: 48.8494, lon: 2.3475 }
+  - { id: montmartre, name: Montmartre, lat: 48.8867, lon: 2.3387 }
+  - { id: tour-eiffel, name: Tour Eiffel, lat: 48.8584, lon: 2.2945 }
+  - { id: champs-elysees, name: Champs-Élysées, lat: 48.8698, lon: 2.3078 }
+  - { id: montparnasse, name: Montparnasse, lat: 48.8422, lon: 2.3219 }
+  - { id: bastille, name: Bastille, lat: 48.8532, lon: 2.3692 }
+  - { id: belleville, name: Belleville, lat: 48.8722, lon: 2.3767 }
+  - { id: gare-du-nord, name: Gare du Nord, lat: 48.8809, lon: 2.3553 }
+  - { id: la-defense, name: La Défense, lat: 48.8918, lon: 2.2385 }

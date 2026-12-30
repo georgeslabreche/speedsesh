@@ -1,0 +1,16 @@
+name: Johannesburg
+region: Africa
+timezone: Africa/Johannesburg
+center: { lat: -26.15, lon: 28.04 }
+radiusKm: 22
+zoom: 11
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: johannesburg-cbd, name: Johannesburg CBD, lat: -26.2041, lon: 28.0473 }
+  - { id: braamfontein, name: Braamfontein, lat: -26.193, lon: 28.034 }
+  - { id: rosebank, name: Rosebank, lat: -26.146, lon: 28.041 }
+  - { id: sandton, name: Sandton, lat: -26.1076, lon: 28.0567 }
+  - { id: melville, name: Melville, lat: -26.175, lon: 28.007 }
+  - { id: randburg, name: Randburg, lat: -26.094, lon: 28.001 }
+  - { id: soweto, name: Soweto, lat: -26.2485, lon: 27.908 }
+  - { id: o-r-tambo-international-airport, name: O. R. Tambo International Airport, lat: -26.1367, lon: 28.241 }

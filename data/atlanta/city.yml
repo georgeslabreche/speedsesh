@@ -7,3 +7,12 @@ zoom: 12
 # Start points for a visitor who does not share a location. Coordinates are approximate.
 areas:
   - { id: center, name: City center, lat: 33.759, lon: -84.388 }
+  - { id: midtown, name: Midtown, lat: 33.7838, lon: -84.3831 }
+  - { id: buckhead, name: Buckhead, lat: 33.8398, lon: -84.3797 }
+  - { id: old-fourth-ward, name: Old Fourth Ward, lat: 33.7640, lon: -84.3718 }
+  - { id: virginia-highland, name: Virginia-Highland, lat: 33.7817, lon: -84.3535 }
+  - { id: grant-park, name: Grant Park, lat: 33.7376, lon: -84.3690 }
+  - { id: west-midtown, name: West Midtown, lat: 33.7862, lon: -84.4120 }
+  - { id: west-end, name: West End, lat: 33.7360, lon: -84.4130 }
+  - { id: decatur, name: Decatur, lat: 33.7748, lon: -84.2963 }
+  - { id: atl-airport, name: Atlanta Airport (ATL), lat: 33.6407, lon: -84.4277 }

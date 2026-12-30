@@ -7,3 +7,15 @@ zoom: 11
 # Start points for a visitor who does not share a location. Coordinates are approximate.
 areas:
   - { id: center, name: City center, lat: 51.5074, lon: -0.1278 }
+  - { id: soho, name: Soho, lat: 51.5137, lon: -0.1337 }
+  - { id: kings-cross, name: "King's Cross", lat: 51.5308, lon: -0.1238 }
+  - { id: paddington, name: Paddington, lat: 51.5154, lon: -0.1755 }
+  - { id: camden-town, name: Camden Town, lat: 51.539, lon: -0.1426 }
+  - { id: shoreditch, name: Shoreditch, lat: 51.5265, lon: -0.0799 }
+  - { id: south-kensington, name: South Kensington, lat: 51.4941, lon: -0.1738 }
+  - { id: battersea, name: Battersea, lat: 51.4751, lon: -0.1547 }
+  - { id: london-bridge, name: London Bridge, lat: 51.505, lon: -0.0865 }
+  - { id: canary-wharf, name: Canary Wharf, lat: 51.5049, lon: -0.0195 }
+  - { id: stratford, name: Stratford, lat: 51.5416, lon: -0.0033 }
+  - { id: greenwich, name: Greenwich, lat: 51.4779, lon: -0.0098 }
+  - { id: lcy, name: London City Airport, lat: 51.5053, lon: 0.0553 }

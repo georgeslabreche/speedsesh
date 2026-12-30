@@ -1,0 +1,26 @@
+# Tracks in YMCAs, private clubs and other facilities. See docs/DATA-GUIDE.md before you edit this file.
+facilities:
+  - id: university-of-minnesota-field-house
+    name: University of Minnesota Field House
+    lat: 44.97679
+    lon: -93.23105
+    size: full
+    setting: indoor
+    access: private
+    length: 200 m
+    accessNote: The track is for RecWell members, university teams and event rentals. Ask RecWell about guest passes.
+    address: 1800 University Avenue SE, Minneapolis
+    website: https://recwell.umn.edu/facilities
+    source: https://recwell.umn.edu/facilities
+
+  - id: university-recreation-and-wellness-center
+    name: University Recreation and Wellness Center
+    lat: 44.97567
+    lon: -93.22995
+    size: small
+    setting: indoor
+    access: private
+    accessNote: The building has a suspended track. RecWell membership or a guest pass is necessary.
+    address: 123 Harvard Street SE, Minneapolis
+    website: https://recwell.umn.edu/facilities
+    source: https://recwell.umn.edu/facilities

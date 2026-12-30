@@ -20,7 +20,7 @@ const count = (n: number, word: string) => `${n} ${word}${n === 1 ? '' : 's'}`;
       <h2>{region}</h2>
       <ul class="cities">
         {list.map(({ id, city, groups, tracks }) => (
-          <li><a class="city" href={`${base}/${id}/`}><strong>{city.name}</strong><span>{groups.length ? `${count(groups.length, 'club')}, ` : ''}{count(tracks.length, 'track')}</span></a></li>
+          <li><a class="city" href={`${base}/${id}/`}><strong>{city.name}</strong><span>{groups.length > 0 && <b class="clubs">{count(groups.length, 'club')}</b>} <b class="tracks">{count(tracks.length, 'track')}</b></span></a></li>
         ))}
       </ul>
     </section>

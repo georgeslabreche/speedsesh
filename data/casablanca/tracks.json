@@ -1,0 +1,104 @@
+{
+ "tracks": [
+  {
+   "id": "osm-relation-10837660",
+   "name": "Stade Mohammed V مركب محمد الخامس",
+   "lat": 33.58286,
+   "lon": -7.64685,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/10837660"
+  },
+  {
+   "id": "osm-relation-14312086",
+   "name": "Stade Larbi Zaouli",
+   "lat": 33.59725,
+   "lon": -7.5465,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/14312086"
+  },
+  {
+   "id": "osm-relation-14321277",
+   "name": "ستاد حي مولاي رشيد",
+   "lat": 33.56594,
+   "lon": -7.53678,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/14321277"
+  },
+  {
+   "id": "osm-relation-17486604",
+   "name": "La Casablancaise",
+   "lat": 33.58887,
+   "lon": -7.62206,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/17486604"
+  },
+  {
+   "id": "osm-relation-18519565",
+   "name": "Université Internationale de Casablanca ⵜⴰⵙⴷⴰⵡⵉⵜ ⵜⴰⴳⵔⴰ ⵍⴰⵏⵜ ⵏ ⴷⴰⵔⵍⴱⵉⴹⴰ الجامعة الدولية للدار البيضاء",
+   "lat": 33.49526,
+   "lon": -7.61128,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/18519565"
+  },
+  {
+   "id": "osm-relation-18920848",
+   "name": "Lycée Wallada ⴰⵙⵉⵏⴰⵏ ⵏ ⵓⵙⵎⴷⵉ ⵡⴰⵍⴰⴷⴰ الثانوية التأهيلية ولادة",
+   "lat": 33.58993,
+   "lon": -7.64291,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/18920848"
+  },
+  {
+   "id": "osm-relation-3296626",
+   "name": "Beaulieu - Annexe Lycée Lyautey",
+   "lat": 33.59827,
+   "lon": -7.63517,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/3296626"
+  },
+  {
+   "id": "osm-relation-8954447",
+   "name": "Stade l'Idéal",
+   "lat": 33.59558,
+   "lon": -7.64342,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/8954447"
+  },
+  {
+   "id": "osm-way-1312221554",
+   "name": "Cercle Amical Français de Casablanca",
+   "lat": 33.56348,
+   "lon": -7.65076,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1312221554"
+  },
+  {
+   "id": "osm-way-991946676",
+   "name": "Unnamed track",
+   "lat": 33.54279,
+   "lon": -7.61683,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/991946676"
+  }
+ ]
+}

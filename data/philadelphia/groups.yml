@@ -1,2 +1,49 @@
 # Track run groups. See docs/DATA-GUIDE.md before you edit this file.
-groups: []
+groups:
+  - id: philly-track-jawn
+    name: Philly Track Jawn
+    website: https://sites.google.com/phillytrackjawn.org/2025/home
+    social: { instagram: https://www.instagram.com/phillytrackjawn/ }
+    logo: { file: philly-track-jawn.png, source: "https://sites.google.com/phillytrackjawn.org/2025/home" }
+    visitors: welcome
+    visitorNote: The club calls the workouts inclusive and says "come out and join us". Sign up on the website.
+    cost: Free
+    source: https://sites.google.com/phillytrackjawn.org/2025/home
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "19:00"
+        tracks: [osm-relation-9824870]
+        workout: Track workout with certified coaches
+        note: The track is at the Temple University Sports Complex.
+
+  - id: manayunk-running-club
+    name: Manayunk Running Club
+    website: https://www.instagram.com/manayunkrunclub/
+    social: { instagram: https://www.instagram.com/manayunkrunclub/ }
+    visitors: welcome
+    visitorNote: The club says "No sign-up, just show up."
+    source: https://www.instagram.com/manayunkrunclub/
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "18:30"
+        tracks: [osm-relation-5315886]
+        workout: Weekly track session
+        note: The track is the Roxborough High School track, next to Gorgas Park.
+
+  - id: philadelphia-runner-track-club
+    name: Philadelphia Runner Track Club
+    website: https://www.philadelphiarunnertrackclub.com/
+    social: { instagram: https://www.instagram.com/phillyrunnertc/ }
+    logo: { file: philadelphia-runner-track-club.png, source: "https://www.philadelphiarunnertrackclub.com/" }
+    visitors: members
+    visitorNote: Track workouts are closed. Only members and accepted applicants can come. Applications open on January 1, 2027.
+    source: https://www.philadelphiarunnertrackclub.com/run-with-us-1
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "18:30"
+        tracks: [osm-relation-8635883, osm-relation-9824870]
+        workout: Track practice in training groups
+        note: The venue is Franklin Field or the Temple Sports Complex. Ask the club which one is in use.

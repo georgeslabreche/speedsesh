@@ -1,12 +1,12 @@
 ---
-import { TRACK, laneRadius } from '../lib/race';
+import { TRACK, startAngle } from '../lib/race';
 const { left, right, middle, inner, lane, lanes } = TRACK;
 const edge = (n: number) => inner + lane * n;
 const oval = (r: number) => `M${left} ${middle - r}H${right}A${r} ${r} 0 0 1 ${right} ${middle + r}H${left}A${r} ${r} 0 0 1 ${left} ${middle - r}Z`;
 const numbers = Array.from({ length: lanes }, (_, i) => i + 1);
 // Staggered start lines: each lane starts farther along the curve to equal the distance.
 const start = (n: number, cx: number, from: number) => {
-  const a = from - (Math.PI * (n - 1) * lane) / laneRadius(n) * 0.62;
+  const a = from - startAngle(n);
   const at = (r: number) => `${(cx + r * Math.cos(a)).toFixed(1)} ${(middle + r * Math.sin(a)).toFixed(1)}`;
   return `M${at(edge(n - 1))}L${at(edge(n))}`;
 };
@@ -23,7 +23,6 @@ const start = (n: number, cx: number, from: number) => {
         <path d={`M${left} ${middle + inner}v${lane * lanes}`} />
       </g>
       <path d={`M${right} ${middle + inner}v${lane * lanes}`} stroke-width="2.5" stroke-opacity="1" />
-      <g stroke-opacity="0.45"><rect x={left + 12} y={middle - 58} width={right - left - 24} height="116" /><path d={`M${(left + right) / 2} ${middle - 58}v116`} /><circle cx={(left + right) / 2} cy={middle} r="20" /></g>
     </g>
     <g fill="#fff" font-size="9" font-weight="600" text-anchor="middle">
       {numbers.map((n) => <text x={right - 12} y={middle + inner + lane * (n - 0.5) + 3.2}>{n}</text>)}

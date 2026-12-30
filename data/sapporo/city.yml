@@ -1,0 +1,15 @@
+name: Sapporo
+region: Asia
+timezone: Asia/Tokyo
+center: { lat: 43.055, lon: 141.35 }
+radiusKm: 14
+zoom: 12
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: sapporo-station, name: Sapporo Station, lat: 43.0687, lon: 141.3508 }
+  - { id: odori, name: Odori, lat: 43.0606, lon: 141.3545 }
+  - { id: susukino, name: Susukino, lat: 43.0555, lon: 141.353 }
+  - { id: nakajima-park, name: Nakajima Park, lat: 43.045, lon: 141.354 }
+  - { id: maruyama, name: Maruyama, lat: 43.055, lon: 141.318 }
+  - { id: hokkaido-university, name: Hokkaido University, lat: 43.074, lon: 141.341 }
+  - { id: makomanai, name: Makomanai, lat: 42.995, lon: 141.356 }

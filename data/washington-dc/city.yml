@@ -7,3 +7,13 @@ zoom: 12
 # Start points for a visitor who does not share a location. Coordinates are approximate.
 areas:
   - { id: center, name: City center, lat: 38.9072, lon: -77.0369 }
+  - { id: dupont-circle, name: Dupont Circle, lat: 38.9096, lon: -77.0434 }
+  - { id: georgetown, name: Georgetown, lat: 38.9050, lon: -77.0630 }
+  - { id: capitol-hill, name: Capitol Hill, lat: 38.8870, lon: -76.9960 }
+  - { id: navy-yard, name: Navy Yard, lat: 38.8764, lon: -77.0050 }
+  - { id: columbia-heights, name: Columbia Heights, lat: 38.9285, lon: -77.0325 }
+  - { id: h-street, name: H Street NE, lat: 38.9003, lon: -76.9910 }
+  - { id: clarendon, name: "Clarendon, Arlington", lat: 38.8868, lon: -77.0953 }
+  - { id: old-town-alexandria, name: Old Town Alexandria, lat: 38.8048, lon: -77.0435 }
+  - { id: bethesda, name: Bethesda, lat: 38.9847, lon: -77.0947 }
+  - { id: reagan-airport, name: Reagan National Airport, lat: 38.8512, lon: -77.0402 }

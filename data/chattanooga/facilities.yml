@@ -1,0 +1,37 @@
+# Tracks in YMCAs, private clubs and other facilities. See docs/DATA-GUIDE.md before you edit this file.
+facilities:
+  - id: hixson-high-school
+    name: Hixson High School
+    lat: 35.15431
+    lon: -85.21944
+    size: full
+    setting: outdoor
+    access: unknown
+    accessNote: School track. Ask the school about public access.
+    address: "5705 Middle Valley Road, Chattanooga"
+    source: https://frontrunnerathletics.com/content/events-and-group-runs
+
+  - id: downtown-family-ymca
+    name: Downtown Family YMCA
+    lat: 35.05038
+    lon: -85.31339
+    size: unknown
+    setting: indoor
+    access: private
+    accessNote: YMCA membership or a guest pass can be necessary. Ask the branch.
+    address: "301 West 6th Street, Chattanooga"
+    website: https://www.ymcachattanooga.org/locations/downtown-family-ymca
+    source: https://www.ymcachattanooga.org/locations/downtown-family-ymca
+
+  - id: utc-arc
+    name: UTC Aquatic and Recreation Center
+    lat: 35.04988
+    lon: -85.29944
+    size: full
+    setting: indoor
+    access: private
+    accessNote: University facility. Ask UTC Campus Recreation about guest access.
+    length: 1/8 mile
+    website: https://www.utc.edu/enrollment-management-and-student-affairs/campus-recreation/facilities/arc
+    source: https://www.utc.edu/enrollment-management-and-student-affairs/campus-recreation/facilities/arc
+

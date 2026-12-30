@@ -1,2 +1,65 @@
-# Track run groups. See docs/DATA-GUIDE.md before you edit this file.
-groups: []
+groups:
+  - id: triboost
+    name: Triboost
+    website: https://triboost.club/
+    social: { instagram: https://www.instagram.com/triboostclub/, facebook: https://www.facebook.com/triboostclub }
+    logo: { file: triboost.png, source: "https://triboost.club/" }
+    visitors: welcome
+    visitorNote: The club invites you to write first and then try one session with the team. The stadiums require an access card, so ask how a guest gets in.
+    cost: "In-person plans start at €34.90 a month. Access to the stadium costs extra, from €29 for each weekly time slot, paid once a season."
+    source: https://triboost.club/running-madrid
+    lastChecked: 2026-12-30
+    sessions:
+      - { day: monday, time: "19:00", tracks: [osm-relation-19234286], workout: Coached run for beginners }
+      - { day: monday, time: "20:00", tracks: [osm-relation-19234286], workout: Coached run for intermediate and advanced runners }
+      - { day: tuesday, time: "20:00", tracks: [osm-way-760828495], workout: Coached run }
+      - { day: thursday, time: "14:30", tracks: [osm-relation-19234286], workout: "Intervals, all levels" }
+      - { day: thursday, time: "19:00", tracks: [osm-relation-19234286], workout: Intervals for intermediate and advanced runners }
+      - { day: thursday, time: "20:00", tracks: [osm-relation-19234286], workout: "Intervals, all levels" }
+      - { day: thursday, time: "19:00", tracks: [osm-way-760828495], workout: Coached run }
+      - { day: thursday, time: "20:00", tracks: [osm-way-760828495], workout: Coached run }
+
+  - id: ad-marathon-corredores
+    name: A.D. Marathon (Corredores)
+    website: https://www.admarathon.es/
+    social: { instagram: https://www.instagram.com/ad_marathon/, facebook: https://www.facebook.com/ADMarathon/, x: https://x.com/adm1959 }
+    logo: { file: ad-marathon-corredores.png, source: "https://www.admarathon.es/" }
+    visitors: welcome
+    visitorNote: Runners with and without experience can join. Write to the club first to arrange a free trial.
+    cost: €44 for members and €54 for nonmembers. The first trial is free.
+    source: https://www.admarathon.es/adm-grupos-de-atletismo-y-corredores
+    lastChecked: 2026-12-30
+    sessions:
+      - { day: monday, time: "18:00", tracks: [osm-relation-18297870], workout: Coached group for recreational runners, note: The session ends at 7:30 PM. }
+      - { day: wednesday, time: "18:00", tracks: [osm-relation-18297870], workout: Coached group for recreational runners, note: The session ends at 7:30 PM. }
+      - { day: friday, time: "18:00", tracks: [osm-relation-18297870], workout: Coached group for recreational runners, note: The session ends at 7:30 PM. }
+
+  - id: ad-marathon
+    name: A.D. Marathon (Mediofondo y fondo)
+    website: https://www.admarathon.es/
+    social: { instagram: https://www.instagram.com/ad_marathon/, facebook: https://www.facebook.com/ADMarathon/, x: https://x.com/adm1959 }
+    logo: { file: ad-marathon.png, source: "https://www.admarathon.es/" }
+    visitors: welcome
+    visitorNote: This is a club athletics group for people born in 2009 or earlier. Write to the club first to arrange a free trial day.
+    cost: "€40 training fee, plus €50 a year for club membership and an annual pass for the stadium. The trial day is free."
+    source: https://www.admarathon.es/adm-grupos-de-entrenamiento
+    lastChecked: 2026-12-30
+    sessions:
+      - { day: monday, time: "19:00", tracks: [osm-relation-19234286], workout: Middle and long distance training, note: The session ends at 9 PM. }
+      - { day: tuesday, time: "19:00", tracks: [osm-relation-19234286], workout: Middle and long distance training, note: The session ends at 9 PM. }
+      - { day: wednesday, time: "19:00", tracks: [osm-relation-19234286], workout: Middle and long distance training, note: The session ends at 9 PM. }
+      - { day: thursday, time: "19:00", tracks: [osm-relation-19234286], workout: Middle and long distance training, note: The session ends at 9 PM. }
+
+  - id: triatlon-carabanchel
+    name: Triatlón Carabanchel
+    website: https://triatloncarabanchel.es/
+    social: { instagram: https://www.instagram.com/triatloncarabanchel/, facebook: https://www.facebook.com/triatloncarabanchel, x: https://x.com/tricarabanchel }
+    logo: { file: triatlon-carabanchel.png, source: "https://triatloncarabanchel.es/" }
+    visitors: welcome
+    visitorNote: The adult athletics section is for all levels. Contact the club first to try a session with no commitment.
+    source: https://triatloncarabanchel.es/atletismo
+    lastChecked: 2026-12-30
+    sessions:
+      - { day: monday, time: "19:00", tracks: [osm-way-760828495], workout: Coached athletics training for adults, note: The page has no date. Confirm the time with the club. }
+      - { day: wednesday, time: "19:00", tracks: [osm-way-760828495], workout: Coached athletics training for adults, note: The page has no date. Confirm the time with the club. }
+      - { day: friday, time: "19:00", tracks: [osm-way-760828495], workout: Coached athletics training for adults, note: The page has no date. Confirm the time with the club. }

@@ -1,0 +1,17 @@
+name: Cape Town
+region: Africa
+timezone: Africa/Johannesburg
+center: { lat: -33.94, lon: 18.49 }
+radiusKm: 22
+zoom: 11
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: city-bowl, name: City Bowl, lat: -33.9249, lon: 18.4241 }
+  - { id: sea-point, name: Sea Point, lat: -33.917, lon: 18.388 }
+  - { id: green-point, name: Green Point, lat: -33.906, lon: 18.408 }
+  - { id: camps-bay, name: Camps Bay, lat: -33.951, lon: 18.378 }
+  - { id: observatory, name: Observatory, lat: -33.938, lon: 18.466 }
+  - { id: rondebosch, name: Rondebosch, lat: -33.963, lon: 18.476 }
+  - { id: claremont, name: Claremont, lat: -33.981, lon: 18.465 }
+  - { id: bellville, name: Bellville, lat: -33.902, lon: 18.629 }
+  - { id: cape-town-international-airport, name: Cape Town International Airport, lat: -33.9715, lon: 18.6021 }
