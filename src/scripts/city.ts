@@ -1,5 +1,9 @@
 import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
+import 'maplibre-gl/dist/maplibre-gl.css';
+import '@maplibre/maplibre-gl-leaflet';
+import { setWorkerUrl } from 'maplibre-gl';
+import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url';
 import { distanceMeters, type Point } from '../lib/geo';
 import type { City, Group, SiteTrack } from '../lib/schema';
 import { addDays, formatDate, formatTime, occurrences, todayIn, type Occurrence } from '../lib/sessions';
@@ -41,10 +45,16 @@ for (const name of ['setting', 'access', 'size']) {
 
 // Map
 const map = L.map('map', { preferCanvas: true }).setView([city.center.lat, city.center.lon], city.zoom);
-L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
-  maxZoom: 19,
-  attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
-}).addTo(map);
+if (document.createElement('canvas').getContext('webgl2')) {
+  setWorkerUrl(workerUrl);
+  map.setMaxZoom(19);
+  L.maplibreGL({ style: 'https://tiles.openfreemap.org/styles/positron' }).addTo(map);
+} else {
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    maxZoom: 19,
+    attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+  }).addTo(map);
+}
 const markers = L.layerGroup().addTo(map);
 const startMarker = L.layerGroup().addTo(map);
 
