@@ -1,15 +1,79 @@
 ---
 import Base from '../layouts/Base.astro';
-import { CONTACT_EMAIL, correctionLink } from '../lib/contact';
+import { loadCities } from '../lib/cities';
+import { FORM_ACTION, REQUESTS } from '../lib/contact';
+import { DAYS, REGIONS } from '../lib/schema';
+const cities = await loadCities();
+const capital = (word: string) => word[0].toUpperCase() + word.slice(1);
 ---
-<Base title="Send a correction to Track Finder" description="Email a correction for a club, a track session or a running track.">
-  <h1>Send a correction</h1>
-  <p>Is a club, a session or a track not correct on this site? Send an email to <a href={correctionLink('')}>{CONTACT_EMAIL}</a>.</p>
-  <p>Include these details:</p>
-  <ul>
-    <li>The city and the name of the club or track.</li>
-    <li>What is not correct, and the correct information.</li>
-    <li>A link to a page that shows the correct information, if there is one.</li>
-  </ul>
+<Base title="Contact Track Finder" description="Request a city, correct a track or a session, or add a running club.">
+  <h1>Contact us</h1>
+  <p>Request a city, tell us what is not correct, or add your club.</p>
+  <form id="contact" class="contact" action={FORM_ACTION} method="POST">
+    <input type="hidden" name="_subject" value="Track Finder" />
+    <input type="hidden" name="id" />
+    <label class="trap" aria-hidden="true">Leave this empty <input name="_gotcha" tabindex="-1" autocomplete="off" /></label>
+    <label>What is this about?
+      <select name="request" required>{Object.entries(REQUESTS).map(([id, text]) => <option value={id}>{text}</option>)}</select>
+    </label>
+    <fieldset data-for="city">
+      <label>Region <select name="region">{[...REGIONS, 'Canada, Mexico or Central America', 'Oceania'].map((r) => <option>{r}</option>)}</select></label>
+      <label>City and country <input name="new_city" maxlength="100" data-required /></label>
+      <label>Do you know a club that runs on a track there?
+        <select name="knows_club"><option>No</option><option>Yes, and I give its name below</option></select>
+      </label>
+    </fieldset>
+    <fieldset data-for="correction club">
+      <label>City
+        <select name="city" data-required><option value="">Choose a city</option>{cities.map(({ id, city }) => <option value={id}>{city.name}</option>)}</select>
+      </label>
+      <label>Name of the track or club <input name="name" maxlength="150" data-required /></label>
+    </fieldset>
+    <fieldset data-for="correction">
+      <label>What is not correct?
+        <select name="problem">
+          <option>The day or time of a session</option><option>The place of a session</option><option>The club does not exist now</option>
+          <option>The track is closed or does not exist</option><option>Public access to a track</option><option>The name or location of a track</option>
+          <option>A link or a logo</option><option>Something else</option>
+        </select>
+      </label>
+    </fieldset>
+    <fieldset data-for="club">
+      <label>Website of the club <input type="url" name="website" placeholder="https://" maxlength="200" /></label>
+      <label>Day of the track session
+        <select name="day">{[...DAYS.slice(1), DAYS[0]].map((d) => <option>{capital(d)}</option>)}<option>More than one day</option></select>
+      </label>
+      <label>Can visitors join?
+        <select name="visitors"><option>Yes</option><option>Yes, after registration</option><option>Members only</option></select>
+      </label>
+    </fieldset>
+    <label>Your email <input type="email" name="email" autocomplete="email" required /></label>
+    <label>Your message <textarea name="message" rows="5" maxlength="3000" required></textarea></label>
+    <button type="submit">Send</button>
+    <p class="hint">We use your email only to reply. Formspree sends us the form.</p>
+  </form>
   <p>If you represent a club, you can also ask us to change or remove its name and logo.</p>
+  <script>
+    import { REQUESTS, type Request } from '../lib/contact';
+    const form = document.getElementById('contact') as HTMLFormElement;
+    const field = (name: string) => form.elements.namedItem(name) as HTMLInputElement | HTMLSelectElement;
+    const query = new URLSearchParams(location.search);
+    for (const name of ['request', 'city', 'name', 'id']) {
+      const value = query.get(name);
+      const input = field(name);
+      if (value && (!(input instanceof HTMLSelectElement) || [...input.options].some((o) => o.value === value))) input.value = value;
+    }
+    // Only the fields for the request are visible and sent.
+    const show = () => {
+      const request = field('request').value as Request;
+      form.querySelectorAll<HTMLFieldSetElement>('fieldset').forEach((set) => {
+        const visible = set.dataset.for!.split(' ').includes(request);
+        set.hidden = set.disabled = !visible;
+        set.querySelectorAll<HTMLInputElement>('[data-required]').forEach((input) => { input.required = visible; });
+      });
+      field('_subject').value = `Track Finder: ${REQUESTS[request]}`;
+    };
+    form.addEventListener('change', show);
+    show();
+  </script>
 </Base>

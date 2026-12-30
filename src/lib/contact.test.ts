@@ -1,9 +1,9 @@
 import { expect, it } from 'vitest';
-import { correctionLink } from './contact';
+import { contactLink } from './contact';
 
-it('encodes the subject and body so that an email app can read them', () => {
-  const link = correctionLink('Smith & Sons Club', ['Track id: osm-1']);
-  expect(link).toContain('subject=Correction%3A%20Smith%20%26%20Sons%20Club');
-  expect(link).toContain('body=Track%20id%3A%20osm-1%0A');
-  expect(link).not.toContain('+');
+it('keeps special characters in the fields of the contact link', () => {
+  const link = contactLink('/track-finder', 'correction', { city: 'paris', name: 'Smith & Sons Club', id: 'osm-1' });
+  const { pathname, searchParams } = new URL(link, 'https://example.org');
+  expect(pathname).toBe('/track-finder/contact/');
+  expect(Object.fromEntries(searchParams)).toEqual({ request: 'correction', city: 'paris', name: 'Smith & Sons Club', id: 'osm-1' });
 });

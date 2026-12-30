@@ -23,6 +23,7 @@ a { color: var(--track-dark); text-underline-offset: 0.15em; }
 
 .top { display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; align-items: center; justify-content: space-between; padding: 0.75rem 1rem; background: var(--track); }
 .top a { color: #fff; padding-block: 0.35rem; }
+.top nav { display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; }
 .brand { font: 700 1.5rem/1 var(--display); text-decoration: none; }
 main { max-width: 46rem; margin: 0 auto; padding: 1.5rem 1rem 3rem; display: grid; gap: 1rem; }
 main > * { min-width: 0; }
@@ -62,9 +63,15 @@ main.home { max-width: 70rem; }
 
 /* Forms. The 1rem font size prevents zoom on iOS. */
 label { display: grid; gap: 0.25rem; font-weight: 600; font-size: 0.95rem; min-width: 0; }
-input, select, button { font: inherit; font-size: 1rem; }
-input, select { width: 100%; min-width: 0; min-height: 2.75rem; padding: 0.5rem 0.6rem; border: 1px solid #7d8a84; border-radius: 0.35rem; background: #fff; color: var(--ink); font-weight: 400; }
+input, select, textarea, button { font: inherit; font-size: 1rem; }
+input, select, textarea { width: 100%; min-width: 0; min-height: 2.75rem; padding: 0.5rem 0.6rem; border: 1px solid #7d8a84; border-radius: 0.35rem; background: #fff; color: var(--ink); font-weight: 400; }
 button { min-height: 2.75rem; padding: 0.55rem 1rem; border: 1px solid var(--ink); border-radius: 0.35rem; background: #fff; color: var(--ink); font-weight: 600; cursor: pointer; }
+.contact { display: grid; gap: 1rem; max-width: 34rem; }
+.contact fieldset { display: grid; gap: 1rem; min-width: 0; margin: 0; padding: 0; border: 0; }
+.contact [hidden] { display: none; }
+.contact button { justify-self: start; background: var(--ink); color: #fff; }
+.contact .trap { position: absolute; left: -999rem; }
+.missing { margin-top: 1.5rem; font-size: 1.1rem; }
 .trip { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; align-items: end; }
 .hint { color: var(--muted); }
 
