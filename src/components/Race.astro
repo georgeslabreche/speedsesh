@@ -31,7 +31,7 @@ const start = (n: number, cx: number, from: number) => {
   </svg>
 </div>
 <script>
-  import { CYCLE, newRace, pointOnTrack, runnersAt } from '../lib/race';
+  import { cycleOf, newRace, pointOnTrack, runnersAt, settledAt } from '../lib/race';
   import { DROPS, bodyPath, dropsOf, poseOf } from '../lib/poses';
 
   const SIZE = 1.2;
@@ -83,18 +83,20 @@ const start = (n: number, cx: number, from: number) => {
   }
 
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    draw(21);
+    draw(settledAt(race));
   } else {
     let time = 0;
+    let cycle = cycleOf(race);
     let before = 0;
     let frame = 0;
     const step = (now: number) => {
       // The limit prevents a jump after the browser stops the page in the background.
       time += Math.min(0.05, (now - before) / 1000);
       before = now;
-      if (time >= CYCLE) {
-        time -= CYCLE;
+      if (time >= cycle) {
+        time -= cycle;
         [race, next] = [next, newRace()];
+        cycle = cycleOf(race);
       }
       draw(time);
       frame = requestAnimationFrame(step);

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { CYCLE, FINISH, HALF_TURN, RUNNERS, newRace, pointOnTrack, runnersAt, standings, startAngle, type Race } from './race';
+import { FINISH, HALF_TURN, RUNNERS, cycleOf, newRace, pointOnTrack, runnersAt, standings, startAngle, type Race } from './race';
 
 /** Repeatable random numbers. */
 const seeded = (seed: number) => () => {
@@ -7,7 +7,7 @@ const seeded = (seed: number) => () => {
   return seed / 2147483647;
 };
 const races = Array.from({ length: 40 }, (_, i) => newRace(seeded(i * 7919 + 1)));
-const times = (step: number) => Array.from({ length: Math.floor(CYCLE / step) + 1 }, (_, i) => i * step);
+const times = (step: number, race = races[0]) => Array.from({ length: Math.floor(cycleOf(race) / step) + 1 }, (_, i) => i * step);
 
 describe('race', () => {
   it('lets each runner win', () => {
@@ -16,7 +16,7 @@ describe('race', () => {
   it('has the runners cross the finish line in the order of the standings', () => {
     for (const race of races) {
       const crossed: number[] = [];
-      for (const t of times(0.05)) {
+      for (const t of times(0.05, race)) {
         const states = runnersAt(race, races[0], t);
         for (const id of standings(race)) if (states[id].distance >= FINISH && !crossed.includes(id)) crossed.push(id);
       }
@@ -74,7 +74,7 @@ describe('race', () => {
     }
   });
   it('lets only the winner celebrate, and only after the finish line', () => {
-    for (const t of times(0.05)) {
+    for (const t of times(0.05, races[1])) {
       for (const r of runnersAt(races[1], races[2], t)) if (r.celebrates) expect([r.place, r.distance >= FINISH]).toEqual([0, true]);
     }
   });
@@ -85,6 +85,13 @@ describe('race', () => {
       spot.forEach((p, i) => spot.slice(i + 1).forEach((q) => expect(Math.hypot(p.x - q.x, p.y - q.y)).toBeGreaterThan(28)));
     }
   });
+  it('keeps all runners in their final pose for five seconds before they line up', () => {
+    for (const race of races) {
+      const held = times(0.05, race).filter((t) => runnersAt(race, races[0], t).every((r) => r.reaction > 0.999));
+      expect(held.length * 0.05).toBeGreaterThan(4.9);
+      expect(held.length * 0.05).toBeLessThan(5.3);
+    }
+  });
   it('does not make a runner jump, also from one race to the next', () => {
     const place = (race: Race, next: Race, t: number, id: number) => {
       const r = runnersAt(race, next, t)[id];
@@ -92,7 +99,7 @@ describe('race', () => {
     };
     for (let i = 0; i < races.length - 2; i++) {
       for (let id = 0; id < RUNNERS; id++) {
-        const path = [...times(0.05).map((t) => place(races[i], races[i + 1], t, id)), place(races[i + 1], races[i + 2], 0, id)];
+        const path = [...times(0.05, races[i]).map((t) => place(races[i], races[i + 1], t, id)), place(races[i + 1], races[i + 2], 0, id)];
         const steps = path.slice(1).map((p, n) => Math.hypot(p.x - path[n].x, p.y - path[n].y));
         expect(Math.max(...steps)).toBeLessThan(13);
       }
