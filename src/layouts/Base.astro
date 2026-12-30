@@ -4,8 +4,8 @@ import '@fontsource/barlow/600.css';
 import '@fontsource/barlow-condensed/600.css';
 import '@fontsource/barlow-condensed/700.css';
 import '../styles/site.css';
-interface Props { title: string; description: string; wide?: boolean }
-const { title, description, wide } = Astro.props;
+interface Props { title: string; description: string; wide?: boolean; home?: boolean }
+const { title, description, wide, home } = Astro.props;
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---
 <!doctype html>
@@ -23,7 +23,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
       <a class="brand" href={`${base}/`}>Track Finder</a>
       <a href={`${base}/contact/`}>Send a correction</a>
     </header>
-    <main class:list={[{ wide }]}><slot /></main>
+    <main class:list={[{ wide, home }]}><slot /></main>
     <footer>
       <p>Track locations © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, with public track facts from <a href="https://data.cityofnewyork.us/d/9ned-hmak">NYC Parks</a>.</p>
       <p>Club names and logos belong to the clubs. Track Finder is not affiliated with them. A club can <a href={`${base}/contact/`}>request a change or removal</a>.</p>

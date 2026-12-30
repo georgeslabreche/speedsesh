@@ -3,6 +3,7 @@ groups:
   - id: brooklyn-track-club
     name: Brooklyn Track Club
     website: https://www.brooklyntrackclub.org/
+    social: { instagram: https://www.instagram.com/brooklyntrackclub/ }
     logo: { file: brooklyn-track-club.png, source: "https://www.brooklyntrackclub.org/" }
     visitors: welcome
     visitorNote: Sessions are for members, but the club invites people who visit New York to come to a practice. It recommends Tuesday.
@@ -16,6 +17,9 @@ groups:
   - id: north-brooklyn-runners
     name: North Brooklyn Runners
     website: https://northbrooklynrunners.org/
+    social:
+      instagram: https://www.instagram.com/northbrooklynrunners/
+      facebook: https://www.facebook.com/groups/northbrooklynrunners/
     logo: { file: north-brooklyn-runners.png, source: "https://northbrooklynrunners.org/" }
     visitors: welcome
     visitorNote: Every run welcomes new members, and the evening workout is open to all paces.
@@ -33,6 +37,10 @@ groups:
   - id: queens-distance-runners
     name: Queens Distance Runners
     website: https://queensdistance.org/
+    social:
+      instagram: https://www.instagram.com/queensdistance/
+      facebook: https://www.facebook.com/QueensDistance/
+      x: https://x.com/queensdistance
     logo: { file: queens-distance-runners.png, source: "https://queensdistance.org/" }
     visitors: welcome
     visitorNote: Beginner friendly. The club says "Join us any time!"
@@ -43,12 +51,13 @@ groups:
       - day: wednesday
         time: "06:30"
         tracks: [osm-relation-5318175]
-        workout: Track workout of 1 to 3 miles
+        workout: Track workout of 1 to 5 miles
         note: The session starts with a group photo at about 6:30 AM.
 
   - id: manhattan-track-club
     name: Manhattan Track Club
     website: https://www.manhattantc.com/
+    social: { instagram: https://www.instagram.com/manhattantrackclub/ }
     logo: { file: manhattan-track-club.png, source: "https://www.manhattantc.com/" }
     visitors: welcome
     visitorNote: Adults of all levels can join. Sign up on Heylo for a 30-day free trial.
@@ -83,6 +92,7 @@ groups:
   - id: saints-run-club
     name: Saints Run Club
     website: https://saintsrunclub.com/
+    social: { instagram: https://www.instagram.com/svintsrunclub/ }
     logo: { file: saints-run-club.png, source: "https://saintsrunclub.com/" }
     visitors: unknown
     visitorNote: The club says that no runner is left behind, regardless of pace.
@@ -94,6 +104,7 @@ groups:
   - id: astoria-runners
     name: Astoria Runners
     website: https://astoriarunners.com/
+    social: { instagram: https://www.instagram.com/astoria_runners/ }
     logo: { file: astoria-runners.png, source: "https://astoriarunners.com/", background: "#1b1b1f" }
     visitors: welcome
     visitorNote: All levels and all paces are welcome.
@@ -109,6 +120,7 @@ groups:
   - id: tmirce
     name: "The Most Informal Running Club, Ever"
     website: https://www.nyc-informalrunning.com/
+    social: { instagram: https://www.instagram.com/tmircenyc/ }
     logo: { file: tmirce.png, source: "https://www.nyc-informalrunning.com/" }
     visitors: unknown
     visitorNote: The club asks runners to RSVP on Meetup.

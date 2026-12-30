@@ -1,0 +1,548 @@
+{
+ "tracks": [
+  {
+   "id": "osm-relation-10846801",
+   "name": "Unnamed track",
+   "lat": 40.40483,
+   "lon": -3.82475,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/10846801"
+  },
+  {
+   "id": "osm-relation-10855671",
+   "name": "Unnamed track",
+   "lat": 40.39958,
+   "lon": -3.80944,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/10855671"
+  },
+  {
+   "id": "osm-relation-11248010",
+   "name": "Unnamed track",
+   "lat": 40.40406,
+   "lon": -3.81572,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/11248010"
+  },
+  {
+   "id": "osm-relation-12954695",
+   "name": "Colegio Retamar",
+   "lat": 40.42531,
+   "lon": -3.80484,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/12954695"
+  },
+  {
+   "id": "osm-relation-15607591",
+   "name": "Unnamed track",
+   "lat": 40.38259,
+   "lon": -3.79664,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/15607591"
+  },
+  {
+   "id": "osm-relation-15607606",
+   "name": "Unnamed track",
+   "lat": 40.40786,
+   "lon": -3.7894,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/15607606"
+  },
+  {
+   "id": "osm-relation-17513013",
+   "name": "IDB Atletismo Brujas",
+   "lat": 40.40586,
+   "lon": -3.62584,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/17513013",
+   "surface": "compacted",
+   "lanes": 4,
+   "lit": true
+  },
+  {
+   "id": "osm-relation-18297870",
+   "name": "Centro Deportivo Municipal Orcasitas",
+   "lat": 40.37456,
+   "lon": -3.71303,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/18297870",
+   "surface": "tartan",
+   "lit": true
+  },
+  {
+   "id": "osm-relation-18305820",
+   "name": "Ampliación Norte del Parque forestal Julio Alguacil Gómez",
+   "lat": 40.36225,
+   "lon": -3.71607,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/18305820"
+  },
+  {
+   "id": "osm-relation-19234286",
+   "name": "Instalaciones Deportivas de Vallehermoso",
+   "lat": 40.4416,
+   "lon": -3.70984,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/19234286"
+  },
+  {
+   "id": "osm-relation-19821144",
+   "name": "Unnamed track",
+   "lat": 40.36307,
+   "lon": -3.80414,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/19821144"
+  },
+  {
+   "id": "osm-relation-20059753",
+   "name": "Centro Privado de Educación Infantil, Primaria y Secundaria Nuestra Señora del Recuerdo",
+   "lat": 40.47158,
+   "lon": -3.67857,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/20059753",
+   "lanes": 3
+  },
+  {
+   "id": "osm-relation-2641635",
+   "name": "Velódromo y Estadio de fútbol El Olivo",
+   "lat": 40.42094,
+   "lon": -3.57015,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/2641635",
+   "surface": "paving_stones"
+  },
+  {
+   "id": "osm-relation-3156401",
+   "name": "Centro Deportivo Municipal Margot Moles",
+   "lat": 40.40971,
+   "lon": -3.60204,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/3156401",
+   "surface": "tartan"
+  },
+  {
+   "id": "osm-relation-5884592",
+   "name": "Centro Deportivo Municipal de Moratalaz",
+   "lat": 40.39829,
+   "lon": -3.63139,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/5884592"
+  },
+  {
+   "id": "osm-relation-6063296",
+   "name": "Complejo deportivo Zona Sur",
+   "lat": 40.43813,
+   "lon": -3.72714,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/6063296"
+  },
+  {
+   "id": "osm-relation-8170557",
+   "name": "Track near Polideportivo Complejo deportivo Nuestra Señora de la Almudena",
+   "lat": 40.44981,
+   "lon": -3.71939,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/8170557"
+  },
+  {
+   "id": "osm-relation-8209441",
+   "name": "Parque Urbano de Entrevías",
+   "lat": 40.3741,
+   "lon": -3.66346,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/8209441"
+  },
+  {
+   "id": "osm-relation-8210231",
+   "name": "Instituto de Educación Secundaria Virgen de la Paloma",
+   "lat": 40.46121,
+   "lon": -3.7175,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/8210231"
+  },
+  {
+   "id": "osm-relation-8353230",
+   "name": "Colegio Menor Nuestra Señora de Loreto",
+   "lat": 40.44663,
+   "lon": -3.64025,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/8353230"
+  },
+  {
+   "id": "osm-way-1006216854",
+   "name": "Unnamed track",
+   "lat": 40.46889,
+   "lon": -3.77328,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1006216854"
+  },
+  {
+   "id": "osm-way-1024947821",
+   "name": "Unnamed track",
+   "lat": 40.47753,
+   "lon": -3.71721,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1024947821"
+  },
+  {
+   "id": "osm-way-1036594458",
+   "name": "Track near Colegio Stella Maris - La Gavia",
+   "lat": 40.37235,
+   "lon": -3.6035,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1036594458",
+   "surface": "tartan",
+   "lanes": 8
+  },
+  {
+   "id": "osm-way-1097524861",
+   "name": "Ciudad Deportiva del Valle de las Cañas",
+   "lat": 40.42152,
+   "lon": -3.81776,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1097524861",
+   "surface": "tartan",
+   "lit": true
+  },
+  {
+   "id": "osm-way-1119207449",
+   "name": "Colegio Americano de Madrid",
+   "lat": 40.44451,
+   "lon": -3.78242,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1119207449",
+   "surface": "tartan",
+   "lit": true
+  },
+  {
+   "id": "osm-way-1221740162",
+   "name": "Track near Parque Lineal Lonja de la Seda",
+   "lat": 40.36554,
+   "lon": -3.7601,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1221740162"
+  },
+  {
+   "id": "osm-way-1305399568",
+   "name": "Pista para correr",
+   "lat": 40.48131,
+   "lon": -3.70707,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "public",
+   "source": "https://www.openstreetmap.org/way/1305399568"
+  },
+  {
+   "id": "osm-way-1343524302",
+   "name": "Track near Instituto de Educación Secundaria Gran Capitán",
+   "lat": 40.40189,
+   "lon": -3.72043,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1343524302",
+   "lanes": 3
+  },
+  {
+   "id": "osm-way-1408261759",
+   "name": "Track near Centro de Alto Rendimiento",
+   "lat": 40.43812,
+   "lon": -3.73446,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1408261759",
+   "surface": "asphalt",
+   "lanes": 3
+  },
+  {
+   "id": "osm-way-1459784119",
+   "name": "Centro Privado de Educación Infantil, Primaria y Secundaria Mater Salvatoris",
+   "lat": 40.46695,
+   "lon": -3.76822,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1459784119"
+  },
+  {
+   "id": "osm-way-147455780",
+   "name": "Colegio de Educación Infantil y Primaria El Sol",
+   "lat": 40.42318,
+   "lon": -3.61229,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/147455780"
+  },
+  {
+   "id": "osm-way-1569662162",
+   "name": "Ciudad Deportiva Europa",
+   "lat": 40.3314,
+   "lon": -3.7439,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1569662162"
+  },
+  {
+   "id": "osm-way-1569663099",
+   "name": "Ciudad Deportiva Europa",
+   "lat": 40.33068,
+   "lon": -3.74342,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1569663099"
+  },
+  {
+   "id": "osm-way-1569663100",
+   "name": "Ciudad Deportiva Europa",
+   "lat": 40.33186,
+   "lon": -3.74336,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1569663100"
+  },
+  {
+   "id": "osm-way-1569663176",
+   "name": "Ciudad Deportiva Europa",
+   "lat": 40.33115,
+   "lon": -3.74287,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1569663176"
+  },
+  {
+   "id": "osm-way-257355917",
+   "name": "Unnamed track",
+   "lat": 40.37682,
+   "lon": -3.80999,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/257355917"
+  },
+  {
+   "id": "osm-way-274798691",
+   "name": "Polideportivo La Concepción",
+   "lat": 40.43804,
+   "lon": -3.64791,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/274798691"
+  },
+  {
+   "id": "osm-way-28505390",
+   "name": "Polideportivo Valleaguado",
+   "lat": 40.43033,
+   "lon": -3.54335,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/28505390"
+  },
+  {
+   "id": "osm-way-296914070",
+   "name": "Santa Ana",
+   "lat": 40.49885,
+   "lon": -3.69443,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/296914070"
+  },
+  {
+   "id": "osm-way-306180350",
+   "name": "Centro Deportivo Municipal Palomeras",
+   "lat": 40.38356,
+   "lon": -3.63418,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/306180350",
+   "surface": "tartan"
+  },
+  {
+   "id": "osm-way-380591468",
+   "name": "Polideportivo Juan de la Cierva - Las Margaritas",
+   "lat": 40.31793,
+   "lon": -3.72008,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/380591468"
+  },
+  {
+   "id": "osm-way-390975333",
+   "name": "Polideportivo Juan de la Cierva - Las Margaritas",
+   "lat": 40.31854,
+   "lon": -3.71781,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/390975333"
+  },
+  {
+   "id": "osm-way-409559228",
+   "name": "Ciudad Escolar",
+   "lat": 40.52485,
+   "lon": -3.68188,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/409559228"
+  },
+  {
+   "id": "osm-way-410292632",
+   "name": "Instituto de Educación Secundaria San Fernando",
+   "lat": 40.52889,
+   "lon": -3.68732,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/410292632"
+  },
+  {
+   "id": "osm-way-6181805",
+   "name": "Parque de la Huerta del Obispo",
+   "lat": 40.46798,
+   "lon": -3.71116,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/6181805",
+   "surface": "compacted"
+  },
+  {
+   "id": "osm-way-740639414",
+   "name": "Instalación Deportiva Municipal Básica José Durán",
+   "lat": 40.3801,
+   "lon": -3.66486,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/740639414",
+   "surface": "asphalt",
+   "lanes": 4
+  },
+  {
+   "id": "osm-way-760828495",
+   "name": "Pista de Atletismo Ángel Basas García",
+   "lat": 40.38467,
+   "lon": -3.76916,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/760828495",
+   "surface": "tartan",
+   "lit": true
+  },
+  {
+   "id": "osm-way-831327328",
+   "name": "Liceo Francés de Madrid",
+   "lat": 40.45767,
+   "lon": -3.64087,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/831327328"
+  },
+  {
+   "id": "osm-way-903568886",
+   "name": "Centro de Instrucción y Educación Física de la Armada (CIEF)",
+   "lat": 40.47452,
+   "lon": -3.67045,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/903568886"
+  },
+  {
+   "id": "osm-way-942003078",
+   "name": "Unnamed track",
+   "lat": 40.48849,
+   "lon": -3.64112,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/942003078"
+  },
+  {
+   "id": "osm-way-956397260",
+   "name": "División de Formación y Perfeccionamiento - Centro de Altos Estudios Policiales",
+   "lat": 40.38068,
+   "lon": -3.73656,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/956397260"
+  },
+  {
+   "id": "osm-way-97224277",
+   "name": "Centro Deportivo Municipal Wilfred Agbonavbare",
+   "lat": 40.37341,
+   "lon": -3.65588,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/97224277",
+   "surface": "dirt"
+  }
+ ]
+}

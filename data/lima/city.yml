@@ -1,0 +1,9 @@
+name: Lima
+region: South America
+timezone: America/Lima
+center: { lat: -12.09, lon: -77.03 }
+radiusKm: 16
+zoom: 11
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: center, name: City center, lat: -12.09, lon: -77.03 }

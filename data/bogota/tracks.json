@@ -1,0 +1,476 @@
+{
+ "tracks": [
+  {
+   "id": "osm-relation-12793653",
+   "name": "Colegio El Minuto de Dios",
+   "lat": 4.69922,
+   "lon": -74.09141,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/12793653"
+  },
+  {
+   "id": "osm-relation-15693612",
+   "name": "Track near Parque El Salitre",
+   "lat": 4.66668,
+   "lon": -74.08744,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/15693612"
+  },
+  {
+   "id": "osm-relation-15714721",
+   "name": "Universidad Libre - Sede Bosque Popular",
+   "lat": 4.66698,
+   "lon": -74.10285,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/15714721",
+   "lit": true
+  },
+  {
+   "id": "osm-relation-16179768",
+   "name": "Centro de Alto Rendimiento",
+   "lat": 4.66055,
+   "lon": -74.08698,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/16179768"
+  },
+  {
+   "id": "osm-relation-16181091",
+   "name": "Parque Metropolitano Timiza",
+   "lat": 4.60989,
+   "lon": -74.15441,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/16181091"
+  },
+  {
+   "id": "osm-relation-16380369",
+   "name": "Unnamed track",
+   "lat": 4.57151,
+   "lon": -74.13592,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/16380369"
+  },
+  {
+   "id": "osm-relation-17981661",
+   "name": "Villa Servita",
+   "lat": 4.74253,
+   "lon": -74.02502,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/17981661"
+  },
+  {
+   "id": "osm-relation-18630760",
+   "name": "Colegio La Salle",
+   "lat": 4.75581,
+   "lon": -74.03455,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/18630760"
+  },
+  {
+   "id": "osm-relation-19735428",
+   "name": "Colegio San Bartolomé La Merced",
+   "lat": 4.61915,
+   "lon": -74.06316,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/19735428"
+  },
+  {
+   "id": "osm-relation-22181624",
+   "name": "Parque Alta Blanca",
+   "lat": 4.73434,
+   "lon": -74.02852,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/22181624"
+  },
+  {
+   "id": "osm-relation-5142722",
+   "name": "Estadio Alfonso López Pumarejo de la Ciudad Universitaria",
+   "lat": 4.64038,
+   "lon": -74.08643,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/5142722"
+  },
+  {
+   "id": "osm-relation-5144248",
+   "name": "Universidad Libre - Sede Bosque Popular",
+   "lat": 4.66363,
+   "lon": -74.09902,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/5144248"
+  },
+  {
+   "id": "osm-relation-9795294",
+   "name": "Track near El pino",
+   "lat": 4.59286,
+   "lon": -74.13325,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/9795294"
+  },
+  {
+   "id": "osm-relation-9813756",
+   "name": "Unnamed track",
+   "lat": 4.57339,
+   "lon": -74.13113,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/9813756"
+  },
+  {
+   "id": "osm-way-1011580484",
+   "name": "Track near Epol",
+   "lat": 4.68041,
+   "lon": -74.06932,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1011580484"
+  },
+  {
+   "id": "osm-way-1019795916",
+   "name": "Track near El pino",
+   "lat": 4.59135,
+   "lon": -74.13352,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1019795916"
+  },
+  {
+   "id": "osm-way-1052538125",
+   "name": "El Labrador",
+   "lat": 4.67008,
+   "lon": -74.08745,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1052538125",
+   "surface": "concrete",
+   "lanes": 1,
+   "lit": true
+  },
+  {
+   "id": "osm-way-1098348777",
+   "name": "Unnamed track",
+   "lat": 4.59732,
+   "lon": -74.21224,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1098348777"
+  },
+  {
+   "id": "osm-way-123724766",
+   "name": "Estadio Atahualpa",
+   "lat": 4.68926,
+   "lon": -74.14549,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/123724766",
+   "surface": "gravel"
+  },
+  {
+   "id": "osm-way-1294763346",
+   "name": "Parque Metropolitano Timiza",
+   "lat": 4.61135,
+   "lon": -74.15539,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1294763346"
+  },
+  {
+   "id": "osm-way-1329504982",
+   "name": "Colegio Laurel de Cera",
+   "lat": 4.62606,
+   "lon": -74.21262,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1329504982"
+  },
+  {
+   "id": "osm-way-1393672807",
+   "name": "Liceo Femenino Mercedes Nariño",
+   "lat": 4.57996,
+   "lon": -74.10309,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1393672807"
+  },
+  {
+   "id": "osm-way-1585572140",
+   "name": "Unnamed track",
+   "lat": 4.58557,
+   "lon": -74.09075,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1585572140"
+  },
+  {
+   "id": "osm-way-1585578241",
+   "name": "Colegio Emmanuel D'Alzon",
+   "lat": 4.69927,
+   "lon": -74.06623,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1585578241"
+  },
+  {
+   "id": "osm-way-1594771743",
+   "name": "San Andres",
+   "lat": 4.71239,
+   "lon": -74.11175,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1594771743"
+  },
+  {
+   "id": "osm-way-193511877",
+   "name": "Universidad América",
+   "lat": 4.60055,
+   "lon": -74.0628,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/193511877"
+  },
+  {
+   "id": "osm-way-24616421",
+   "name": "Universidad Libre - Sede Bosque Popular",
+   "lat": 4.66358,
+   "lon": -74.09993,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/24616421"
+  },
+  {
+   "id": "osm-way-24616436",
+   "name": "Unnamed track",
+   "lat": 4.65966,
+   "lon": -74.10264,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/24616436"
+  },
+  {
+   "id": "osm-way-247041435",
+   "name": "INEM Francisco de Paula Santander",
+   "lat": 4.62669,
+   "lon": -74.15785,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/247041435",
+   "surface": "grass"
+  },
+  {
+   "id": "osm-way-255361147",
+   "name": "Nuestra Señora de Fátima",
+   "lat": 4.59008,
+   "lon": -74.1358,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/255361147"
+  },
+  {
+   "id": "osm-way-332226853",
+   "name": "Track near IED Abel Rodríguez Céspedes",
+   "lat": 4.71261,
+   "lon": -74.12919,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/332226853",
+   "surface": "asphalt"
+  },
+  {
+   "id": "osm-way-40783920",
+   "name": "Liceo de Cervantes Norte",
+   "lat": 4.73628,
+   "lon": -74.04761,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/40783920"
+  },
+  {
+   "id": "osm-way-409181535",
+   "name": "Colegio Eucarístico Villa Guadalupe",
+   "lat": 4.75231,
+   "lon": -74.03936,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/409181535"
+  },
+  {
+   "id": "osm-way-409181537",
+   "name": "The English School",
+   "lat": 4.75235,
+   "lon": -74.03889,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/409181537"
+  },
+  {
+   "id": "osm-way-409365766",
+   "name": "Universidad Libre - Sede Bosque Popular",
+   "lat": 4.66485,
+   "lon": -74.09902,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/409365766"
+  },
+  {
+   "id": "osm-way-42005520",
+   "name": "Gimnasio Los Andes",
+   "lat": 4.78897,
+   "lon": -74.0436,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "private",
+   "source": "https://www.openstreetmap.org/way/42005520"
+  },
+  {
+   "id": "osm-way-650310601",
+   "name": "Campus deportivo Universidad Santo Tomás de Aquino",
+   "lat": 4.79022,
+   "lon": -74.05385,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/650310601"
+  },
+  {
+   "id": "osm-way-664176651",
+   "name": "Colegio Andino-Deutsche Schule",
+   "lat": 4.79699,
+   "lon": -74.0487,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/664176651"
+  },
+  {
+   "id": "osm-way-688025009",
+   "name": "Parque Zonal La Esperanza",
+   "lat": 4.60948,
+   "lon": -74.20426,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/688025009",
+   "surface": "compacted"
+  },
+  {
+   "id": "osm-way-688451747",
+   "name": "Universidad Pedagógica Nacional - Campus Valmaria",
+   "lat": 4.76377,
+   "lon": -74.05287,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/688451747"
+  },
+  {
+   "id": "osm-way-705646186",
+   "name": "Parque Gilma Jiménez",
+   "lat": 4.62457,
+   "lon": -74.175,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/705646186"
+  },
+  {
+   "id": "osm-way-836883429",
+   "name": "Colegio San Carlos",
+   "lat": 4.76766,
+   "lon": -74.03604,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/836883429",
+   "surface": "paved"
+  },
+  {
+   "id": "osm-way-836897125",
+   "name": "Colegio San Mateo",
+   "lat": 4.79426,
+   "lon": -74.04526,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/836897125",
+   "surface": "dirt"
+  },
+  {
+   "id": "osm-way-934745163",
+   "name": "Unnamed track",
+   "lat": 4.69535,
+   "lon": -74.21353,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/934745163",
+   "surface": "gravel"
+  },
+  {
+   "id": "osm-way-939600241",
+   "name": "Unnamed track",
+   "lat": 4.70599,
+   "lon": -74.20522,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/939600241"
+  },
+  {
+   "id": "osm-way-962454335",
+   "name": "Pista de Patinaje Ciudad Tintal",
+   "lat": 4.65275,
+   "lon": -74.16125,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/962454335",
+   "lit": true
+  }
+ ]
+}

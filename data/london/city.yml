@@ -1,0 +1,9 @@
+name: London
+region: Europe
+timezone: Europe/London
+center: { lat: 51.5074, lon: -0.1278 }
+radiusKm: 16
+zoom: 11
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: center, name: City center, lat: 51.5074, lon: -0.1278 }

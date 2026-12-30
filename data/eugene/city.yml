@@ -1,0 +1,9 @@
+name: Eugene
+region: United States
+timezone: America/Los_Angeles
+center: { lat: 44.0521, lon: -123.0868 }
+radiusKm: 10
+zoom: 12
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: center, name: City center, lat: 44.0521, lon: -123.0868 }

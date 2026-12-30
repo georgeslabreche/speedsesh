@@ -1,0 +1,9 @@
+name: Amsterdam
+region: Europe
+timezone: Europe/Amsterdam
+center: { lat: 52.36, lon: 4.9 }
+radiusKm: 11
+zoom: 12
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: center, name: City center, lat: 52.36, lon: 4.9 }

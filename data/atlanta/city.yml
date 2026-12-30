@@ -1,0 +1,9 @@
+name: Atlanta
+region: United States
+timezone: America/New_York
+center: { lat: 33.759, lon: -84.388 }
+radiusKm: 15
+zoom: 12
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: center, name: City center, lat: 33.759, lon: -84.388 }

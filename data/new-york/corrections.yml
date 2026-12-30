@@ -5,7 +5,7 @@ corrections:
   osm-relation-5751937:
     name: Riverbank State Park
   parks-east-river-park:
-    notice: This track can be closed. The city is rebuilding the park, and OpenStreetMap no longer shows a track here.
+    notice: The East River Park track can be closed. The city is rebuilding the park, and OpenStreetMap no longer shows a track here.
   osm-relation-14590125:
     name: Wagner College
   osm-way-1053425609:

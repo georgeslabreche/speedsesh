@@ -1,0 +1,9 @@
+name: Boston
+region: United States
+timezone: America/New_York
+center: { lat: 42.3601, lon: -71.0589 }
+radiusKm: 12
+zoom: 12
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: center, name: City center, lat: 42.3601, lon: -71.0589 }

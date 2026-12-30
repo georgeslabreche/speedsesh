@@ -1,0 +1,9 @@
+name: Dublin
+region: Europe
+timezone: Europe/Dublin
+center: { lat: 53.34, lon: -6.2603 }
+radiusKm: 13
+zoom: 12
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: center, name: City center, lat: 53.34, lon: -6.2603 }

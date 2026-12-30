@@ -1,0 +1,433 @@
+{
+ "tracks": [
+  {
+   "id": "osm-relation-10601090",
+   "name": "Saint Thomas Academy",
+   "lat": 44.86658,
+   "lon": -93.13927,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/10601090"
+  },
+  {
+   "id": "osm-relation-12371893",
+   "name": "Blake School",
+   "lat": 44.92161,
+   "lon": -93.38667,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/12371893"
+  },
+  {
+   "id": "osm-relation-1250662",
+   "name": "Washburn High School",
+   "lat": 44.91328,
+   "lon": -93.28051,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/1250662"
+  },
+  {
+   "id": "osm-relation-13120736",
+   "name": "University of Minnesota Track",
+   "lat": 44.98146,
+   "lon": -93.2273,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/13120736",
+   "surface": "tartan",
+   "lanes": 9
+  },
+  {
+   "id": "osm-relation-16118740",
+   "name": "Minnehaha Academy South Campus",
+   "lat": 44.92623,
+   "lon": -93.20691,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/16118740",
+   "surface": "tartan",
+   "lanes": 6
+  },
+  {
+   "id": "osm-relation-1632174",
+   "name": "Roseville Area High School",
+   "lat": 45.01293,
+   "lon": -93.14896,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/1632174"
+  },
+  {
+   "id": "osm-relation-16650586",
+   "name": "Unnamed track",
+   "lat": 45.05549,
+   "lon": -93.2415,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/16650586",
+   "surface": "asphalt"
+  },
+  {
+   "id": "osm-relation-16657734",
+   "name": "Two Rivers High School",
+   "lat": 44.88967,
+   "lon": -93.10961,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/16657734",
+   "surface": "paved"
+  },
+  {
+   "id": "osm-relation-16658129",
+   "name": "Unnamed track",
+   "lat": 45.07393,
+   "lon": -93.23695,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/16658129"
+  },
+  {
+   "id": "osm-relation-16658247",
+   "name": "St. Croix Lutheran High School (WELS)",
+   "lat": 44.91106,
+   "lon": -93.07321,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/16658247"
+  },
+  {
+   "id": "osm-relation-19995443",
+   "name": "Unnamed track",
+   "lat": 45.05457,
+   "lon": -93.16003,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/19995443"
+  },
+  {
+   "id": "osm-relation-20732109",
+   "name": "Klas Field",
+   "lat": 44.96834,
+   "lon": -93.16548,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/20732109",
+   "surface": "tartan"
+  },
+  {
+   "id": "osm-relation-21196564",
+   "name": "Mustang Stadium",
+   "lat": 45.06322,
+   "lon": -93.17847,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/21196564"
+  },
+  {
+   "id": "osm-relation-2747635",
+   "name": "Khulman Field",
+   "lat": 44.89779,
+   "lon": -93.34718,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/2747635",
+   "surface": "tartan"
+  },
+  {
+   "id": "osm-relation-3407825",
+   "name": "Fridley Senior High School",
+   "lat": 45.07823,
+   "lon": -93.2544,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/3407825"
+  },
+  {
+   "id": "osm-relation-4095418",
+   "name": "Griffin Stadium",
+   "lat": 44.95057,
+   "lon": -93.14812,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/4095418"
+  },
+  {
+   "id": "osm-relation-4095457",
+   "name": "Macalester Stadium",
+   "lat": 44.93524,
+   "lon": -93.16816,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/4095457"
+  },
+  {
+   "id": "osm-relation-4633441",
+   "name": "O'Shaughnessy Track",
+   "lat": 44.94396,
+   "lon": -93.19152,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/4633441",
+   "surface": "tartan",
+   "lanes": 8
+  },
+  {
+   "id": "osm-relation-4666757",
+   "name": "Wendt Stadium",
+   "lat": 45.08923,
+   "lon": -93.20492,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/4666757"
+  },
+  {
+   "id": "osm-relation-5214933",
+   "name": "Al Gowans Stadium",
+   "lat": 44.92817,
+   "lon": -93.23086,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/5214933"
+  },
+  {
+   "id": "osm-relation-5261962",
+   "name": "Highland Park Senior High School",
+   "lat": 44.91154,
+   "lon": -93.16486,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/5261962"
+  },
+  {
+   "id": "osm-relation-5318440",
+   "name": "Richfield High School",
+   "lat": 44.875,
+   "lon": -93.28246,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/5318440"
+  },
+  {
+   "id": "osm-relation-5460780",
+   "name": "Les Barnard Field",
+   "lat": 44.94711,
+   "lon": -93.24363,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/5460780"
+  },
+  {
+   "id": "osm-relation-5808738",
+   "name": "Benilde-St. Margaret's",
+   "lat": 44.95872,
+   "lon": -93.34105,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/5808738"
+  },
+  {
+   "id": "osm-relation-5838731",
+   "name": "Thomas Edison High School",
+   "lat": 45.00911,
+   "lon": -93.25369,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/5838731"
+  },
+  {
+   "id": "osm-relation-6144269",
+   "name": "Breck School",
+   "lat": 44.97917,
+   "lon": -93.3425,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/6144269",
+   "lanes": 8,
+   "lit": true
+  },
+  {
+   "id": "osm-relation-7532411",
+   "name": "St. Louis Park Senior High",
+   "lat": 44.94174,
+   "lon": -93.3635,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/7532411",
+   "surface": "asphalt"
+  },
+  {
+   "id": "osm-relation-7572376",
+   "name": "Como Park Senior High School",
+   "lat": 44.97608,
+   "lon": -93.13372,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/7572376",
+   "lanes": 6,
+   "lit": true
+  },
+  {
+   "id": "osm-relation-7624870",
+   "name": "Edgewood Middle School",
+   "lat": 45.09407,
+   "lon": -93.20239,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/7624870"
+  },
+  {
+   "id": "osm-relation-8391424",
+   "name": "St. Paul Academy and Summit School - Randolph Campus",
+   "lat": 44.9244,
+   "lon": -93.17588,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/8391424"
+  },
+  {
+   "id": "osm-relation-8715554",
+   "name": "Unnamed track",
+   "lat": 45.07529,
+   "lon": -93.29541,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/8715554"
+  },
+  {
+   "id": "osm-relation-8715818",
+   "name": "Porter Field",
+   "lat": 45.03221,
+   "lon": -93.30224,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/8715818",
+   "lit": true
+  },
+  {
+   "id": "osm-relation-8715971",
+   "name": "Unnamed track",
+   "lat": 44.99727,
+   "lon": -93.29634,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/8715971"
+  },
+  {
+   "id": "osm-way-1333392183",
+   "name": "Sea Foam Stadium",
+   "lat": 44.95041,
+   "lon": -93.15806,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1333392183"
+  },
+  {
+   "id": "osm-way-1429375528",
+   "name": "Central Park",
+   "lat": 45.03131,
+   "lon": -93.21426,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1429375528"
+  },
+  {
+   "id": "osm-way-1445440332",
+   "name": "Unnamed track",
+   "lat": 44.97165,
+   "lon": -93.06711,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1445440332",
+   "surface": "fine_gravel",
+   "lit": false
+  },
+  {
+   "id": "osm-way-358934345",
+   "name": "Southwest High Stadium",
+   "lat": 44.91519,
+   "lon": -93.32219,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/358934345"
+  },
+  {
+   "id": "osm-way-605089663",
+   "name": "Washington Technology Magnet",
+   "lat": 44.9855,
+   "lon": -93.10841,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/605089663"
+  },
+  {
+   "id": "osm-way-605672502",
+   "name": "Johnson Aerospace and Engineering High School",
+   "lat": 44.98171,
+   "lon": -93.07026,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/605672502",
+   "surface": "artificial_turf"
+  },
+  {
+   "id": "osm-way-779953618",
+   "name": "Fridley Middle School",
+   "lat": 45.07987,
+   "lon": -93.25369,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/779953618"
+  },
+  {
+   "id": "osm-way-921469389",
+   "name": "Unnamed track",
+   "lat": 44.98514,
+   "lon": -93.20174,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/921469389"
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+name: Portland
+region: United States
+timezone: America/Los_Angeles
+center: { lat: 45.5152, lon: -122.65 }
+radiusKm: 14
+zoom: 12
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: center, name: City center, lat: 45.5152, lon: -122.65 }
