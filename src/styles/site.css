@@ -43,6 +43,8 @@ main.home { max-width: 70rem; }
 .figure .bun { fill: #18211e; }
 .figure .drop { stroke: none; fill: #fff; }
 .figure .dust { fill: #f0d3b8; }
+.figure .confetti { fill: #ffd23f; }
+.figure .confetti:nth-of-type(even) { fill: #fff; }
 .figure .burst { fill: #ffd23f; stroke: #18211e; stroke-width: 0.7; }
 .figure .tear { fill: #bfe9ff; stroke: #18211e; stroke-width: 0.5; }
 .hero h1 { font-size: clamp(2.25rem, 6vw, 3.75rem); }
