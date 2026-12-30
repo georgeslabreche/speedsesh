@@ -7,13 +7,13 @@ import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url';
 import { distanceMeters, type Point } from '../lib/geo';
 import type { City, Group, SiteTrack } from '../lib/schema';
 import { addDays, formatDate, formatTime, nowIn, occurrences, type Occurrence } from '../lib/sessions';
-import { correctionLink } from '../lib/contact';
+import { contactLink } from '../lib/contact';
 import { NETWORKS } from '../lib/social';
 import { RUNNER_SVG } from '../lib/runner';
 import { el } from './dom';
 
 type Data = { id: string; city: City; groups: Group[]; tracks: SiteTrack[]; base: string };
-const { city, groups, tracks, base }: Data = JSON.parse(document.getElementById('data')!.textContent!);
+const { id: cityId, city, groups, tracks, base }: Data = JSON.parse(document.getElementById('data')!.textContent!);
 const trackById = new Map(tracks.map((t) => [t.id, t]));
 const groupsAt = new Map<string, Group[]>();
 for (const g of groups) {
@@ -140,7 +140,7 @@ function sessionCard({ group, session }: Occurrence) {
       ),
       el('p', { class: 'meta' },
         `We checked this on ${group.lastChecked}. `, link(group.source, 'Source'), '. ',
-        el('a', { href: correctionLink(`${group.name}, ${city.name}`) }, 'Email a correction'), '.',
+        el('a', { href: contactLink(base, 'correction', { city: cityId, name: group.name, id: group.id }) }, 'Send a correction'), '.',
       ),
     ),
   );
@@ -171,7 +171,7 @@ function trackCard(t: SiteTrack) {
     directionsButton(t),
     el('p', { class: 'actions' },
       t.website && link(t.website, 'Website'), link(t.source, 'Source'),
-      el('a', { href: correctionLink(`${t.name}, ${city.name}`, [`Track id: ${t.id}`]) }, 'Email a correction'),
+      el('a', { href: contactLink(base, 'correction', { city: cityId, name: t.name, id: t.id }) }, 'Send a correction'),
     ),
   );
 }

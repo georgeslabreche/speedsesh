@@ -2,6 +2,7 @@
 import Race from '../components/Race.astro';
 import Base from '../layouts/Base.astro';
 import { loadCities } from '../lib/cities';
+import { contactLink } from '../lib/contact';
 import { REGIONS } from '../lib/schema';
 const cities = await loadCities();
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
@@ -25,4 +26,5 @@ const count = (n: number, word: string) => `${n} ${word}${n === 1 ? '' : 's'}`;
       </ul>
     </section>
   ))}
+  <p class="missing">Is your city not here? <a href={contactLink(base, 'city')}>Request a city</a>.</p>
 </Base>

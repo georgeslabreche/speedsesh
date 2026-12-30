@@ -1,8 +1,10 @@
-/** Public address for corrections. */
-export const CONTACT_EMAIL = 'contact@example.com';
+/** Formspree sends the form to our email, so no address is public and the site stays static. */
+export const FORM_ACTION = 'https://formspree.io/f/mrgodzqw';
 
-/** Email link with the subject and the first lines filled in. */
-export function correctionLink(subject: string, lines: string[] = []): string {
-  const body = [...lines, 'What is not correct:', ''].join('\n');
-  return `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(`Correction: ${subject}`)}&body=${encodeURIComponent(body)}`;
+export const REQUESTS = { city: 'Request a city', correction: 'Correct a track, club or session', club: 'Add or change a club', other: 'Something else' } as const;
+export type Request = keyof typeof REQUESTS;
+
+/** Link to the contact form with some fields filled in. */
+export function contactLink(base: string, request: Request, fields: { city?: string; name?: string; id?: string } = {}): string {
+  return `${base}/contact/?${new URLSearchParams({ request, ...fields })}`;
 }
