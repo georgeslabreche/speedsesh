@@ -55,6 +55,11 @@ const distanceText = (p: Point) => {
 const directions = (t: SiteTrack) => `https://www.google.com/maps/dir/?api=1&destination=${t.lat},${t.lon}`;
 const link = (href: string, text: string, className = '') =>
   el('a', { href, class: className, target: '_blank', rel: 'noopener' }, text);
+const directionsButton = (t: SiteTrack) => {
+  const button = link(directions(t), 'Get directions', 'directions');
+  button.setAttribute('aria-label', `Get directions to ${t.name}`);
+  return button;
+};
 const submitUrl = (type: string, extra: Record<string, string>) =>
   `${base}/submit/?${new URLSearchParams({ type, city: city.name, ...extra })}`;
 
@@ -96,7 +101,8 @@ function sessionCard({ group, session }: Occurrence) {
         el('p', {}, session.workout),
       )),
       el('ul', { class: 'venues' }, ...venues.map((t) => el('li', {},
-        link(directions(t), t.name), distanceText(t) && ` ${distanceText(t)}`,
+        el('span', {}, el('strong', {}, t.name), distanceText(t) && ` ${distanceText(t)}`),
+        directionsButton(t),
         t.notice && el('span', { class: 'notice' }, t.notice),
       ))),
       !one && el('p', { class: 'notice' }, 'The venue changes. Ask the club before you travel.'),
@@ -138,8 +144,9 @@ function trackCard(t: SiteTrack) {
           el('p', {}, 'Start a weekly meetup and we will list it.'),
           el('a', { class: 'button', href: submitUrl('start-group', { track: t.name, trackId: t.id }) }, 'Start a group here'),
         ),
+    directionsButton(t),
     el('p', { class: 'actions' },
-      link(directions(t), 'Directions'), t.website && link(t.website, 'Website'), link(t.source, 'Source'),
+      t.website && link(t.website, 'Website'), link(t.source, 'Source'),
       el('a', { href: submitUrl('correct-track', { track: t.name, trackId: t.id }) }, 'Correct this'),
     ),
   );
@@ -168,7 +175,7 @@ function drawMarkers(visible: SiteTrack[]) {
           el('strong', {}, 'Clubs that run here'),
           ...groupsAt.get(t.id)!.map((g) => el('p', {}, logo(g), link(g.website, g.name))),
         ),
-        link(directions(t), 'Get directions', 'directions'),
+        directionsButton(t),
       ))
       .addTo(markers);
   }
