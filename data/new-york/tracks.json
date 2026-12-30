@@ -1,14 +1,37 @@
 {
  "tracks": [
   {
-   "id": "osm-relation-10115490",
-   "name": "Track near Bronx Academy for Multi-Media",
-   "lat": 40.81508,
-   "lon": -73.88505,
+   "id": "city-b060",
+   "name": "McKinley Park",
+   "lat": 40.62531,
+   "lon": -74.01788,
    "size": "small",
    "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/10115490"
+   "access": "public",
+   "surface": "asphalt",
+   "source": "https://data.cityofnewyork.us/d/qnem-b8re"
+  },
+  {
+   "id": "city-b245",
+   "name": "St. John's Park",
+   "lat": 40.67471,
+   "lon": -73.93413,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "public",
+   "surface": "rubber",
+   "source": "https://data.cityofnewyork.us/d/qnem-b8re"
+  },
+  {
+   "id": "city-b381",
+   "name": "Thomas Boyland Park",
+   "lat": 40.68188,
+   "lon": -73.90789,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "public",
+   "surface": "rubber",
+   "source": "https://data.cityofnewyork.us/d/qnem-b8re"
   },
   {
    "id": "osm-relation-10286903",
@@ -32,47 +55,6 @@
    "source": "https://www.openstreetmap.org/relation/10286904"
   },
   {
-   "id": "osm-relation-10299178",
-   "name": "Martinez Playground",
-   "lat": 40.70917,
-   "lon": -73.94444,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/10299178"
-  },
-  {
-   "id": "osm-relation-11149360",
-   "name": "Paul W. Kolbert Park",
-   "lat": 40.61974,
-   "lon": -73.95812,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/11149360",
-   "lanes": 2
-  },
-  {
-   "id": "osm-relation-11488618",
-   "name": "P.S. 3 - The Margaret Gioiosa Pleasant Plains School",
-   "lat": 40.52149,
-   "lon": -74.21196,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/11488618"
-  },
-  {
-   "id": "osm-relation-11925376",
-   "name": "Weill Medical College of Cornell University",
-   "lat": 40.73148,
-   "lon": -73.98082,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/11925376"
-  },
-  {
    "id": "osm-relation-12272808",
    "name": "JHS 166, Linden Playground",
    "lat": 40.6592,
@@ -87,55 +69,15 @@
    "length": "0.25 miles"
   },
   {
-   "id": "osm-relation-12313589",
-   "name": "P.S. 36 - J. C. Drumgoole School",
-   "lat": 40.54397,
-   "lon": -74.18208,
-   "size": "small",
+   "id": "osm-relation-12412632",
+   "name": "August Martin High School",
+   "lat": 40.67347,
+   "lon": -73.78242,
+   "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/12313589"
-  },
-  {
-   "id": "osm-relation-12404031",
-   "name": "Howard Von Dohlen Playground",
-   "lat": 40.69933,
-   "lon": -73.81293,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/12404031",
-   "lanes": 3
-  },
-  {
-   "id": "osm-relation-12898088",
-   "name": "Bath Playground",
-   "lat": 40.59453,
-   "lon": -73.99337,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/12898088"
-  },
-  {
-   "id": "osm-relation-12898092",
-   "name": "P.S. 414 - Brooklyn Arbor Elementary School",
-   "lat": 40.7102,
-   "lon": -73.95441,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/12898092"
-  },
-  {
-   "id": "osm-relation-13019137",
-   "name": "P.S. 17 - Henry D. Woodworth School",
-   "lat": 40.71531,
-   "lon": -73.95771,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/13019137"
+   "source": "https://www.openstreetmap.org/relation/12412632",
+   "lanes": 6
   },
   {
    "id": "osm-relation-13022632",
@@ -160,17 +102,6 @@
    "lanes": 6
   },
   {
-   "id": "osm-relation-13028582",
-   "name": "P.S. 142 - Amalia Castro School",
-   "lat": 40.7178,
-   "lon": -73.98437,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/13028582",
-   "lanes": 2
-  },
-  {
    "id": "osm-relation-13107276",
    "name": "United Nations International School",
    "lat": 40.73636,
@@ -180,17 +111,6 @@
    "access": "unknown",
    "source": "https://www.openstreetmap.org/relation/13107276",
    "lanes": 2
-  },
-  {
-   "id": "osm-relation-13158606",
-   "name": "P.S. 41 - The Greenwich Village School",
-   "lat": 40.73534,
-   "lon": -73.99997,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/13158606",
-   "lanes": 3
   },
   {
    "id": "osm-relation-13158674",
@@ -214,17 +134,6 @@
    "source": "https://www.openstreetmap.org/relation/13162100",
    "lanes": 6,
    "lit": true
-  },
-  {
-   "id": "osm-relation-13162201",
-   "name": "John Dewey High School",
-   "lat": 40.58865,
-   "lon": -73.98092,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/13162201",
-   "lanes": 3
   },
   {
    "id": "osm-relation-13162202",
@@ -260,46 +169,6 @@
    "lanes": 6
   },
   {
-   "id": "osm-relation-13248767",
-   "name": "Sara D. Roosevelt Park",
-   "lat": 40.71629,
-   "lon": -73.99431,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "public",
-   "source": "https://data.cityofnewyork.us/d/9ned-hmak",
-   "lanes": 3,
-   "address": "Chrystie St. between Hester St. and Canal St.",
-   "length": "0.1 miles",
-   "surface": "rubber"
-  },
-  {
-   "id": "osm-relation-13327232",
-   "name": "Asser Levy Playground",
-   "lat": 40.73689,
-   "lon": -73.97565,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "public",
-   "source": "https://data.cityofnewyork.us/d/9ned-hmak",
-   "surface": "asphalt",
-   "lanes": 2,
-   "address": "East 25th Street and Asser Levy Place",
-   "length": "0.09 miles"
-  },
-  {
-   "id": "osm-relation-13395351",
-   "name": "P.S. / M.S. 122Q - The Mamie Fay School",
-   "lat": 40.78063,
-   "lon": -73.91535,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/13395351",
-   "surface": "asphalt",
-   "lanes": 3
-  },
-  {
    "id": "osm-relation-13420139",
    "name": "Leon S. Kaiser Playground",
    "lat": 40.57939,
@@ -315,20 +184,6 @@
    "length": "0.25 miles"
   },
   {
-   "id": "osm-relation-13440754",
-   "name": "St. Catherine’s Park",
-   "lat": 40.7653,
-   "lon": -73.95897,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "public",
-   "source": "https://data.cityofnewyork.us/d/9ned-hmak",
-   "surface": "asphalt",
-   "lanes": 4,
-   "address": "1 Avenue and East 67 to 68 streets",
-   "length": "0.07 miles"
-  },
-  {
    "id": "osm-relation-13443039",
    "name": "Van Cortlandt Park",
    "lat": 40.88816,
@@ -341,53 +196,6 @@
    "lanes": 6,
    "address": "West 240 Street to City Line",
    "length": "1.25 miles"
-  },
-  {
-   "id": "osm-relation-13493341",
-   "name": "P.S. 183 - Robert L. Stevenson School",
-   "lat": 40.76407,
-   "lon": -73.95761,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/13493341",
-   "surface": "asphalt",
-   "lanes": 3
-  },
-  {
-   "id": "osm-relation-13497731",
-   "name": "Track near M.S. 224 - Manhattan East School for Arts & Academics",
-   "lat": 40.78533,
-   "lon": -73.94283,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/13497731",
-   "lanes": 3
-  },
-  {
-   "id": "osm-relation-13498252",
-   "name": "Central Park",
-   "lat": 40.7987,
-   "lon": -73.95085,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/13498252",
-   "surface": "asphalt",
-   "lanes": 2
-  },
-  {
-   "id": "osm-relation-13498253",
-   "name": "Track near P.S. 185 - The Locke School of Arts and Engineering",
-   "lat": 40.79818,
-   "lon": -73.9496,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/13498253",
-   "surface": "asphalt",
-   "lanes": 3
   },
   {
    "id": "osm-relation-13499765",
@@ -418,29 +226,6 @@
    "length": "0.2 miles"
   },
   {
-   "id": "osm-relation-13505263",
-   "name": "Henry M. Jackson Playground",
-   "lat": 40.71401,
-   "lon": -73.98123,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/13505263",
-   "surface": "asphalt",
-   "lanes": 2
-  },
-  {
-   "id": "osm-relation-13517674",
-   "name": "P.S. 112 - The Bronxwood School",
-   "lat": 40.88491,
-   "lon": -73.84421,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/13517674",
-   "lanes": 2
-  },
-  {
    "id": "osm-relation-13517675",
    "name": "Cardinal Spellman High School",
    "lat": 40.8851,
@@ -452,37 +237,6 @@
    "lanes": 6
   },
   {
-   "id": "osm-relation-13519183",
-   "name": "New Explorations into Science Technology and Math High School",
-   "lat": 40.71884,
-   "lon": -73.97985,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/13519183",
-   "lanes": 2
-  },
-  {
-   "id": "osm-relation-13555865",
-   "name": "P.S. 56 - The Louis Desario School",
-   "lat": 40.54175,
-   "lon": -74.21409,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/13555865"
-  },
-  {
-   "id": "osm-relation-13567221",
-   "name": "P.S. 32 - The Giffords School",
-   "lat": 40.55772,
-   "lon": -74.15462,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/13567221"
-  },
-  {
    "id": "osm-relation-13578817",
    "name": "Tottenville High School",
    "lat": 40.5295,
@@ -491,16 +245,6 @@
    "setting": "outdoor",
    "access": "unknown",
    "source": "https://www.openstreetmap.org/relation/13578817"
-  },
-  {
-   "id": "osm-relation-13589029",
-   "name": "P.S. 6 - The Corporal Allan F. Kivlehan School",
-   "lat": 40.51033,
-   "lon": -74.23005,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/13589029"
   },
   {
    "id": "osm-relation-13612368",
@@ -530,17 +274,6 @@
    "length": "0.25 miles"
   },
   {
-   "id": "osm-relation-13630506",
-   "name": "Sol Lain Playground",
-   "lat": 40.71418,
-   "lon": -73.98374,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/13630506",
-   "lanes": 1
-  },
-  {
    "id": "osm-relation-13642459",
    "name": "Ethical Culture Fieldston School - Bronx Campus",
    "lat": 40.88839,
@@ -550,28 +283,6 @@
    "access": "unknown",
    "source": "https://www.openstreetmap.org/relation/13642459",
    "lanes": 3
-  },
-  {
-   "id": "osm-relation-13663778",
-   "name": "Astoria Heights Playground",
-   "lat": 40.76033,
-   "lon": -73.91177,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/13663778",
-   "lanes": 3
-  },
-  {
-   "id": "osm-relation-13698849",
-   "name": "P.S. 140Q - Edward K. Ellington Magnet School",
-   "lat": 40.68784,
-   "lon": -73.78153,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/13698849",
-   "lanes": 2
   },
   {
    "id": "osm-relation-13702570",
@@ -588,17 +299,6 @@
    "length": "0.25 miles"
   },
   {
-   "id": "osm-relation-13707012",
-   "name": "P.S 184M - Shuang Wen School",
-   "lat": 40.71089,
-   "lon": -73.98551,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/13707012",
-   "lanes": 2
-  },
-  {
    "id": "osm-relation-13837126",
    "name": "Michael J. Petrides Educational Complex",
    "lat": 40.60877,
@@ -607,27 +307,6 @@
    "setting": "outdoor",
    "access": "unknown",
    "source": "https://www.openstreetmap.org/relation/13837126"
-  },
-  {
-   "id": "osm-relation-13841297",
-   "name": "P.S. 60 - Alice Austen School",
-   "lat": 40.6106,
-   "lon": -74.16333,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/13841297"
-  },
-  {
-   "id": "osm-relation-13876073",
-   "name": "Track near Garden Playground",
-   "lat": 40.70238,
-   "lon": -73.93851,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/13876073",
-   "lanes": 2
   },
   {
    "id": "osm-relation-13892962",
@@ -641,17 +320,6 @@
    "lanes": 4
   },
   {
-   "id": "osm-relation-13904225",
-   "name": "M.S. 722 - New Heights Middle School",
-   "lat": 40.66199,
-   "lon": -73.93567,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/13904225",
-   "lanes": 2
-  },
-  {
    "id": "osm-relation-13904226",
    "name": "Old Boys High Field",
    "lat": 40.66123,
@@ -661,52 +329,6 @@
    "access": "unknown",
    "source": "https://www.openstreetmap.org/relation/13904226",
    "lanes": 6
-  },
-  {
-   "id": "osm-relation-13916123",
-   "name": "P.S. / I.S. 209 - Margaret Mead School",
-   "lat": 40.58678,
-   "lon": -73.96076,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/13916123",
-   "surface": "tartan",
-   "lanes": 3,
-   "lit": false
-  },
-  {
-   "id": "osm-relation-14001445",
-   "name": "P.S. 19 - East Village Community School",
-   "lat": 40.73002,
-   "lon": -73.98474,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/14001445",
-   "lanes": 3
-  },
-  {
-   "id": "osm-relation-14040814",
-   "name": "P.S. 16 - The John J. Driscoll School / P.S. 10 - Fort Hill Collaborative Elementary School",
-   "lat": 40.63912,
-   "lon": -74.0796,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/14040814",
-   "lanes": 2
-  },
-  {
-   "id": "osm-relation-14055925",
-   "name": "P.S. 15 - The Roberto Clemente School",
-   "lat": 40.72221,
-   "lon": -73.97866,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/14055925",
-   "lanes": 2
   },
   {
    "id": "osm-relation-14057694",
@@ -720,16 +342,6 @@
    "lanes": 6
   },
   {
-   "id": "osm-relation-14059343",
-   "name": "Beginning with Children Charter Middle School II",
-   "lat": 40.70017,
-   "lon": -73.94888,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/14059343"
-  },
-  {
    "id": "osm-relation-14077659",
    "name": "P.S. 377 - Alejandrina Benitez De Gautier School",
    "lat": 40.6931,
@@ -741,24 +353,14 @@
    "lanes": 3
   },
   {
-   "id": "osm-relation-14109666",
-   "name": "P.S. 299 - Thomas Warren Field School",
-   "lat": 40.69042,
-   "lon": -73.91807,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/14109666"
-  },
-  {
    "id": "osm-relation-14110893",
-   "name": "Lincoln Terrace Park / Arthur S. Somers Park",
+   "name": "Lincoln Terrace / Arthur S. Somers Park",
    "lat": 40.66632,
    "lon": -73.92657,
    "size": "small",
    "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/14110893",
+   "access": "public",
+   "source": "https://data.cityofnewyork.us/d/qnem-b8re",
    "surface": "tartan"
   },
   {
@@ -773,82 +375,16 @@
    "lanes": 5
   },
   {
-   "id": "osm-relation-14164493",
-   "name": "Saint Joseph Hill Academy",
-   "lat": 40.59828,
-   "lon": -74.07107,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/14164493",
-   "lanes": 3
-  },
-  {
-   "id": "osm-relation-14164542",
-   "name": "Arrochar Playground",
-   "lat": 40.59776,
-   "lon": -74.07085,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/14164542",
-   "lanes": 2
-  },
-  {
-   "id": "osm-relation-14182287",
-   "name": "P.S. 5 - Ellen Lurie School",
-   "lat": 40.85837,
-   "lon": -73.92194,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/14182287",
-   "lanes": 2
-  },
-  {
-   "id": "osm-relation-14205394",
-   "name": "P.S. / I.S. 121 - Nelson A. Rockefeller School",
-   "lat": 40.62256,
-   "lon": -73.97867,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/14205394",
-   "lanes": 3
-  },
-  {
    "id": "osm-relation-14205419",
-   "name": "Scarangella Park",
+   "name": "Police Officer John G. Scarangella Park",
    "lat": 40.59514,
    "lon": -73.98442,
    "size": "small",
    "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/14205419",
-   "lanes": 2
-  },
-  {
-   "id": "osm-relation-14207155",
-   "name": "P.S. 205 - The Clarion School",
-   "lat": 40.61458,
-   "lon": -73.98653,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/14207155",
-   "lanes": 3
-  },
-  {
-   "id": "osm-relation-14207328",
-   "name": "P.S. / I.S. 180 - The SEEALL Academy",
-   "lat": 40.62614,
-   "lon": -73.98899,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/14207328",
-   "surface": "asphalt",
-   "lanes": 3
+   "access": "public",
+   "source": "https://data.cityofnewyork.us/d/qnem-b8re",
+   "lanes": 2,
+   "surface": "rubber"
   },
   {
    "id": "osm-relation-14207485",
@@ -860,17 +396,6 @@
    "access": "private",
    "source": "https://www.openstreetmap.org/relation/14207485",
    "lanes": 2
-  },
-  {
-   "id": "osm-relation-14208137",
-   "name": "P.S. / I.S. 192 - The Magnet School for Math and Science Inquiry",
-   "lat": 40.62865,
-   "lon": -73.97927,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/14208137",
-   "lanes": 3
   },
   {
    "id": "osm-relation-14210329",
@@ -887,16 +412,6 @@
    "length": "0.25 miles"
   },
   {
-   "id": "osm-relation-14210354",
-   "name": "Newport Playground",
-   "lat": 40.66073,
-   "lon": -73.90712,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/14210354"
-  },
-  {
    "id": "osm-relation-14229438",
    "name": "Track near Lawrence A Wein Stadium",
    "lat": 40.87323,
@@ -906,97 +421,6 @@
    "access": "unknown",
    "source": "https://www.openstreetmap.org/relation/14229438",
    "lanes": 8
-  },
-  {
-   "id": "osm-relation-14249346",
-   "name": "Heckscher Playground",
-   "lat": 40.69517,
-   "lon": -73.91804,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/14249346",
-   "lanes": 1
-  },
-  {
-   "id": "osm-relation-14255868",
-   "name": "Harold O. Levy School 52",
-   "lat": 40.86519,
-   "lon": -73.92589,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/14255868",
-   "lanes": 4
-  },
-  {
-   "id": "osm-relation-14259829",
-   "name": "City Line Park",
-   "lat": 40.67947,
-   "lon": -73.87455,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "public",
-   "source": "https://data.cityofnewyork.us/d/9ned-hmak",
-   "surface": "mondo",
-   "lanes": 2,
-   "address": "Chestnut Street and Wells Street",
-   "length": "0.06 miles"
-  },
-  {
-   "id": "osm-relation-14357293",
-   "name": "Benjamin Cardozo Playground",
-   "lat": 40.59326,
-   "lon": -73.7866,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/14357293",
-   "lanes": 5
-  },
-  {
-   "id": "osm-relation-14390678",
-   "name": "Track near Science, Technology and Research Early College High School",
-   "lat": 40.64899,
-   "lon": -73.95506,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/14390678"
-  },
-  {
-   "id": "osm-relation-14412403",
-   "name": "P.S. 199 - Frederick Wachtel School",
-   "lat": 40.61627,
-   "lon": -73.96302,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/14412403",
-   "surface": "tartan",
-   "lanes": 2
-  },
-  {
-   "id": "osm-relation-14412404",
-   "name": "P.S. 199 - Frederick Wachtel School",
-   "lat": 40.6161,
-   "lon": -73.96276,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/14412404",
-   "surface": "tartan",
-   "lanes": 2
-  },
-  {
-   "id": "osm-relation-14476874",
-   "name": "P.S. 23 - The Richmondtown School",
-   "lat": 40.57064,
-   "lon": -74.13388,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/14476874"
   },
   {
    "id": "osm-relation-14589820",
@@ -1019,102 +443,6 @@
    "source": "https://www.openstreetmap.org/relation/14590125"
   },
   {
-   "id": "osm-relation-14691525",
-   "name": "P.S. 116 - Mary Lindley Murray School",
-   "lat": 40.74443,
-   "lon": -73.9781,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/14691525"
-  },
-  {
-   "id": "osm-relation-14719384",
-   "name": "P368K @ IS 33",
-   "lat": 40.69649,
-   "lon": -73.94818,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/14719384",
-   "lanes": 2
-  },
-  {
-   "id": "osm-relation-14719385",
-   "name": "Stockton Playground",
-   "lat": 40.69741,
-   "lon": -73.94864,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/14719385"
-  },
-  {
-   "id": "osm-relation-14731146",
-   "name": "P.S. 69 - Daniel D. Tompkins School",
-   "lat": 40.5918,
-   "lon": -74.15701,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/14731146",
-   "lanes": 2
-  },
-  {
-   "id": "osm-relation-14778317",
-   "name": "Century Playground",
-   "lat": 40.57723,
-   "lon": -73.97001,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/14778317",
-   "surface": "asphalt",
-   "lanes": 3,
-   "lit": false
-  },
-  {
-   "id": "osm-relation-14938011",
-   "name": "Tiger Playground",
-   "lat": 40.68833,
-   "lon": -73.91092,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/14938011",
-   "lanes": 4
-  },
-  {
-   "id": "osm-relation-14975727",
-   "name": "I.S. 51 - Edwin Markham Intermediate School",
-   "lat": 40.62339,
-   "lon": -74.14592,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/14975727"
-  },
-  {
-   "id": "osm-relation-15058225",
-   "name": "P373R - The Robert Randall School",
-   "lat": 40.64125,
-   "lon": -74.09532,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/15058225"
-  },
-  {
-   "id": "osm-relation-15058255",
-   "name": "P.S. 4 - Maurice Wollin School",
-   "lat": 40.55237,
-   "lon": -74.19494,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/15058255"
-  },
-  {
    "id": "osm-relation-15058446",
    "name": "I.S. 24 - Myra S. Barnes Intermediate School",
    "lat": 40.54526,
@@ -1125,16 +453,6 @@
    "source": "https://www.openstreetmap.org/relation/15058446"
   },
   {
-   "id": "osm-relation-15058447",
-   "name": "I.S. 24 - Myra S. Barnes Intermediate School",
-   "lat": 40.54577,
-   "lon": -74.14499,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/15058447"
-  },
-  {
    "id": "osm-relation-15061892",
    "name": "Curtis High School",
    "lat": 40.64533,
@@ -1143,67 +461,6 @@
    "setting": "outdoor",
    "access": "unknown",
    "source": "https://www.openstreetmap.org/relation/15061892"
-  },
-  {
-   "id": "osm-relation-15062050",
-   "name": "P.S. 46 - Albert V. Maniscalco Elementary School",
-   "lat": 40.59429,
-   "lon": -74.0809,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/15062050"
-  },
-  {
-   "id": "osm-relation-15066668",
-   "name": "P.S. 21 - The Margaret P. Emery Elm Park School",
-   "lat": 40.63109,
-   "lon": -74.14445,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/15066668"
-  },
-  {
-   "id": "osm-relation-15066867",
-   "name": "P.S. 45 - The John Tyler School",
-   "lat": 40.62825,
-   "lon": -74.10764,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/15066867"
-  },
-  {
-   "id": "osm-relation-15067561",
-   "name": "P.S. 13 - M. L. Lindemeyer School",
-   "lat": 40.61348,
-   "lon": -74.06947,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/15067561"
-  },
-  {
-   "id": "osm-relation-15067562",
-   "name": "P.S. 13 - M. L. Lindemeyer School",
-   "lat": 40.61333,
-   "lon": -74.06835,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/15067562"
-  },
-  {
-   "id": "osm-relation-15309761",
-   "name": "P.S. 193 - The Gil Hodges School",
-   "lat": 40.62225,
-   "lon": -73.95037,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/15309761",
-   "lanes": 3
   },
   {
    "id": "osm-relation-1537467",
@@ -1220,59 +477,6 @@
    "length": "0.12 miles"
   },
   {
-   "id": "osm-relation-15411786",
-   "name": "M.S. 50 - John D. Wells Middle School",
-   "lat": 40.71219,
-   "lon": -73.96057,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/15411786",
-   "lanes": 2
-  },
-  {
-   "id": "osm-relation-15411798",
-   "name": "I.S. 71 - Juan Morel Campos Secondary School",
-   "lat": 40.70431,
-   "lon": -73.95264,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/15411798",
-   "lanes": 2
-  },
-  {
-   "id": "osm-relation-15415237",
-   "name": "The Children's Workshop School",
-   "lat": 40.72734,
-   "lon": -73.97783,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/15415237",
-   "lanes": 2
-  },
-  {
-   "id": "osm-relation-15460014",
-   "name": "P.S. 19 - The Curtis School",
-   "lat": 40.63028,
-   "lon": -74.12678,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/15460014"
-  },
-  {
-   "id": "osm-relation-15475414",
-   "name": "P.S. 29 - The Bardwell School",
-   "lat": 40.61424,
-   "lon": -74.11611,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/15475414"
-  },
-  {
    "id": "osm-relation-15521602",
    "name": "Grover Cleveland Athletic Field",
    "lat": 40.70841,
@@ -1282,84 +486,6 @@
    "access": "unknown",
    "source": "https://www.openstreetmap.org/relation/15521602",
    "lanes": 6
-  },
-  {
-   "id": "osm-relation-15544494",
-   "name": "P.S. 33 - Chelsea Prep",
-   "lat": 40.74879,
-   "lon": -74.00034,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/15544494",
-   "lanes": 2
-  },
-  {
-   "id": "osm-relation-15761791",
-   "name": "Jesse Owens Playground",
-   "lat": 40.69117,
-   "lon": -73.93222,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/15761791",
-   "lanes": 3
-  },
-  {
-   "id": "osm-relation-15792442",
-   "name": "P.S. 81 - Thaddeus Stevens School",
-   "lat": 40.69276,
-   "lon": -73.93521,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/15792442",
-   "surface": "asphalt"
-  },
-  {
-   "id": "osm-relation-15792461",
-   "name": "P.S. 93 - William H. Prescott Magnet School",
-   "lat": 40.67906,
-   "lon": -73.94612,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/15792461",
-   "lanes": 2
-  },
-  {
-   "id": "osm-relation-15853726",
-   "name": "Brooklyn Landmark Elementary School",
-   "lat": 40.68087,
-   "lon": -73.91052,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/15853726",
-   "surface": "asphalt",
-   "lanes": 3
-  },
-  {
-   "id": "osm-relation-15858617",
-   "name": "I.S. 383 - Philippa Schuyler Middle School",
-   "lat": 40.69832,
-   "lon": -73.91885,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/15858617",
-   "lanes": 3
-  },
-  {
-   "id": "osm-relation-15858618",
-   "name": "P.S. 376 - Felisa Rincón de Gautier School",
-   "lat": 40.69847,
-   "lon": -73.91989,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/15858618",
-   "lanes": 3
   },
   {
    "id": "osm-relation-15863051",
@@ -1373,28 +499,6 @@
    "lanes": 4
   },
   {
-   "id": "osm-relation-15863765",
-   "name": "P.S. 111 - Adolph S. Ochs School",
-   "lat": 40.76608,
-   "lon": -73.99018,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/15863765",
-   "lanes": 2
-  },
-  {
-   "id": "osm-relation-16093234",
-   "name": "Stebbins Playground",
-   "lat": 40.82288,
-   "lon": -73.89853,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/16093234",
-   "lanes": 3
-  },
-  {
    "id": "osm-relation-16156101",
    "name": "Unnamed track",
    "lat": 40.60395,
@@ -1403,39 +507,6 @@
    "setting": "outdoor",
    "access": "unknown",
    "source": "https://www.openstreetmap.org/relation/16156101"
-  },
-  {
-   "id": "osm-relation-16179684",
-   "name": "P.S. 118 - The Maurice Sendak Community School",
-   "lat": 40.67126,
-   "lon": -73.98745,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/16179684",
-   "lanes": 2
-  },
-  {
-   "id": "osm-relation-16199832",
-   "name": "P.S. 154 - The Windsor Terrace School",
-   "lat": 40.65699,
-   "lon": -73.97573,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/16199832",
-   "lanes": 3
-  },
-  {
-   "id": "osm-relation-16301102",
-   "name": "P.S. 107 - John W. Kimball Learning Center",
-   "lat": 40.66278,
-   "lon": -73.98134,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/16301102",
-   "lanes": 2
   },
   {
    "id": "osm-relation-1635623",
@@ -1452,25 +523,16 @@
    "surface": "all weather"
   },
   {
-   "id": "osm-relation-16481391",
-   "name": "Maple Playground",
-   "lat": 40.75591,
-   "lon": -73.82635,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/16481391"
-  },
-  {
    "id": "osm-relation-16693739",
-   "name": "Parque de los Niños",
+   "name": "Bronx River Parkway",
    "lat": 40.82885,
    "lon": -73.87356,
    "size": "small",
    "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/16693739",
-   "lanes": 6
+   "access": "public",
+   "source": "https://data.cityofnewyork.us/d/qnem-b8re",
+   "lanes": 6,
+   "surface": "rubber"
   },
   {
    "id": "osm-relation-16693949",
@@ -1484,19 +546,6 @@
    "lanes": 6,
    "address": "North Conduit, Baisley Boulevard & 150 Street",
    "length": "0.25 miles",
-   "surface": "all weather"
-  },
-  {
-   "id": "osm-relation-16694011",
-   "name": "Windmuller Park",
-   "lat": 40.74759,
-   "lon": -73.91142,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "public",
-   "source": "https://data.cityofnewyork.us/d/9ned-hmak",
-   "address": "39 Drive & 52 Street",
-   "length": "0.1 miles",
    "surface": "all weather"
   },
   {
@@ -1542,17 +591,6 @@
    "surface": "all weather"
   },
   {
-   "id": "osm-relation-16837533",
-   "name": "Forest Avenue Campus",
-   "lat": 40.81833,
-   "lon": -73.90567,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/16837533",
-   "lanes": 5
-  },
-  {
    "id": "osm-relation-17094607",
    "name": "George Washington Educational Campus",
    "lat": 40.85697,
@@ -1562,74 +600,6 @@
    "access": "unknown",
    "source": "https://www.openstreetmap.org/relation/17094607",
    "lanes": 6
-  },
-  {
-   "id": "osm-relation-17202803",
-   "name": "Mott Playground",
-   "lat": 40.83154,
-   "lon": -73.91465,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/17202803",
-   "lanes": 2
-  },
-  {
-   "id": "osm-relation-17260281",
-   "name": "P.S. 2 - The Meyer London School",
-   "lat": 40.71277,
-   "lon": -73.99113,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/17260281",
-   "surface": "paved",
-   "lanes": 3,
-   "lit": true
-  },
-  {
-   "id": "osm-relation-17325655",
-   "name": "Susan Smith McKinney Steward Park",
-   "lat": 40.70121,
-   "lon": -73.98613,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/17325655",
-   "surface": "asphalt",
-   "lanes": 1,
-   "lit": true
-  },
-  {
-   "id": "osm-relation-17338655",
-   "name": "Public School 4",
-   "lat": 40.53961,
-   "lon": -74.2363,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/17338655"
-  },
-  {
-   "id": "osm-relation-17434659",
-   "name": "East New York Family Academy",
-   "lat": 40.66079,
-   "lon": -73.88644,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/17434659",
-   "lanes": 2
-  },
-  {
-   "id": "osm-relation-17519031",
-   "name": "P.S. 20 - Port Richmond School",
-   "lat": 40.6368,
-   "lon": -74.13208,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/17519031"
   },
   {
    "id": "osm-relation-17519884",
@@ -1676,27 +646,6 @@
    "lanes": 5
   },
   {
-   "id": "osm-relation-17774492",
-   "name": "Notre Dame Academy",
-   "lat": 40.62915,
-   "lon": -74.08865,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/17774492"
-  },
-  {
-   "id": "osm-relation-17925322",
-   "name": "Salomé Ureña Campus",
-   "lat": 40.86,
-   "lon": -73.93007,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/17925322",
-   "lanes": 3
-  },
-  {
    "id": "osm-relation-17980102",
    "name": "Port Richmond High School",
    "lat": 40.6358,
@@ -1705,89 +654,6 @@
    "setting": "outdoor",
    "access": "unknown",
    "source": "https://www.openstreetmap.org/relation/17980102"
-  },
-  {
-   "id": "osm-relation-18003603",
-   "name": "P.S. 249 - The Caton School",
-   "lat": 40.64922,
-   "lon": -73.96661,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/18003603",
-   "surface": "asphalt",
-   "lanes": 3
-  },
-  {
-   "id": "osm-relation-18025401",
-   "name": "Track near P.S. 69 - Daniel D. Tompkins School",
-   "lat": 40.59153,
-   "lon": -74.1586,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/18025401",
-   "lanes": 3
-  },
-  {
-   "id": "osm-relation-18111549",
-   "name": "P.S. 74 - Future Leaders Elementary School",
-   "lat": 40.63862,
-   "lon": -74.07951,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/18111549"
-  },
-  {
-   "id": "osm-relation-18169837",
-   "name": "Metropolitan High School",
-   "lat": 40.82712,
-   "lon": -73.89688,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/18169837"
-  },
-  {
-   "id": "osm-relation-18230126",
-   "name": "P.S. 22  - The Graniteville School",
-   "lat": 40.62468,
-   "lon": -74.15074,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/18230126"
-  },
-  {
-   "id": "osm-relation-18480994",
-   "name": "P.S. 54 - Charles W. Leng School",
-   "lat": 40.60255,
-   "lon": -74.13725,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/18480994"
-  },
-  {
-   "id": "osm-relation-19086405",
-   "name": "P.S. 11 - Thomas Dongan School",
-   "lat": 40.59108,
-   "lon": -74.09846,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/19086405"
-  },
-  {
-   "id": "osm-relation-19127442",
-   "name": "P.S. 62 - The Kalthleen Grimm School for Leadership and Sustainability",
-   "lat": 40.54178,
-   "lon": -74.21933,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/19127442"
   },
   {
    "id": "osm-relation-19674684",
@@ -1799,29 +665,6 @@
    "access": "unknown",
    "source": "https://www.openstreetmap.org/relation/19674684",
    "lanes": 5
-  },
-  {
-   "id": "osm-relation-20228555",
-   "name": "Ten Eyck Playground",
-   "lat": 40.70876,
-   "lon": -73.93894,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "public",
-   "source": "https://www.openstreetmap.org/relation/20228555",
-   "lanes": 3,
-   "lit": true
-  },
-  {
-   "id": "osm-relation-20228671",
-   "name": "Pulaski Playground",
-   "lat": 40.69358,
-   "lon": -73.94146,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/20228671",
-   "lanes": 2
   },
   {
    "id": "osm-relation-2112185",
@@ -1836,48 +679,18 @@
    "lanes": 7
   },
   {
-   "id": "osm-relation-21520626",
-   "name": "P.S. 9 - The Sarah Smith Garnet School",
-   "lat": 40.67849,
-   "lon": -73.96674,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/21520626",
-   "lanes": 2
-  },
-  {
-   "id": "osm-relation-23160023",
-   "name": "Weill Medical College of Cornell University",
-   "lat": 40.71579,
-   "lon": -73.98916,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/23160023",
-   "surface": "paved"
-  },
-  {
-   "id": "osm-relation-23166522",
-   "name": "The Catherine & Count Basie Campus",
-   "lat": 40.67572,
-   "lon": -73.7754,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/23166522"
-  },
-  {
    "id": "osm-relation-2435396",
-   "name": "Macombs Dam Park",
+   "name": "Macombs Dam",
    "lat": 40.82799,
    "lon": -73.92899,
    "size": "full",
    "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/2435396",
-   "surface": "mondotrack",
-   "lanes": 8
+   "access": "public",
+   "source": "https://data.cityofnewyork.us/d/9ned-hmak",
+   "surface": "mondo",
+   "lanes": 8,
+   "address": "161st and Deegan (the south side of the Macombs Dam Bridge)",
+   "length": "0.25 miles"
   },
   {
    "id": "osm-relation-3519701",
@@ -2071,6 +884,16 @@
    "lanes": 6
   },
   {
+   "id": "osm-relation-6155831",
+   "name": "Moe Finkelstein Athletic Complex",
+   "lat": 40.65832,
+   "lon": -73.87111,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/6155831"
+  },
+  {
    "id": "osm-relation-6155936",
    "name": "Brooklyn College",
    "lat": 40.63093,
@@ -2125,13 +948,14 @@
   },
   {
    "id": "osm-relation-8438888",
-   "name": "Rachel Carson Playground",
+   "name": "Kissena Corridor Park",
    "lat": 40.74918,
    "lon": -73.82256,
    "size": "small",
    "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/8438888"
+   "access": "public",
+   "source": "https://data.cityofnewyork.us/d/qnem-b8re",
+   "surface": "asphalt"
   },
   {
    "id": "osm-relation-8555837",
@@ -2164,17 +988,6 @@
    "source": "https://www.openstreetmap.org/relation/8640837"
   },
   {
-   "id": "osm-relation-9443811",
-   "name": "Park Slope Playground",
-   "lat": 40.67664,
-   "lon": -73.97839,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/9443811",
-   "lanes": 2
-  },
-  {
    "id": "osm-relation-9495765",
    "name": "Brooklyn Technical High School Athletic Field",
    "lat": 40.68346,
@@ -2183,16 +996,6 @@
    "setting": "outdoor",
    "access": "unknown",
    "source": "https://www.openstreetmap.org/relation/9495765"
-  },
-  {
-   "id": "osm-relation-9878261",
-   "name": "P.S. 321 - William Penn Upper School",
-   "lat": 40.67187,
-   "lon": -73.97902,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/9878261"
   },
   {
    "id": "osm-relation-9994619",
@@ -2209,56 +1012,6 @@
    "length": "0.2 miles"
   },
   {
-   "id": "osm-way-1008243589",
-   "name": "P.S. 145 - Magnet School of Leadership Through Engineering",
-   "lat": 40.70085,
-   "lon": -73.93242,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/1008243589"
-  },
-  {
-   "id": "osm-way-1031862747",
-   "name": "I.S. 77Q - Joseph F. Quinn Intermediate School",
-   "lat": 40.69833,
-   "lon": -73.90273,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/1031862747"
-  },
-  {
-   "id": "osm-way-1032565729",
-   "name": "P.S. 161Q - Arthur Ashe Jr. School",
-   "lat": 40.69085,
-   "lon": -73.82135,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/1032565729"
-  },
-  {
-   "id": "osm-way-1044272700",
-   "name": "I.S. 109 - Jean Nuzzi Intermediate School",
-   "lat": 40.71968,
-   "lon": -73.74629,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/1044272700"
-  },
-  {
-   "id": "osm-way-1053066006",
-   "name": "Midwood High School",
-   "lat": 40.63264,
-   "lon": -73.95332,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/1053066006"
-  },
-  {
    "id": "osm-way-1053425609",
    "name": "Flushing Meadows-Corona Park",
    "lat": 40.73801,
@@ -2268,66 +1021,6 @@
    "access": "unknown",
    "source": "https://www.openstreetmap.org/way/1053425609",
    "lit": false
-  },
-  {
-   "id": "osm-way-1053991976",
-   "name": "I.S. 227Q - Louis Armstrong Middle School",
-   "lat": 40.75703,
-   "lon": -73.87433,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/1053991976"
-  },
-  {
-   "id": "osm-way-1054121884",
-   "name": "P.S. 150Q",
-   "lat": 40.74641,
-   "lon": -73.92317,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/1054121884"
-  },
-  {
-   "id": "osm-way-1054122927",
-   "name": "P.S. 211 - Elm Tree Elementary School",
-   "lat": 40.74171,
-   "lon": -73.86316,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/1054122927"
-  },
-  {
-   "id": "osm-way-1064398368",
-   "name": "P.S. 18 - The Edward Bush Magnet School for Leadership",
-   "lat": 40.71093,
-   "lon": -73.94657,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/1064398368"
-  },
-  {
-   "id": "osm-way-1064641224",
-   "name": "Conch Playground",
-   "lat": 40.59618,
-   "lon": -73.78065,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/1064641224"
-  },
-  {
-   "id": "osm-way-1064641230",
-   "name": "P.S. 106Q - Lighthouse Elementary School",
-   "lat": 40.59496,
-   "lon": -73.76689,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/1064641230"
   },
   {
    "id": "osm-way-1068817563",
@@ -2340,16 +1033,6 @@
    "source": "https://www.openstreetmap.org/way/1068817563"
   },
   {
-   "id": "osm-way-1076314325",
-   "name": "P.S. 123Q",
-   "lat": 40.67917,
-   "lon": -73.79585,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/1076314325"
-  },
-  {
    "id": "osm-way-1076314853",
    "name": "P.S. 50Q - Talfourd Lawn Elementary School",
    "lat": 40.69527,
@@ -2358,108 +1041,6 @@
    "setting": "outdoor",
    "access": "unknown",
    "source": "https://www.openstreetmap.org/way/1076314853"
-  },
-  {
-   "id": "osm-way-1080421294",
-   "name": "P.S. 66 & Fannie Lou Hamer Middle School",
-   "lat": 40.83172,
-   "lon": -73.88636,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/1080421294"
-  },
-  {
-   "id": "osm-way-1080421295",
-   "name": "P.S. 66 & Fannie Lou Hamer Middle School",
-   "lat": 40.83153,
-   "lon": -73.88653,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/1080421295"
-  },
-  {
-   "id": "osm-way-1082355704",
-   "name": "P.S. 110 - The Theodore Schoenfeld School",
-   "lat": 40.83456,
-   "lon": -73.90042,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/1082355704"
-  },
-  {
-   "id": "osm-way-1084921542",
-   "name": "Elijah Stroud Playground",
-   "lat": 40.67493,
-   "lon": -73.96164,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/1084921542",
-   "surface": "concrete",
-   "lanes": 2
-  },
-  {
-   "id": "osm-way-1093168751",
-   "name": "Unnamed track",
-   "lat": 40.82111,
-   "lon": -73.81107,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/1093168751"
-  },
-  {
-   "id": "osm-way-1095614042",
-   "name": "Carlos J Lozada Playground",
-   "lat": 40.8081,
-   "lon": -73.92507,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/1095614042"
-  },
-  {
-   "id": "osm-way-1100736735",
-   "name": "William J. O'Shea Campus",
-   "lat": 40.78044,
-   "lon": -73.9772,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/1100736735"
-  },
-  {
-   "id": "osm-way-1104547849",
-   "name": "District 20 Pre-K Center At 1423 62nd Street",
-   "lat": 40.62582,
-   "lon": -73.99618,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/1104547849"
-  },
-  {
-   "id": "osm-way-1105810352",
-   "name": "P.S. 117Q - The Briarwood School",
-   "lat": 40.71067,
-   "lon": -73.81291,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/1105810352"
-  },
-  {
-   "id": "osm-way-1124813680",
-   "name": "Success Academy - Rosedale Elementary School",
-   "lat": 40.65597,
-   "lon": -73.73739,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/1124813680"
   },
   {
    "id": "osm-way-1139074338",
@@ -2473,34 +1054,15 @@
    "lanes": 3
   },
   {
-   "id": "osm-way-1145926007",
-   "name": "Norelli-Hargreaves Playground",
-   "lat": 40.69007,
-   "lon": -73.80858,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/1145926007"
-  },
-  {
    "id": "osm-way-1149537015",
    "name": "Frank Principe Park",
    "lat": 40.72772,
    "lon": -73.90536,
    "size": "full",
    "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/1149537015"
-  },
-  {
-   "id": "osm-way-1161234116",
-   "name": "Saint Mel's Catholic Academy",
-   "lat": 40.77356,
-   "lon": -73.80872,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/1161234116"
+   "access": "public",
+   "source": "https://data.cityofnewyork.us/d/qnem-b8re",
+   "surface": "natural"
   },
   {
    "id": "osm-way-1168838722",
@@ -2513,159 +1075,6 @@
    "source": "https://www.openstreetmap.org/way/1168838722"
   },
   {
-   "id": "osm-way-1186605125",
-   "name": "P.S. 29 - John M. Harrigan School",
-   "lat": 40.6868,
-   "lon": -73.99713,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/1186605125"
-  },
-  {
-   "id": "osm-way-1190007817",
-   "name": "J.H.S. 157 - Stephen A. Halsey Junior High School",
-   "lat": 40.73251,
-   "lon": -73.85238,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/1190007817"
-  },
-  {
-   "id": "osm-way-1191309735",
-   "name": "P.S. 58 - The School of Heroes",
-   "lat": 40.72925,
-   "lon": -73.88979,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/1191309735"
-  },
-  {
-   "id": "osm-way-1200621772",
-   "name": "Track near P.S. 93 - Albert G. Oliver School",
-   "lat": 40.82322,
-   "lon": -73.87725,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/1200621772"
-  },
-  {
-   "id": "osm-way-1200738859",
-   "name": "William Sheridan Playground",
-   "lat": 40.71506,
-   "lon": -73.96412,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/1200738859"
-  },
-  {
-   "id": "osm-way-1202310793",
-   "name": "P.S. 14 - Senator John D. Calandra School",
-   "lat": 40.83509,
-   "lon": -73.82639,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/1202310793"
-  },
-  {
-   "id": "osm-way-1202310801",
-   "name": "Piagentini and Jones Campus",
-   "lat": 40.82603,
-   "lon": -73.81745,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/1202310801"
-  },
-  {
-   "id": "osm-way-1202310803",
-   "name": "P.S. 72 - Dr. William Dorney School",
-   "lat": 40.82362,
-   "lon": -73.81816,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/1202310803"
-  },
-  {
-   "id": "osm-way-1238431046",
-   "name": "Playground One",
-   "lat": 40.71228,
-   "lon": -73.99728,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/1238431046",
-   "surface": "asphalt",
-   "lanes": 1,
-   "lit": true
-  },
-  {
-   "id": "osm-way-1239679856",
-   "name": "P.S. 55Q - Maure Magnet School",
-   "lat": 40.69356,
-   "lon": -73.81598,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/1239679856"
-  },
-  {
-   "id": "osm-way-1262617719",
-   "name": "P.S. 144Q - Col. Jeromus Remsen School",
-   "lat": 40.71475,
-   "lon": -73.85204,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/1262617719"
-  },
-  {
-   "id": "osm-way-1266621544",
-   "name": "P.S. 223Q - Lyndon B. Johnson School",
-   "lat": 40.67507,
-   "lon": -73.79027,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/1266621544"
-  },
-  {
-   "id": "osm-way-1271600756",
-   "name": "P.S. 290 - The Juan Morel Campos School",
-   "lat": 40.67831,
-   "lon": -73.88918,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/1271600756"
-  },
-  {
-   "id": "osm-way-1278655489",
-   "name": "Francis Lewis High School",
-   "lat": 40.74084,
-   "lon": -73.79533,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/1278655489"
-  },
-  {
-   "id": "osm-way-1299896747",
-   "name": "P.S. 49 - Willis Avenue School",
-   "lat": 40.81075,
-   "lon": -73.92311,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/1299896747"
-  },
-  {
    "id": "osm-way-1319136808",
    "name": "South Shore Educational Complex",
    "lat": 40.63483,
@@ -2676,114 +1085,24 @@
    "source": "https://www.openstreetmap.org/way/1319136808"
   },
   {
-   "id": "osm-way-1328234880",
-   "name": "East River Waterfront Esplanade",
-   "lat": 40.70944,
-   "lon": -74.00432,
+   "id": "osm-way-1381566585",
+   "name": "Columbus Square",
+   "lat": 40.858,
+   "lon": -73.88837,
    "size": "small",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/1328234880",
-   "lanes": 1
+   "source": "https://www.openstreetmap.org/way/1381566585"
   },
   {
-   "id": "osm-way-1360461382",
-   "name": "P.S. 36X - Unionport School",
-   "lat": 40.8295,
-   "lon": -73.84972,
+   "id": "osm-way-1425710816",
+   "name": "Central Park",
+   "lat": 40.79005,
+   "lon": -73.97152,
    "size": "small",
    "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/1360461382",
-   "lanes": 3
-  },
-  {
-   "id": "osm-way-1374857418",
-   "name": "Midland Field",
-   "lat": 40.57702,
-   "lon": -74.09937,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "public",
-   "source": "https://data.cityofnewyork.us/d/9ned-hmak",
-   "address": "Mason Ave., Bedford Ave., Boundary Ave",
-   "length": "0.05 miles",
-   "surface": "asphalt"
-  },
-  {
-   "id": "osm-way-1383019274",
-   "name": "P.S. 255 - The Barbara Reing School",
-   "lat": 40.60397,
-   "lon": -73.95573,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/1383019274",
-   "lanes": 2
-  },
-  {
-   "id": "osm-way-1394024013",
-   "name": "P.S. 90Q - Horace Mann School",
-   "lat": 40.69648,
-   "lon": -73.83945,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/1394024013"
-  },
-  {
-   "id": "osm-way-1413323256",
-   "name": "P.S. 158 - Warwick Community School",
-   "lat": 40.67291,
-   "lon": -73.88519,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/1413323256"
-  },
-  {
-   "id": "osm-way-1467922487",
-   "name": "P.S. / M.S. 146Q - The Howard Beach School",
-   "lat": 40.66079,
-   "lon": -73.83512,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/1467922487"
-  },
-  {
-   "id": "osm-way-1529771664",
-   "name": "Track near P.S. 242 - The Young Diplomats Magnet Academy",
-   "lat": 40.80583,
-   "lon": -73.94804,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/1529771664",
-   "lanes": 3
-  },
-  {
-   "id": "osm-way-1595820086",
-   "name": "M.S. 297 - 75 Morton Campus",
-   "lat": 40.73158,
-   "lon": -74.00756,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/1595820086",
-   "surface": "asphalt"
-  },
-  {
-   "id": "osm-way-192434694",
-   "name": "Morningside Park",
-   "lat": 40.80738,
-   "lon": -73.95543,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/192434694",
-   "surface": "acrylic",
-   "lit": false
+   "access": "private",
+   "source": "https://www.openstreetmap.org/way/1425710816"
   },
   {
    "id": "osm-way-203014025",
@@ -2806,27 +1125,6 @@
    "source": "https://www.openstreetmap.org/way/236572123"
   },
   {
-   "id": "osm-way-273839224",
-   "name": "P.S. 160Q - Walter Francis Bishop Magnet School of the Arts",
-   "lat": 40.68847,
-   "lon": -73.79927,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/273839224"
-  },
-  {
-   "id": "osm-way-329774796",
-   "name": "Maspeth High School",
-   "lat": 40.72923,
-   "lon": -73.88807,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/329774796",
-   "lanes": 2
-  },
-  {
    "id": "osm-way-329779765",
    "name": "Newtown Running Track",
    "lat": 40.73564,
@@ -2838,6 +1136,16 @@
    "surface": "artificial_turf",
    "lanes": 6,
    "lit": false
+  },
+  {
+   "id": "osm-way-330962353",
+   "name": "Fordham University",
+   "lat": 40.86406,
+   "lon": -73.88397,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/330962353"
   },
   {
    "id": "osm-way-354685890",
@@ -2854,83 +1162,6 @@
    "length": "0.125 miles"
   },
   {
-   "id": "osm-way-415739217",
-   "name": "P.S. 101Q - The School in The Gardens",
-   "lat": 40.71556,
-   "lon": -73.84329,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/415739217",
-   "lanes": 2
-  },
-  {
-   "id": "osm-way-448339845",
-   "name": "P.S. 69Q - The Jackson Heights School",
-   "lat": 40.74848,
-   "lon": -73.88834,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/448339845",
-   "lanes": 2
-  },
-  {
-   "id": "osm-way-448352511",
-   "name": "I.S. 145Q - Joseph Pulitzer Magnet School of Innovation and Applied Learning",
-   "lat": 40.75486,
-   "lon": -73.88773,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/448352511",
-   "lanes": 2
-  },
-  {
-   "id": "osm-way-455778923",
-   "name": "P.S. 181Q - The Brookfield School",
-   "lat": 40.65553,
-   "lon": -73.75287,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/455778923"
-  },
-  {
-   "id": "osm-way-459461780",
-   "name": "Bill Brown Playground",
-   "lat": 40.59239,
-   "lon": -73.94572,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/459461780",
-   "surface": "asphalt",
-   "lit": false
-  },
-  {
-   "id": "osm-way-495977611",
-   "name": "West Playground",
-   "lat": 40.58729,
-   "lon": -73.97008,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/495977611",
-   "surface": "tartan",
-   "lit": false
-  },
-  {
-   "id": "osm-way-496513557",
-   "name": "P.S. 36Q - The St. Albans School",
-   "lat": 40.69124,
-   "lon": -73.76423,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/496513557"
-  },
-  {
    "id": "osm-way-502220926",
    "name": "Monsignor McClancy Memorial High School",
    "lat": 40.75722,
@@ -2940,16 +1171,6 @@
    "access": "unknown",
    "source": "https://www.openstreetmap.org/way/502220926",
    "lanes": 3
-  },
-  {
-   "id": "osm-way-526326440",
-   "name": "John F. Kennedy Jr. School",
-   "lat": 40.73549,
-   "lon": -73.86779,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/526326440"
   },
   {
    "id": "osm-way-531033458",
@@ -2965,36 +1186,6 @@
    "lit": true
   },
   {
-   "id": "osm-way-531046951",
-   "name": "P.S 188Q Annex",
-   "lat": 40.73527,
-   "lon": -73.75448,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/531046951"
-  },
-  {
-   "id": "osm-way-531046956",
-   "name": "P.S. 188Q - The Kingsbury School",
-   "lat": 40.73613,
-   "lon": -73.75443,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/531046956"
-  },
-  {
-   "id": "osm-way-531238083",
-   "name": "Morningside Park",
-   "lat": 40.80168,
-   "lon": -73.9561,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/531238083"
-  },
-  {
    "id": "osm-way-533490533",
    "name": "Pelham Bay Park",
    "lat": 40.85859,
@@ -3004,28 +1195,6 @@
    "access": "unknown",
    "source": "https://www.openstreetmap.org/way/533490533",
    "surface": "paved"
-  },
-  {
-   "id": "osm-way-533490535",
-   "name": "Pelham Bay Park",
-   "lat": 40.85888,
-   "lon": -73.83192,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/533490535",
-   "surface": "paved"
-  },
-  {
-   "id": "osm-way-533708608",
-   "name": "P.S. 182",
-   "lat": 40.81962,
-   "lon": -73.85714,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/533708608",
-   "surface": "concrete"
   },
   {
    "id": "osm-way-533708609",
@@ -3039,67 +1208,6 @@
    "surface": "paved"
   },
   {
-   "id": "osm-way-536719998",
-   "name": "P.S. / I.S. 66",
-   "lat": 40.64916,
-   "lon": -73.90751,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/536719998"
-  },
-  {
-   "id": "osm-way-536719999",
-   "name": "P.S. / I.S. 66",
-   "lat": 40.64923,
-   "lon": -73.90781,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/536719999"
-  },
-  {
-   "id": "osm-way-538242536",
-   "name": "P.S. 236 - The Mill Basin School",
-   "lat": 40.61507,
-   "lon": -73.91153,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/538242536"
-  },
-  {
-   "id": "osm-way-549198238",
-   "name": "I.S. 174 Campus",
-   "lat": 40.81546,
-   "lon": -73.85593,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/549198238"
-  },
-  {
-   "id": "osm-way-559466223",
-   "name": "P.S. 329 - The Surfside School",
-   "lat": 40.57428,
-   "lon": -73.99566,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/559466223",
-   "surface": "asphalt"
-  },
-  {
-   "id": "osm-way-562914274",
-   "name": "Unnamed track",
-   "lat": 40.67826,
-   "lon": -73.91961,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/562914274"
-  },
-  {
    "id": "osm-way-584706628",
    "name": "M.S. / H.S. 368 - IN-Tech Academy",
    "lat": 40.87935,
@@ -3108,46 +1216,6 @@
    "setting": "outdoor",
    "access": "unknown",
    "source": "https://www.openstreetmap.org/way/584706628"
-  },
-  {
-   "id": "osm-way-657112311",
-   "name": "Gwen Ifill Park",
-   "lat": 40.67717,
-   "lon": -73.77018,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/657112311"
-  },
-  {
-   "id": "osm-way-657122655",
-   "name": "Unnamed track",
-   "lat": 40.67321,
-   "lon": -73.77238,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/657122655"
-  },
-  {
-   "id": "osm-way-673765783",
-   "name": "Laurelton Playground",
-   "lat": 40.67022,
-   "lon": -73.73642,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/673765783"
-  },
-  {
-   "id": "osm-way-674490724",
-   "name": "P.S. 316Q - Queens Explorers Magnet School",
-   "lat": 40.68318,
-   "lon": -73.85077,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/674490724"
   },
   {
    "id": "osm-way-704419063",
@@ -3180,27 +1248,6 @@
    "source": "https://www.openstreetmap.org/way/706810935"
   },
   {
-   "id": "osm-way-706811253",
-   "name": "I.S. 25Q - Adrien Block Intermediate School",
-   "lat": 40.76462,
-   "lon": -73.7891,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/706811253"
-  },
-  {
-   "id": "osm-way-707003683",
-   "name": "Carter G. Woodson Children's Park",
-   "lat": 40.66862,
-   "lon": -73.90588,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/707003683",
-   "lit": true
-  },
-  {
    "id": "osm-way-727609687",
    "name": "Bayside Athletic Field",
    "lat": 40.77196,
@@ -3211,16 +1258,6 @@
    "source": "https://www.openstreetmap.org/way/727609687",
    "surface": "tartan",
    "lanes": 7
-  },
-  {
-   "id": "osm-way-741784452",
-   "name": "P.S. 107 - Thomas A Dooley School",
-   "lat": 40.75501,
-   "lon": -73.7996,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/741784452"
   },
   {
    "id": "osm-way-840650526",
@@ -3253,82 +1290,14 @@
    "source": "https://www.openstreetmap.org/way/842164342"
   },
   {
-   "id": "osm-way-867868912",
-   "name": "Van Alst Playground",
-   "lat": 40.77074,
-   "lon": -73.92848,
-   "size": "small",
+   "id": "osm-way-894284904",
+   "name": "Governor Smith Playground",
+   "lat": 40.81927,
+   "lon": -73.92099,
+   "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/867868912",
-   "lanes": 3
-  },
-  {
-   "id": "osm-way-867870001",
-   "name": "P.S. 52Q",
-   "lat": 40.66147,
-   "lon": -73.76755,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/867870001",
-   "lanes": 2
-  },
-  {
-   "id": "osm-way-884818133",
-   "name": "I.S. 5 - The Walter S. Crowley School of Leadership",
-   "lat": 40.73691,
-   "lon": -73.88843,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/884818133",
-   "surface": "asphalt",
-   "lanes": 3
-  },
-  {
-   "id": "osm-way-884818135",
-   "name": "P.S. 7Q - Louis F. Simeone School (Academy)",
-   "lat": 40.73721,
-   "lon": -73.88669,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/884818135"
-  },
-  {
-   "id": "osm-way-895070713",
-   "name": "J.H.S. 185 - Edward Bleeker Junior High School",
-   "lat": 40.77496,
-   "lon": -73.81925,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/895070713",
-   "lanes": 3
-  },
-  {
-   "id": "osm-way-897442530",
-   "name": "P.S. 55 - The Henry M. Boehm School",
-   "lat": 40.53627,
-   "lon": -74.16325,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/897442530",
-   "lanes": 3
-  },
-  {
-   "id": "osm-way-903956610",
-   "name": "P.S. 87X",
-   "lat": 40.89594,
-   "lon": -73.84617,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/903956610",
-   "surface": "asphalt",
-   "lanes": 4
+   "source": "https://www.openstreetmap.org/way/894284904"
   },
   {
    "id": "osm-way-904432970",
@@ -3341,381 +1310,6 @@
    "source": "https://www.openstreetmap.org/way/904432970"
   },
   {
-   "id": "osm-way-904432974",
-   "name": "Mazzei Playground",
-   "lat": 40.86267,
-   "lon": -73.85848,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/904432974"
-  },
-  {
-   "id": "osm-way-910913357",
-   "name": "M. S. 216 - George J. Ryan Middle School",
-   "lat": 40.73684,
-   "lon": -73.79462,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/910913357",
-   "lanes": 3,
-   "lit": true
-  },
-  {
-   "id": "osm-way-920565856",
-   "name": "P.S. 18 - John G. Whittier School",
-   "lat": 40.63621,
-   "lon": -74.11663,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/920565856",
-   "surface": "asphalt",
-   "lanes": 3
-  },
-  {
-   "id": "osm-way-920566974",
-   "name": "I.S. 61 - William A. Morris Intermediate School",
-   "lat": 40.6343,
-   "lon": -74.09851,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/920566974",
-   "surface": "asphalt",
-   "lanes": 3
-  },
-  {
-   "id": "osm-way-920573186",
-   "name": "P.S. / M.S. 31 - The William Lloyd Garrison School",
-   "lat": 40.82296,
-   "lon": -73.92235,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/920573186",
-   "surface": "asphalt",
-   "lanes": 2
-  },
-  {
-   "id": "osm-way-920574799",
-   "name": "P.S. 306 / M.S. 331",
-   "lat": 40.85069,
-   "lon": -73.91118,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/920574799",
-   "surface": "asphalt",
-   "lanes": 3
-  },
-  {
-   "id": "osm-way-920577178",
-   "name": "School Campus 198",
-   "lat": 40.82802,
-   "lon": -73.9,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/920577178",
-   "surface": "asphalt",
-   "lanes": 2
-  },
-  {
-   "id": "osm-way-920577937",
-   "name": "P.S. 134 - George F. Bristow Community School",
-   "lat": 40.83178,
-   "lon": -73.89384,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/920577937",
-   "surface": "asphalt",
-   "lanes": 2
-  },
-  {
-   "id": "osm-way-920577939",
-   "name": "P.S. 134 - George F. Bristow Community School",
-   "lat": 40.83174,
-   "lon": -73.89394,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/920577939",
-   "surface": "asphalt",
-   "lanes": 1
-  },
-  {
-   "id": "osm-way-920578874",
-   "name": "P.S. 87X",
-   "lat": 40.8959,
-   "lon": -73.84604,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/920578874",
-   "lanes": 4
-  },
-  {
-   "id": "osm-way-920580062",
-   "name": "P.S. 76 - The Bennington School",
-   "lat": 40.86908,
-   "lon": -73.86073,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/920580062",
-   "surface": "asphalt",
-   "lanes": 3
-  },
-  {
-   "id": "osm-way-920580344",
-   "name": "P.S. / M.S. 71 - Rose E. Scala School",
-   "lat": 40.8452,
-   "lon": -73.82948,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/920580344",
-   "surface": "asphalt",
-   "lanes": 2
-  },
-  {
-   "id": "osm-way-920582354",
-   "name": "P.S. 79Q - Francis Lewis School",
-   "lat": 40.78629,
-   "lon": -73.81688,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/920582354",
-   "surface": "asphalt",
-   "lanes": 3
-  },
-  {
-   "id": "osm-way-920603313",
-   "name": "P.S. 159Q",
-   "lat": 40.77019,
-   "lon": -73.78413,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/920603313",
-   "surface": "asphalt",
-   "lanes": 3
-  },
-  {
-   "id": "osm-way-920617922",
-   "name": "P.S. 89Q - The Jose Peralta School of DREAMers",
-   "lat": 40.74588,
-   "lon": -73.87943,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/920617922",
-   "surface": "concrete",
-   "lanes": 3
-  },
-  {
-   "id": "osm-way-920622920",
-   "name": "P.S. 152Q - The Gwendoline N. Alleyne School",
-   "lat": 40.75323,
-   "lon": -73.90076,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/920622920",
-   "surface": "asphalt",
-   "lanes": 2
-  },
-  {
-   "id": "osm-way-920628507",
-   "name": "P.S. 199Q - Maurice A. FitzGerald School",
-   "lat": 40.73979,
-   "lon": -73.92552,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/920628507",
-   "surface": "asphalt",
-   "lanes": 2
-  },
-  {
-   "id": "osm-way-920630457",
-   "name": "I.S. 73 - The Frank Sansivieri Intermediate School",
-   "lat": 40.72819,
-   "lon": -73.89289,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/920630457",
-   "surface": "asphalt",
-   "lanes": 2
-  },
-  {
-   "id": "osm-way-920647778",
-   "name": "J.H.S. 227 - Edward B. Shallow Junior High School",
-   "lat": 40.62226,
-   "lon": -73.99648,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/920647778",
-   "surface": "asphalt",
-   "lanes": 3
-  },
-  {
-   "id": "osm-way-920659572",
-   "name": "P.S. 40 - George Washington Carver School",
-   "lat": 40.67997,
-   "lon": -73.92144,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/920659572",
-   "surface": "asphalt",
-   "lanes": 2
-  },
-  {
-   "id": "osm-way-920665892",
-   "name": "Riverdale Avenue Community & Middle School",
-   "lat": 40.65944,
-   "lon": -73.91347,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/920665892",
-   "surface": "asphalt",
-   "lanes": 3
-  },
-  {
-   "id": "osm-way-920669733",
-   "name": "P.S. 327 - Dr. Rose B. English School",
-   "lat": 40.6676,
-   "lon": -73.91176,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/920669733",
-   "surface": "asphalt",
-   "lanes": 2
-  },
-  {
-   "id": "osm-way-920671802",
-   "name": "P.S. / I.S. 155 - The Nicholas Herkimer School",
-   "lat": 40.67762,
-   "lon": -73.90824,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/920671802",
-   "surface": "asphalt",
-   "lanes": 1
-  },
-  {
-   "id": "osm-way-920676329",
-   "name": "Brooklyn Gardens Elementary School",
-   "lat": 40.66529,
-   "lon": -73.89753,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/920676329",
-   "surface": "asphalt",
-   "lanes": 3
-  },
-  {
-   "id": "osm-way-920679203",
-   "name": "Jefferson Field",
-   "lat": 40.66444,
-   "lon": -73.89336,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/920679203",
-   "surface": "asphalt",
-   "lanes": 2
-  },
-  {
-   "id": "osm-way-920679204",
-   "name": "Jefferson Field",
-   "lat": 40.66448,
-   "lon": -73.89311,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/920679204",
-   "surface": "asphalt",
-   "lanes": 2
-  },
-  {
-   "id": "osm-way-920679205",
-   "name": "Jefferson Field",
-   "lat": 40.66462,
-   "lon": -73.89327,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/920679205",
-   "surface": "asphalt",
-   "lanes": 2
-  },
-  {
-   "id": "osm-way-920679206",
-   "name": "Jefferson Field",
-   "lat": 40.66431,
-   "lon": -73.8932,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/920679206",
-   "surface": "asphalt",
-   "lanes": 2
-  },
-  {
-   "id": "osm-way-920972507",
-   "name": "P.S. 222 - Katherine R. Snyder School",
-   "lat": 40.61427,
-   "lon": -73.93972,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/920972507",
-   "surface": "asphalt",
-   "lanes": 2
-  },
-  {
-   "id": "osm-way-941833363",
-   "name": "Belmont Playground",
-   "lat": 40.6759,
-   "lon": -73.86286,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/941833363"
-  },
-  {
-   "id": "osm-way-963270206",
-   "name": "Benjamin N. Cardozo High School",
-   "lat": 40.75174,
-   "lon": -73.75745,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/963270206"
-  },
-  {
-   "id": "osm-way-963270208",
-   "name": "Benjamin N. Cardozo High School",
-   "lat": 40.75295,
-   "lon": -73.75846,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/963270208"
-  },
-  {
    "id": "osm-way-964987396",
    "name": "Archbishop Molloy High School",
    "lat": 40.71213,
@@ -3724,38 +1318,6 @@
    "setting": "outdoor",
    "access": "unknown",
    "source": "https://www.openstreetmap.org/way/964987396"
-  },
-  {
-   "id": "osm-way-975503971",
-   "name": "P.S. 207 - Elizabeth G. Leary Elementary School",
-   "lat": 40.61421,
-   "lon": -73.9306,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/975503971",
-   "lanes": 3
-  },
-  {
-   "id": "osm-way-984549367",
-   "name": "P.S. 112 - Lefferts Park Elementary School",
-   "lat": 40.61927,
-   "lon": -74.00073,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/984549367"
-  },
-  {
-   "id": "osm-way-997993229",
-   "name": "P.S. 274 - The Kosciusko School",
-   "lat": 40.6939,
-   "lon": -73.92858,
-   "size": "small",
-   "setting": "outdoor",
-   "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/997993229",
-   "lanes": 3
   },
   {
    "id": "parks-constance-baker-motley-recreation-center",
@@ -3809,26 +1371,13 @@
    "accessNote": "Recreation center rules or membership can apply."
   },
   {
-   "id": "parks-macombs-dam",
-   "lat": 40.8284,
-   "lon": -73.9261,
-   "name": "Macombs Dam",
-   "access": "public",
-   "setting": "outdoor",
-   "size": "full",
-   "address": "161st and Deegan (the south side of the Macombs Dam Bridge)",
-   "source": "https://data.cityofnewyork.us/d/9ned-hmak",
-   "length": "0.25 miles",
-   "surface": "mondo"
-  },
-  {
    "id": "parks-ocean-breeze-track-field-athletic-complex",
    "lat": 40.58307,
    "lon": -74.07516,
    "name": "Ocean Breeze Track & Field Athletic Complex",
    "access": "public",
    "setting": "indoor",
-   "size": "small",
+   "size": "full",
    "address": "625 Father Capodanno Boulevard",
    "source": "https://data.cityofnewyork.us/d/9ned-hmak",
    "length": "0.12 miles",

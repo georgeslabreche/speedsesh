@@ -123,7 +123,7 @@ facilities:
     name: The Armory
     lat: 40.84216
     lon: -73.94133
-    size: small
+    size: full
     setting: indoor
     access: private
     accessNote: The venue hosts more than 100 meets a year. Ask about sessions that are open to the public.

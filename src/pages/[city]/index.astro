@@ -42,7 +42,14 @@ const payload = JSON.stringify({ id, city, groups, tracks, base }).replace(/</g,
         <ul>{groups.map((g) => g.sessions.map((s) => <li><a href={g.website}>{g.name}</a>: {s.day}, {formatTime(s.time)}, {tracks.find((t) => t.id === s.tracks[0])?.name}</li>))}</ul>
       </noscript>
     </section>
-    <div class="map-wrap"><div id="map" role="region" aria-label="Map of tracks"></div></div>
+    <div class="map-wrap">
+      <div id="map" role="region" aria-label="Map of tracks"></div>
+      <ul class="legend">
+        <li><i class="dot club"></i>A club runs here</li>
+        <li><i class="dot"></i>No known club</li>
+        <li><i class="dot you"></i>Where you stay</li>
+      </ul>
+    </div>
   </div>
   <script type="application/json" id="data" set:html={payload} />
   <script>import '../../scripts/city';</script>
