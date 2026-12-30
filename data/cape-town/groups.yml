@@ -1,2 +1,87 @@
 # Track run groups. See docs/DATA-GUIDE.md before you edit this file.
-groups: []
+groups:
+  - id: atlantic-athletic-club
+    name: Atlantic Athletic Club
+    website: https://atlanticathletic.co.za/
+    social:
+      instagram: https://www.instagram.com/atlantic_athletic_club/
+      facebook: https://www.facebook.com/AtlanticAthletic/
+    logo: { file: atlantic-athletic-club.png, source: "https://atlanticathletic.co.za/", background: "#1b1b1f" }
+    visitors: unknown
+    visitorNote: The website does not state if visitors can join the track sessions. Ask the club before you go.
+    source: https://atlanticathletic.co.za/schedule
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "18:00"
+        tracks: [osm-relation-8791866]
+        workout: Track session of the T.T.T group
+        note: The club can change or cancel sessions. It gives updates in its WhatsApp group.
+      - day: thursday
+        time: "06:00"
+        tracks: [osm-relation-8791866]
+        workout: Track session of the T.T.T group
+        note: The club can change or cancel sessions. It gives updates in its WhatsApp group.
+
+  - id: atc-multisport
+    name: ATC Multisport
+    website: https://www.atcmultisport.club/
+    social: { facebook: https://www.facebook.com/ATCMultisport }
+    visitors: members
+    visitorNote: You must be a member of ATC Running and book each week. Each session has a limit of 50 runners.
+    cost: Track levy of R50 a month for existing members and R100 a month for new members. Scholars, students and pensioners do not pay the levy.
+    source: https://www.atcmultisport.club/training
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "06:00"
+        tracks: [osm-relation-8791866]
+        workout: Coached speed work for road and trail runners
+        note: Meet at 5:50 AM and sign in at the ATC vehicle in parking area P4. Stadium events can change the plan.
+      - day: tuesday
+        time: "07:00"
+        tracks: [osm-relation-8791866]
+        workout: Coached speed work for road and trail runners
+        note: Sign-in opens 15 minutes before the start. Stadium events can change the plan.
+
+  - id: cape-multisport-club
+    name: Cape Multisport Club
+    website: https://www.capemultisportclub.com/
+    social:
+      instagram: https://www.instagram.com/capemultisportclub/
+      facebook: https://www.facebook.com/CapeMultiSport
+    logo: { file: cape-multisport-club.png, source: "https://www.capemultisportclub.com/", background: "#1b1b1f" }
+    visitors: unknown
+    visitorNote: The club says that runners of all paces are accommodated. It does not state if visitors can join.
+    source: https://www.capemultisportclub.com/our-disciplines/running/track-training
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "18:00"
+        tracks: [osm-relation-14537921]
+        workout: Speed session hosted by the triathletes of the club
+        season: { from: "09-01", to: "04-30" }
+        note: The club does not state the dates of the change between the summer and winter times. There is no track session on the Tuesday of the monthly time trial. The club names the place as Bellville Velodrome, which is next to the athletics track.
+      - day: tuesday
+        time: "17:30"
+        tracks: [osm-relation-14537921]
+        workout: Speed session hosted by the triathletes of the club
+        season: { from: "05-01", to: "08-31" }
+        note: The club does not state the dates of the change between the summer and winter times. There is no track session on the Tuesday of the monthly time trial. The club names the place as Bellville Velodrome, which is next to the athletics track.
+
+  - id: maverick-athletic-club
+    name: Maverick Athletic Club
+    website: https://maverickathleticclub.co.za/
+    social: { instagram: https://www.instagram.com/maverick.athletic/ }
+    logo: { file: maverick-athletic-club.png, source: "https://maverickathleticclub.co.za/", background: "#1b1b1f" }
+    visitors: unknown
+    visitorNote: The club accepts athletes of all levels, but it does not state if visitors can join one session.
+    cost: Track sessions are R330 a month with a coaching package, R400 a month without one, or R285 a month for one session a week.
+    source: https://maverickathleticclub.co.za/weekly-sessions-2/
+    lastChecked: 2026-12-30
+    sessions:
+      - day: wednesday
+        time: "05:40"
+        tracks: [osm-relation-8791866]
+        workout: Track run
+        note: The club gives schedule changes in its WhatsApp group. Confirm the session before you go.
