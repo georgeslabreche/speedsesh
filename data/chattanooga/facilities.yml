@@ -1,6 +1,7 @@
 # Tracks in YMCAs, private clubs and other facilities. See docs/DATA-GUIDE.md before you edit this file.
 facilities:
   - id: hixson-high-school
+    school: true
     name: Hixson High School
     lat: 35.15431
     lon: -85.21944
@@ -24,6 +25,7 @@ facilities:
     source: https://www.ymcachattanooga.org/locations/downtown-family-ymca
 
   - id: utc-arc
+    school: true
     name: UTC Aquatic and Recreation Center
     lat: 35.04988
     lon: -85.29944

@@ -1,0 +1,12 @@
+# Tracks that are not in tracks.json. See docs/DATA-GUIDE.md before you edit this file.
+facilities:
+  - id: nyayo-national-stadium
+    name: Nyayo National Stadium
+    lat: -1.3041
+    lon: 36.82464
+    size: full
+    setting: outdoor
+    access: unknown
+    accessNote: A Fit Savanna listing from December 2026 states a stadium access fee of KES 200. Ask at the gate.
+    address: "Langata Road, Nairobi"
+    source: https://www.fitsavanna.co.ke/marathons/track-tuesdays-forge-project

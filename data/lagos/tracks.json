@@ -18,7 +18,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/4596216"
+   "source": "https://www.openstreetmap.org/relation/4596216",
+   "school": true
   },
   {
    "id": "osm-relation-5498666",
@@ -48,7 +49,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/9843172"
+   "source": "https://www.openstreetmap.org/relation/9843172",
+   "school": true
   },
   {
    "id": "osm-way-735119390",

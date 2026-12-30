@@ -35,7 +35,7 @@ const run = promisify(execFile);
 
 // Node.js cannot verify the certificate chain of data.cityofnewyork.us, but curl can.
 async function getJson(url: string, ...options: string[]) {
-  const args = ['-sS', '--fail', '--globoff', '--max-time', '90', '-A', 'track-finder-import', ...options, url];
+  const args = ['-sS', '--fail', '--globoff', '--max-time', '90', '--retry', '5', '--retry-delay', '20', '-A', 'track-finder-import', ...options, url];
   const { stdout } = await run('curl', args, { maxBuffer: 200_000_000 });
   return JSON.parse(stdout);
 }

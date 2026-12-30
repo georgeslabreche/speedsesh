@@ -1,6 +1,7 @@
 # Tracks in YMCAs, private clubs and other facilities. See docs/DATA-GUIDE.md before you edit this file.
 facilities:
   - id: psu-campus-rec
+    school: true
     name: Portland State University Campus Rec
     lat: 45.51128
     lon: -122.68225

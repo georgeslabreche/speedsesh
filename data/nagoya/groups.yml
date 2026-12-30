@@ -1,2 +1,36 @@
 # Track run groups. See docs/DATA-GUIDE.md before you edit this file.
-groups: []
+groups:
+  - id: suzuki-running-club
+    name: Suzuki Running Club (鈴木ランニングクラブ)
+    website: http://suzukirunning.net/
+    logo: { file: suzuki-running-club.png, source: "http://suzukirunning.net/", background: "#ffffff" }
+    visitors: unknown
+    visitorNote: The speed class has a joining fee and a fee for 3 or 6 months. The website does not mention visitors. Ask the club first.
+    cost: ¥11,500 for 3 months or ¥21,500 for 6 months, plus a ¥5,000 joining fee
+    source: https://ameblo.jp/05072004/entry-12988909553.html
+    lastChecked: 2026-12-30
+    sessions:
+      - day: wednesday
+        time: "19:00"
+        tracks: [mizuho-north]
+        workout: "Speed class with intervals, for example 5 x 1000 m"
+        note: The class can move to Thursday in some months, because the track is not always available. January 2027 is on Wednesday. Check the club blog.
+
+  - id: run-up-running-club
+    name: Run up Running Club (Run upランニングクラブ)
+    website: https://run-up.net/runningclub/
+    social:
+      instagram: https://www.instagram.com/runup_running/
+      x: https://x.com/runup_running
+    logo: { file: run-up-running-club.png, source: "https://run-up.net/runningclub/" }
+    visitors: welcome
+    visitorNote: A person who is not a member can join one trial session. Apply on the club website.
+    cost: ¥550 for the trial session
+    source: https://run-up.net/runningclub/menu/
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "19:00"
+        tracks: [mizuho-north]
+        workout: Coached club practice
+        note: Not every week. The January 2027 dates are January 5 and January 19. Check the schedule on the club website.

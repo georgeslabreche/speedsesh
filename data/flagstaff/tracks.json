@@ -20,7 +20,8 @@
    "setting": "outdoor",
    "access": "unknown",
    "source": "https://www.openstreetmap.org/relation/13154735",
-   "lanes": 6
+   "lanes": 6,
+   "school": true
   },
   {
    "id": "osm-relation-8467460",

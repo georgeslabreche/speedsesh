@@ -40,7 +40,7 @@ const to = query.get('to');
 field(trip, 'from').value = isDate(from) ? from : today;
 field(trip, 'to').value = isDate(to) ? to : addDays(field(trip, 'from').value, 6);
 if (query.get('show') === 'tracks' || !groups.length) tab = 'tracks';
-for (const name of ['setting', 'access', 'size']) {
+for (const name of ['setting', 'access', 'size', 'schools']) {
   const select = field(filters, name) as HTMLSelectElement;
   if (query.has(name) && [...select.options].some((o) => o.value === query.get(name))) select.value = query.get(name)!;
 }
@@ -156,15 +156,15 @@ function trackCard(t: SiteTrack) {
   return el('article', { class: 'card track', id: `track-${t.id}` },
     el('h3', {}, t.name),
     distanceText(t) && el('p', { class: 'away' }, distanceText(t)),
-    el('p', { class: 'tags' }, el('span', { class: t.access }, ACCESS[t.access]), el('span', {}, SETTING[t.setting]), el('span', {}, SIZE[t.size])),
+    el('p', { class: 'tags' }, el('span', { class: t.access }, ACCESS[t.access]), el('span', {}, SETTING[t.setting]), el('span', {}, SIZE[t.size]), t.school && el('span', {}, 'School or college')),
     facts && el('p', {}, facts),
     t.address && el('p', {}, t.address),
     t.accessNote && el('p', {}, t.accessNote),
-    t.access === 'unknown' && el('p', {}, 'Many school tracks are closed to the public. Check before you go.'),
+    t.access === 'unknown' && el('p', {}, t.school ? 'Many school tracks are closed to the public. Check before you go.' : 'Public access is not confirmed. Check before you go.'),
     t.notice && el('p', { class: 'notice' }, t.notice),
     here.length
       ? el('div', { class: 'here' }, el('strong', {}, 'Clubs that run here'), ...here.map((g) => el('p', {}, logo(g), link(g.website, g.name), socialIcons(g))))
-      : el('div', { class: 'start' },
+      : !t.notice && el('div', { class: 'start' },
           el('strong', {}, 'No known club runs here.'),
           el('p', {}, 'Be the first. Pick a day, invite a few runners and start a weekly track meetup.'),
         ),
@@ -179,9 +179,9 @@ function trackCard(t: SiteTrack) {
 const byDistance = (a: SiteTrack, b: SiteTrack) => (start ? distanceMeters(start, a) - distanceMeters(start, b) : a.name.localeCompare(b.name));
 
 function filteredTracks() {
-  const [setting, access, size] = ['setting', 'access', 'size'].map((n) => field(filters, n).value);
+  const [setting, access, size, schools] = ['setting', 'access', 'size', 'schools'].map((n) => field(filters, n).value);
   return tracks
-    .filter((t) => (!setting || t.setting === setting) && (!access || t.access === access) && (!size || t.size === size))
+    .filter((t) => (!setting || t.setting === setting) && (!access || t.access === access) && (!size || t.size === size) && (schools !== 'no' || !t.school))
     .sort(byDistance);
 }
 
@@ -215,7 +215,7 @@ function saveUrl() {
   else if (near && near !== 'me') q.set('near', near);
   if (tab === 'tracks') {
     q.set('show', 'tracks');
-    for (const name of ['setting', 'access', 'size']) {
+    for (const name of ['setting', 'access', 'size', 'schools']) {
       const select = field(filters, name) as HTMLSelectElement;
       if (select.selectedIndex !== 0) q.set(name, select.value);
     }

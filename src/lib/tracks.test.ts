@@ -74,6 +74,57 @@ describe('removeNested', () => {
   });
 });
 
+describe('nameFor in a city with a different script', () => {
+  const named = (tags: Record<string, string>) => nameFor({ ...shape(1, 40, -73, 0.0005), tags: { leisure: 'track', ...tags } }, []);
+  it('puts the English name before the local name', () => {
+    expect(named({ name: '平和台陸上競技場', 'name:en': 'Heiwadai Athletic Stadium' })).toBe('Heiwadai Athletic Stadium (平和台陸上競技場)');
+  });
+  it('uses only the Latin name when the local name has more than one script', () => {
+    expect(named({ name: 'Stade Mohammed V مركب', 'name:fr': 'Stade Mohammed V' })).toBe('Stade Mohammed V');
+  });
+  it('keeps a local name in Latin script and a name with no translation', () => {
+    expect(named({ name: 'Estádio Célio de Barros', 'name:en': 'Celio Stadium' })).toBe('Estádio Célio de Barros');
+    expect(named({ name: '陸上競技場' })).toBe('陸上競技場');
+  });
+  it('uses the English name of a school or park near the track', () => {
+    const park = place('구덕운동장', 40, -73, 0.002);
+    park.tags['name:en'] = 'Gudeok Stadium';
+    expect(nameFor(shape(1, 40, -73, 0.0005), [park])).toBe('Gudeok Stadium (구덕운동장)');
+  });
+});
+
+describe('school tracks', () => {
+  const school = (half: number) => { const p = place('Hill', 40, -73, half); p.tags.amenity = 'school'; return p; };
+  const oval = shape(1, 40, -73, 0.0005);
+  it('marks a track on the grounds of a school', () => {
+    expect(fromOsm(oval, [school(0.002)]).school).toBe(true);
+  });
+  it('marks a track with the name of a school or university', () => {
+    for (const name of ['Lincoln High School Track', 'Dillard Drive Schools', 'Irving Elementary Track', 'Seikei Gakuen (学校法人成蹊学園)', 'Lycée Wallada', 'Lina-Morgenstern-Gemeinschaftsschule', 'Universidad de Chile', '専修大学 生田キャンパス', '서울삼육중고등학교']) {
+      expect(fromOsm({ ...oval, tags: { ...oval.tags, name } }, []).school).toBe(true);
+    }
+  });
+  it('does not mark a track in a park, also when a school is around the park', () => {
+    expect(fromOsm(oval, [place('Park', 40, -73, 0.001), school(0.003)]).school).toBeUndefined();
+    expect(fromOsm(oval, []).school).toBeUndefined();
+  });
+  it('does not accept the track of a velodrome', () => {
+    for (const name of ['向日町競輪場', 'Pista Velódromo', 'Kissena Velodrome']) {
+      expect(isLongEnough(fromOsm({ ...oval, tags: { ...oval.tags, name } }, []))).toBe(false);
+    }
+  });
+  it('does not mark a public track with a similar name', () => {
+    for (const name of ['Icahn Stadium', 'Parliament Hill Fields Athletics Track', 'Stade Charléty']) {
+      expect(fromOsm({ ...oval, tags: { ...oval.tags, name } }, []).school).toBeUndefined();
+    }
+  });
+  it('removes the mark when the city lists the track in a park', () => {
+    const marked = fromOsm(shape(7, 40, -73, 0.001), [school(0.002)]);
+    const facility = { gispropnum: 'X1', featurestatus: 'Active', multipolygon: { coordinates: [[[[-73.001, 39.999], [-72.999, 40.001]]]] } };
+    expect(mergeFacilities([marked], [facility], { X1: 'Crotona Park' }, 'city')[0].school).toBeUndefined();
+  });
+});
+
 describe('nameFor', () => {
   it('prefers the smallest place around the track', () => {
     const places = [place('Big Park', 40, -73, 0.01), place('School', 40, -73, 0.002)];

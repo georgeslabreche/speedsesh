@@ -1,0 +1,5 @@
+# Corrections to tracks.json. The key is the track id. These values replace the imported values.
+corrections:
+  osm-relation-15448189:
+    notice: Mandela National Stadium (Namboole) closed for construction in September 2025. No source confirms that it is open again.
+    source: https://www.matookerepublic.com/featured/20260812/sports-minister-ogwang-gives-update-on-shs225-billion-namboole-renovation-says-stadium-will-be-ready-by-december-seating-capacity-to-increase-fully-covered-roof-and-new-exterior-facade/

@@ -10,7 +10,8 @@
    "access": "unknown",
    "source": "https://www.openstreetmap.org/relation/10088703",
    "lanes": 8,
-   "lit": true
+   "lit": true,
+   "school": true
   },
   {
    "id": "osm-relation-10106481",
@@ -20,7 +21,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/10106481"
+   "source": "https://www.openstreetmap.org/relation/10106481",
+   "school": true
   },
   {
    "id": "osm-relation-11798004",
@@ -30,7 +32,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/11798004"
+   "source": "https://www.openstreetmap.org/relation/11798004",
+   "school": true
   },
   {
    "id": "osm-relation-11901026",
@@ -41,7 +44,8 @@
    "setting": "outdoor",
    "access": "unknown",
    "source": "https://www.openstreetmap.org/relation/11901026",
-   "lit": true
+   "lit": true,
+   "school": true
   },
   {
    "id": "osm-relation-11932727",
@@ -51,7 +55,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/11932727"
+   "source": "https://www.openstreetmap.org/relation/11932727",
+   "school": true
   },
   {
    "id": "osm-relation-11958676",
@@ -61,7 +66,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/11958676"
+   "source": "https://www.openstreetmap.org/relation/11958676",
+   "school": true
   },
   {
    "id": "osm-relation-11960254",
@@ -92,7 +98,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/11961903"
+   "source": "https://www.openstreetmap.org/relation/11961903",
+   "school": true
   },
   {
    "id": "osm-relation-11961904",
@@ -102,7 +109,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/11961904"
+   "source": "https://www.openstreetmap.org/relation/11961904",
+   "school": true
   },
   {
    "id": "osm-relation-11977998",
@@ -113,7 +121,8 @@
    "setting": "outdoor",
    "access": "unknown",
    "source": "https://www.openstreetmap.org/relation/11977998",
-   "lit": true
+   "lit": true,
+   "school": true
   },
   {
    "id": "osm-relation-11978026",
@@ -124,7 +133,8 @@
    "setting": "outdoor",
    "access": "unknown",
    "source": "https://www.openstreetmap.org/relation/11978026",
-   "lit": true
+   "lit": true,
+   "school": true
   },
   {
    "id": "osm-relation-11978027",
@@ -134,7 +144,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/11978027"
+   "source": "https://www.openstreetmap.org/relation/11978027",
+   "school": true
   },
   {
    "id": "osm-relation-11992061",
@@ -145,7 +156,8 @@
    "setting": "outdoor",
    "access": "unknown",
    "source": "https://www.openstreetmap.org/relation/11992061",
-   "lanes": 9
+   "lanes": 9,
+   "school": true
   },
   {
    "id": "osm-relation-11992090",
@@ -166,7 +178,8 @@
    "setting": "outdoor",
    "access": "unknown",
    "source": "https://www.openstreetmap.org/relation/11995811",
-   "lit": true
+   "lit": true,
+   "school": true
   },
   {
    "id": "osm-relation-12144334",
@@ -176,7 +189,8 @@
    "size": "small",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/12144334"
+   "source": "https://www.openstreetmap.org/relation/12144334",
+   "school": true
   },
   {
    "id": "osm-relation-12171841",
@@ -186,7 +200,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/12171841"
+   "source": "https://www.openstreetmap.org/relation/12171841",
+   "school": true
   },
   {
    "id": "osm-relation-12172397",
@@ -196,7 +211,8 @@
    "size": "small",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/12172397"
+   "source": "https://www.openstreetmap.org/relation/12172397",
+   "school": true
   },
   {
    "id": "osm-relation-12219880",
@@ -206,7 +222,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/12219880"
+   "source": "https://www.openstreetmap.org/relation/12219880",
+   "school": true
   },
   {
    "id": "osm-relation-12369914",
@@ -216,7 +233,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/12369914"
+   "source": "https://www.openstreetmap.org/relation/12369914",
+   "school": true
   },
   {
    "id": "osm-relation-12704189",
@@ -226,7 +244,8 @@
    "size": "small",
    "setting": "outdoor",
    "access": "private",
-   "source": "https://www.openstreetmap.org/relation/12704189"
+   "source": "https://www.openstreetmap.org/relation/12704189",
+   "school": true
   },
   {
    "id": "osm-relation-12710361",
@@ -236,7 +255,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/12710361"
+   "source": "https://www.openstreetmap.org/relation/12710361",
+   "school": true
   },
   {
    "id": "osm-relation-12714224",
@@ -246,7 +266,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/12714224"
+   "source": "https://www.openstreetmap.org/relation/12714224",
+   "school": true
   },
   {
    "id": "osm-relation-13511262",
@@ -256,7 +277,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/13511262"
+   "source": "https://www.openstreetmap.org/relation/13511262",
+   "school": true
   },
   {
    "id": "osm-relation-13559831",
@@ -276,7 +298,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/13559841"
+   "source": "https://www.openstreetmap.org/relation/13559841",
+   "school": true
   },
   {
    "id": "osm-relation-14061073",
@@ -286,7 +309,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/14061073"
+   "source": "https://www.openstreetmap.org/relation/14061073",
+   "school": true
   },
   {
    "id": "osm-relation-14111371",
@@ -307,7 +331,8 @@
    "setting": "outdoor",
    "access": "unknown",
    "source": "https://www.openstreetmap.org/relation/14377449",
-   "surface": "dirt"
+   "surface": "dirt",
+   "school": true
   },
   {
    "id": "osm-relation-14404556",
@@ -318,7 +343,8 @@
    "setting": "outdoor",
    "access": "unknown",
    "source": "https://www.openstreetmap.org/relation/14404556",
-   "surface": "asphalt"
+   "surface": "asphalt",
+   "school": true
   },
   {
    "id": "osm-relation-14407926",
@@ -328,7 +354,8 @@
    "size": "small",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/14407926"
+   "source": "https://www.openstreetmap.org/relation/14407926",
+   "school": true
   },
   {
    "id": "osm-relation-14514033",
@@ -338,7 +365,8 @@
    "size": "small",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/14514033"
+   "source": "https://www.openstreetmap.org/relation/14514033",
+   "school": true
   },
   {
    "id": "osm-relation-14786005",
@@ -348,7 +376,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/14786005"
+   "source": "https://www.openstreetmap.org/relation/14786005",
+   "school": true
   },
   {
    "id": "osm-relation-14946374",
@@ -358,7 +387,8 @@
    "size": "small",
    "setting": "outdoor",
    "access": "private",
-   "source": "https://www.openstreetmap.org/relation/14946374"
+   "source": "https://www.openstreetmap.org/relation/14946374",
+   "school": true
   },
   {
    "id": "osm-relation-15409006",
@@ -368,7 +398,8 @@
    "size": "small",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/15409006"
+   "source": "https://www.openstreetmap.org/relation/15409006",
+   "school": true
   },
   {
    "id": "osm-relation-15601794",
@@ -378,7 +409,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/15601794"
+   "source": "https://www.openstreetmap.org/relation/15601794",
+   "school": true
   },
   {
    "id": "osm-relation-15601805",
@@ -388,7 +420,8 @@
    "size": "small",
    "setting": "outdoor",
    "access": "private",
-   "source": "https://www.openstreetmap.org/relation/15601805"
+   "source": "https://www.openstreetmap.org/relation/15601805",
+   "school": true
   },
   {
    "id": "osm-relation-15601868",
@@ -398,7 +431,8 @@
    "size": "small",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/15601868"
+   "source": "https://www.openstreetmap.org/relation/15601868",
+   "school": true
   },
   {
    "id": "osm-relation-15601882",
@@ -408,7 +442,8 @@
    "size": "small",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/15601882"
+   "source": "https://www.openstreetmap.org/relation/15601882",
+   "school": true
   },
   {
    "id": "osm-relation-15914317",
@@ -419,7 +454,8 @@
    "setting": "outdoor",
    "access": "unknown",
    "source": "https://www.openstreetmap.org/relation/15914317",
-   "lanes": 4
+   "lanes": 4,
+   "school": true
   },
   {
    "id": "osm-relation-16089349",
@@ -430,7 +466,8 @@
    "setting": "outdoor",
    "access": "unknown",
    "source": "https://www.openstreetmap.org/relation/16089349",
-   "lanes": 4
+   "lanes": 4,
+   "school": true
   },
   {
    "id": "osm-relation-16220862",
@@ -440,7 +477,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/16220862"
+   "source": "https://www.openstreetmap.org/relation/16220862",
+   "school": true
   },
   {
    "id": "osm-relation-16810777",
@@ -450,7 +488,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/16810777"
+   "source": "https://www.openstreetmap.org/relation/16810777",
+   "school": true
   },
   {
    "id": "osm-relation-17626205",
@@ -460,7 +499,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/17626205"
+   "source": "https://www.openstreetmap.org/relation/17626205",
+   "school": true
   },
   {
    "id": "osm-relation-18238747",
@@ -470,7 +510,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/18238747"
+   "source": "https://www.openstreetmap.org/relation/18238747",
+   "school": true
   },
   {
    "id": "osm-relation-18310942",
@@ -480,7 +521,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/18310942"
+   "source": "https://www.openstreetmap.org/relation/18310942",
+   "school": true
   },
   {
    "id": "osm-relation-18436377",
@@ -490,7 +532,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/18436377"
+   "source": "https://www.openstreetmap.org/relation/18436377",
+   "school": true
   },
   {
    "id": "osm-relation-18570772",
@@ -500,7 +543,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/18570772"
+   "source": "https://www.openstreetmap.org/relation/18570772",
+   "school": true
   },
   {
    "id": "osm-relation-20235886",
@@ -512,7 +556,8 @@
    "access": "unknown",
    "source": "https://www.openstreetmap.org/relation/20235886",
    "surface": "unpaved",
-   "lit": true
+   "lit": true,
+   "school": true
   },
   {
    "id": "osm-relation-20433242",
@@ -524,7 +569,8 @@
    "access": "unknown",
    "source": "https://www.openstreetmap.org/relation/20433242",
    "surface": "tartan",
-   "lanes": 7
+   "lanes": 7,
+   "school": true
   },
   {
    "id": "osm-relation-20632756",
@@ -535,7 +581,8 @@
    "setting": "outdoor",
    "access": "unknown",
    "source": "https://www.openstreetmap.org/relation/20632756",
-   "lit": true
+   "lit": true,
+   "school": true
   },
   {
    "id": "osm-relation-20632757",
@@ -545,7 +592,8 @@
    "size": "small",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/20632757"
+   "source": "https://www.openstreetmap.org/relation/20632757",
+   "school": true
   },
   {
    "id": "osm-relation-21662837",
@@ -557,7 +605,8 @@
    "access": "unknown",
    "source": "https://www.openstreetmap.org/relation/21662837",
    "surface": "paved",
-   "lit": true
+   "lit": true,
+   "school": true
   },
   {
    "id": "osm-relation-21812363",
@@ -568,7 +617,8 @@
    "setting": "outdoor",
    "access": "unknown",
    "source": "https://www.openstreetmap.org/relation/21812363",
-   "surface": "dirt"
+   "surface": "dirt",
+   "school": true
   },
   {
    "id": "osm-relation-3273723",
@@ -598,7 +648,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/5317217"
+   "source": "https://www.openstreetmap.org/relation/5317217",
+   "school": true
   },
   {
    "id": "osm-relation-5317218",
@@ -608,7 +659,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/5317218"
+   "source": "https://www.openstreetmap.org/relation/5317218",
+   "school": true
   },
   {
    "id": "osm-relation-5425072",
@@ -618,7 +670,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/5425072"
+   "source": "https://www.openstreetmap.org/relation/5425072",
+   "school": true
   },
   {
    "id": "osm-relation-6525231",
@@ -683,7 +736,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/7647635"
+   "source": "https://www.openstreetmap.org/relation/7647635",
+   "school": true
   },
   {
    "id": "osm-relation-7647783",
@@ -693,7 +747,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/7647783"
+   "source": "https://www.openstreetmap.org/relation/7647783",
+   "school": true
   },
   {
    "id": "osm-relation-7647901",
@@ -703,7 +758,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/7647901"
+   "source": "https://www.openstreetmap.org/relation/7647901",
+   "school": true
   },
   {
    "id": "osm-relation-7648005",
@@ -713,7 +769,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/7648005"
+   "source": "https://www.openstreetmap.org/relation/7648005",
+   "school": true
   },
   {
    "id": "osm-relation-7650664",
@@ -723,7 +780,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/7650664"
+   "source": "https://www.openstreetmap.org/relation/7650664",
+   "school": true
   },
   {
    "id": "osm-relation-7650683",
@@ -733,7 +791,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/7650683"
+   "source": "https://www.openstreetmap.org/relation/7650683",
+   "school": true
   },
   {
    "id": "osm-relation-7652615",
@@ -743,7 +802,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/7652615"
+   "source": "https://www.openstreetmap.org/relation/7652615",
+   "school": true
   },
   {
    "id": "osm-relation-7652662",
@@ -753,7 +813,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/7652662"
+   "source": "https://www.openstreetmap.org/relation/7652662",
+   "school": true
   },
   {
    "id": "osm-relation-7652688",
@@ -763,7 +824,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/7652688"
+   "source": "https://www.openstreetmap.org/relation/7652688",
+   "school": true
   },
   {
    "id": "osm-relation-7656232",
@@ -773,7 +835,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/7656232"
+   "source": "https://www.openstreetmap.org/relation/7656232",
+   "school": true
   },
   {
    "id": "osm-relation-7656484",
@@ -783,7 +846,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/7656484"
+   "source": "https://www.openstreetmap.org/relation/7656484",
+   "school": true
   },
   {
    "id": "osm-relation-7656626",
@@ -793,7 +857,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/7656626"
+   "source": "https://www.openstreetmap.org/relation/7656626",
+   "school": true
   },
   {
    "id": "osm-relation-7656908",
@@ -833,7 +898,8 @@
    "size": "small",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/7657839"
+   "source": "https://www.openstreetmap.org/relation/7657839",
+   "school": true
   },
   {
    "id": "osm-relation-7657936",
@@ -843,7 +909,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "private",
-   "source": "https://www.openstreetmap.org/relation/7657936"
+   "source": "https://www.openstreetmap.org/relation/7657936",
+   "school": true
   },
   {
    "id": "osm-relation-7660710",
@@ -853,7 +920,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/7660710"
+   "source": "https://www.openstreetmap.org/relation/7660710",
+   "school": true
   },
   {
    "id": "osm-relation-7660789",
@@ -863,7 +931,8 @@
    "size": "small",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/7660789"
+   "source": "https://www.openstreetmap.org/relation/7660789",
+   "school": true
   },
   {
    "id": "osm-relation-7660825",
@@ -874,7 +943,8 @@
    "setting": "outdoor",
    "access": "unknown",
    "source": "https://www.openstreetmap.org/relation/7660825",
-   "lanes": 5
+   "lanes": 5,
+   "school": true
   },
   {
    "id": "osm-relation-7661028",
@@ -886,7 +956,8 @@
    "access": "unknown",
    "source": "https://www.openstreetmap.org/relation/7661028",
    "surface": "tartan",
-   "lanes": 6
+   "lanes": 6,
+   "school": true
   },
   {
    "id": "osm-relation-7661277",
@@ -896,7 +967,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/7661277"
+   "source": "https://www.openstreetmap.org/relation/7661277",
+   "school": true
   },
   {
    "id": "osm-relation-7663358",
@@ -906,7 +978,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/7663358"
+   "source": "https://www.openstreetmap.org/relation/7663358",
+   "school": true
   },
   {
    "id": "osm-relation-7663389",
@@ -916,7 +989,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/7663389"
+   "source": "https://www.openstreetmap.org/relation/7663389",
+   "school": true
   },
   {
    "id": "osm-relation-7663485",
@@ -926,7 +1000,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/7663485"
+   "source": "https://www.openstreetmap.org/relation/7663485",
+   "school": true
   },
   {
    "id": "osm-relation-7672119",
@@ -936,7 +1011,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "private",
-   "source": "https://www.openstreetmap.org/relation/7672119"
+   "source": "https://www.openstreetmap.org/relation/7672119",
+   "school": true
   },
   {
    "id": "osm-relation-7672317",
@@ -957,7 +1033,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/7672414"
+   "source": "https://www.openstreetmap.org/relation/7672414",
+   "school": true
   },
   {
    "id": "osm-relation-7672530",
@@ -967,7 +1044,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/7672530"
+   "source": "https://www.openstreetmap.org/relation/7672530",
+   "school": true
   },
   {
    "id": "osm-relation-7687743",
@@ -979,7 +1057,8 @@
    "access": "unknown",
    "source": "https://www.openstreetmap.org/relation/7687743",
    "lanes": 8,
-   "lit": true
+   "lit": true,
+   "school": true
   },
   {
    "id": "osm-relation-7838296",
@@ -989,7 +1068,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/7838296"
+   "source": "https://www.openstreetmap.org/relation/7838296",
+   "school": true
   },
   {
    "id": "osm-relation-7838467",
@@ -999,7 +1079,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/7838467"
+   "source": "https://www.openstreetmap.org/relation/7838467",
+   "school": true
   },
   {
    "id": "osm-relation-7838652",
@@ -1009,7 +1090,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/7838652"
+   "source": "https://www.openstreetmap.org/relation/7838652",
+   "school": true
   },
   {
    "id": "osm-relation-7838802",
@@ -1019,7 +1101,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/7838802"
+   "source": "https://www.openstreetmap.org/relation/7838802",
+   "school": true
   },
   {
    "id": "osm-relation-7838955",
@@ -1029,7 +1112,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/7838955"
+   "source": "https://www.openstreetmap.org/relation/7838955",
+   "school": true
   },
   {
    "id": "osm-relation-7839073",
@@ -1039,7 +1123,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/7839073"
+   "source": "https://www.openstreetmap.org/relation/7839073",
+   "school": true
   },
   {
    "id": "osm-relation-7839211",
@@ -1049,7 +1134,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/7839211"
+   "source": "https://www.openstreetmap.org/relation/7839211",
+   "school": true
   },
   {
    "id": "osm-relation-7839498",
@@ -1059,7 +1145,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/7839498"
+   "source": "https://www.openstreetmap.org/relation/7839498",
+   "school": true
   },
   {
    "id": "osm-relation-7839809",
@@ -1069,7 +1156,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/7839809"
+   "source": "https://www.openstreetmap.org/relation/7839809",
+   "school": true
   },
   {
    "id": "osm-relation-7840090",
@@ -1089,7 +1177,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/7840138"
+   "source": "https://www.openstreetmap.org/relation/7840138",
+   "school": true
   },
   {
    "id": "osm-relation-7840356",
@@ -1099,7 +1188,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/7840356"
+   "source": "https://www.openstreetmap.org/relation/7840356",
+   "school": true
   },
   {
    "id": "osm-relation-7843593",
@@ -1120,7 +1210,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/7843897"
+   "source": "https://www.openstreetmap.org/relation/7843897",
+   "school": true
   },
   {
    "id": "osm-relation-7845624",
@@ -1132,7 +1223,8 @@
    "access": "unknown",
    "source": "https://www.openstreetmap.org/relation/7845624",
    "surface": "tartan",
-   "lanes": 7
+   "lanes": 7,
+   "school": true
   },
   {
    "id": "osm-relation-7845687",
@@ -1142,7 +1234,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/7845687"
+   "source": "https://www.openstreetmap.org/relation/7845687",
+   "school": true
   },
   {
    "id": "osm-relation-7900917",
@@ -1153,7 +1246,8 @@
    "setting": "outdoor",
    "access": "unknown",
    "source": "https://www.openstreetmap.org/relation/7900917",
-   "lanes": 9
+   "lanes": 9,
+   "school": true
   },
   {
    "id": "osm-relation-7901104",
@@ -1163,7 +1257,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/7901104"
+   "source": "https://www.openstreetmap.org/relation/7901104",
+   "school": true
   },
   {
    "id": "osm-relation-7902895",
@@ -1183,7 +1278,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/7903479"
+   "source": "https://www.openstreetmap.org/relation/7903479",
+   "school": true
   },
   {
    "id": "osm-relation-7954246",
@@ -1193,7 +1289,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/7954246"
+   "source": "https://www.openstreetmap.org/relation/7954246",
+   "school": true
   },
   {
    "id": "osm-relation-8027523",
@@ -1203,7 +1300,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/8027523"
+   "source": "https://www.openstreetmap.org/relation/8027523",
+   "school": true
   },
   {
    "id": "osm-relation-8486551",
@@ -1213,7 +1311,8 @@
    "size": "small",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/8486551"
+   "source": "https://www.openstreetmap.org/relation/8486551",
+   "school": true
   },
   {
    "id": "osm-way-1022729035",
@@ -1225,7 +1324,8 @@
    "access": "unknown",
    "source": "https://www.openstreetmap.org/way/1022729035",
    "surface": "asphalt",
-   "lit": false
+   "lit": false,
+   "school": true
   },
   {
    "id": "osm-way-1044126061",
@@ -1235,7 +1335,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/1044126061"
+   "source": "https://www.openstreetmap.org/way/1044126061",
+   "school": true
   },
   {
    "id": "osm-way-1060176629",
@@ -1246,7 +1347,8 @@
    "setting": "outdoor",
    "access": "unknown",
    "source": "https://www.openstreetmap.org/way/1060176629",
-   "lanes": 4
+   "lanes": 4,
+   "school": true
   },
   {
    "id": "osm-way-1082797063",
@@ -1256,7 +1358,8 @@
    "size": "small",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/1082797063"
+   "source": "https://www.openstreetmap.org/way/1082797063",
+   "school": true
   },
   {
    "id": "osm-way-1250542762",
@@ -1266,7 +1369,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/1250542762"
+   "source": "https://www.openstreetmap.org/way/1250542762",
+   "school": true
   },
   {
    "id": "osm-way-1250582689",
@@ -1277,7 +1381,8 @@
    "setting": "outdoor",
    "access": "unknown",
    "source": "https://www.openstreetmap.org/way/1250582689",
-   "surface": "dirt"
+   "surface": "dirt",
+   "school": true
   },
   {
    "id": "osm-way-1250921614",
@@ -1287,7 +1392,8 @@
    "size": "small",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/1250921614"
+   "source": "https://www.openstreetmap.org/way/1250921614",
+   "school": true
   },
   {
    "id": "osm-way-1257054822",
@@ -1297,7 +1403,8 @@
    "size": "small",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/1257054822"
+   "source": "https://www.openstreetmap.org/way/1257054822",
+   "school": true
   },
   {
    "id": "osm-way-1262070546",
@@ -1307,7 +1414,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/1262070546"
+   "source": "https://www.openstreetmap.org/way/1262070546",
+   "school": true
   },
   {
    "id": "osm-way-1263682796",
@@ -1317,7 +1425,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/1263682796"
+   "source": "https://www.openstreetmap.org/way/1263682796",
+   "school": true
   },
   {
    "id": "osm-way-1264201042",
@@ -1327,7 +1436,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/1264201042"
+   "source": "https://www.openstreetmap.org/way/1264201042",
+   "school": true
   },
   {
    "id": "osm-way-1272118997",
@@ -1337,7 +1447,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/1272118997"
+   "source": "https://www.openstreetmap.org/way/1272118997",
+   "school": true
   },
   {
    "id": "osm-way-1343687108",
@@ -1347,7 +1458,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/1343687108"
+   "source": "https://www.openstreetmap.org/way/1343687108",
+   "school": true
   },
   {
    "id": "osm-way-1345184799",
@@ -1357,7 +1469,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/1345184799"
+   "source": "https://www.openstreetmap.org/way/1345184799",
+   "school": true
   },
   {
    "id": "osm-way-1352281533",
@@ -1367,7 +1480,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/1352281533"
+   "source": "https://www.openstreetmap.org/way/1352281533",
+   "school": true
   },
   {
    "id": "osm-way-1552421588",
@@ -1377,7 +1491,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/1552421588"
+   "source": "https://www.openstreetmap.org/way/1552421588",
+   "school": true
   },
   {
    "id": "osm-way-1572365054",
@@ -1388,7 +1503,8 @@
    "setting": "outdoor",
    "access": "unknown",
    "source": "https://www.openstreetmap.org/way/1572365054",
-   "surface": "sand"
+   "surface": "sand",
+   "school": true
   },
   {
    "id": "osm-way-30125270",
@@ -1398,7 +1514,8 @@
    "size": "small",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/30125270"
+   "source": "https://www.openstreetmap.org/way/30125270",
+   "school": true
   },
   {
    "id": "osm-way-30390555",
@@ -1418,7 +1535,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/30515419"
+   "source": "https://www.openstreetmap.org/way/30515419",
+   "school": true
   },
   {
    "id": "osm-way-30794601",
@@ -1428,7 +1546,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/30794601"
+   "source": "https://www.openstreetmap.org/way/30794601",
+   "school": true
   },
   {
    "id": "osm-way-30819704",
@@ -1439,7 +1558,8 @@
    "setting": "outdoor",
    "access": "unknown",
    "source": "https://www.openstreetmap.org/way/30819704",
-   "surface": "rubber"
+   "surface": "rubber",
+   "school": true
   },
   {
    "id": "osm-way-316133935",
@@ -1449,7 +1569,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/316133935"
+   "source": "https://www.openstreetmap.org/way/316133935",
+   "school": true
   },
   {
    "id": "osm-way-31648715",
@@ -1469,7 +1590,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/318169680"
+   "source": "https://www.openstreetmap.org/way/318169680",
+   "school": true
   },
   {
    "id": "osm-way-321034618",
@@ -1479,7 +1601,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/321034618"
+   "source": "https://www.openstreetmap.org/way/321034618",
+   "school": true
   },
   {
    "id": "osm-way-32829089",
@@ -1490,7 +1613,8 @@
    "setting": "outdoor",
    "access": "unknown",
    "source": "https://www.openstreetmap.org/way/32829089",
-   "surface": "dirt"
+   "surface": "dirt",
+   "school": true
   },
   {
    "id": "osm-way-33014144",
@@ -1500,7 +1624,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/33014144"
+   "source": "https://www.openstreetmap.org/way/33014144",
+   "school": true
   },
   {
    "id": "osm-way-341352781",
@@ -1510,7 +1635,8 @@
    "size": "small",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/341352781"
+   "source": "https://www.openstreetmap.org/way/341352781",
+   "school": true
   },
   {
    "id": "osm-way-353994267",
@@ -1520,7 +1646,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/353994267"
+   "source": "https://www.openstreetmap.org/way/353994267",
+   "school": true
   },
   {
    "id": "osm-way-356115210",
@@ -1541,7 +1668,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/391917699"
+   "source": "https://www.openstreetmap.org/way/391917699",
+   "school": true
   },
   {
    "id": "osm-way-417711518",
@@ -1551,7 +1679,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/417711518"
+   "source": "https://www.openstreetmap.org/way/417711518",
+   "school": true
   },
   {
    "id": "osm-way-419170715",
@@ -1561,7 +1690,8 @@
    "size": "small",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/419170715"
+   "source": "https://www.openstreetmap.org/way/419170715",
+   "school": true
   },
   {
    "id": "osm-way-467666955",
@@ -1573,7 +1703,8 @@
    "access": "unknown",
    "source": "https://www.openstreetmap.org/way/467666955",
    "surface": "asphalt",
-   "lanes": 2
+   "lanes": 2,
+   "school": true
   },
   {
    "id": "osm-way-467666956",
@@ -1585,7 +1716,8 @@
    "access": "unknown",
    "source": "https://www.openstreetmap.org/way/467666956",
    "surface": "asphalt",
-   "lanes": 5
+   "lanes": 5,
+   "school": true
   },
   {
    "id": "osm-way-486162925",
@@ -1617,7 +1749,8 @@
    "access": "unknown",
    "source": "https://www.openstreetmap.org/way/538555344",
    "surface": "sand",
-   "lit": true
+   "lit": true,
+   "school": true
   },
   {
    "id": "osm-way-553157857",
@@ -1627,7 +1760,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/553157857"
+   "source": "https://www.openstreetmap.org/way/553157857",
+   "school": true
   },
   {
    "id": "osm-way-553173205",
@@ -1637,7 +1771,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/553173205"
+   "source": "https://www.openstreetmap.org/way/553173205",
+   "school": true
   },
   {
    "id": "osm-way-632697969",
@@ -1647,7 +1782,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/632697969"
+   "source": "https://www.openstreetmap.org/way/632697969",
+   "school": true
   },
   {
    "id": "osm-way-678069089",
@@ -1657,7 +1793,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/678069089"
+   "source": "https://www.openstreetmap.org/way/678069089",
+   "school": true
   },
   {
    "id": "osm-way-702111350",
@@ -1667,7 +1804,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/702111350"
+   "source": "https://www.openstreetmap.org/way/702111350",
+   "school": true
   },
   {
    "id": "osm-way-709838072",
@@ -1697,7 +1835,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/727347278"
+   "source": "https://www.openstreetmap.org/way/727347278",
+   "school": true
   },
   {
    "id": "osm-way-803570512",
@@ -1717,7 +1856,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/875533437"
+   "source": "https://www.openstreetmap.org/way/875533437",
+   "school": true
   },
   {
    "id": "osm-way-908232081",
@@ -1727,7 +1867,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/908232081"
+   "source": "https://www.openstreetmap.org/way/908232081",
+   "school": true
   },
   {
    "id": "osm-way-943718588",
@@ -1737,7 +1878,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/943718588"
+   "source": "https://www.openstreetmap.org/way/943718588",
+   "school": true
   },
   {
    "id": "osm-way-944024300",
@@ -1747,7 +1889,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/944024300"
+   "source": "https://www.openstreetmap.org/way/944024300",
+   "school": true
   },
   {
    "id": "osm-way-94565651",
@@ -1779,7 +1922,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/967268927"
+   "source": "https://www.openstreetmap.org/way/967268927",
+   "school": true
   },
   {
    "id": "osm-way-981631898",
@@ -1789,7 +1933,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/981631898"
+   "source": "https://www.openstreetmap.org/way/981631898",
+   "school": true
   }
  ]
 }

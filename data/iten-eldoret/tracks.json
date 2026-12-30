@@ -40,7 +40,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/1122127039"
+   "source": "https://www.openstreetmap.org/way/1122127039",
+   "school": true
   },
   {
    "id": "osm-way-1376081260",

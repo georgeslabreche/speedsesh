@@ -46,5 +46,7 @@ The import uses OpenStreetMap. For New York it also uses the NYC Parks running t
 
 - An outdoor track must be at least about 200 meters long. This removes playground and schoolyard loops.
 - A small track in a playground is not included.
+- A track gets `school: true` when its name or the place around it is a school, college or university. To change this value, use `corrections.yml`.
+- An English name comes before a local name in a different script.
 - Indoor tracks and tracks at private facilities have no minimum length.
 - A full-size track is about 400 meters outdoors or 200 meters indoors.

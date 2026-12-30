@@ -19,6 +19,7 @@ export const trackSchema = z.strictObject({
   address: z.string().optional(),
   website: url.optional(),
   accessNote: z.string().optional(),
+  school: z.boolean().optional(),
   notice: z.string().optional(),
   source: url,
 });

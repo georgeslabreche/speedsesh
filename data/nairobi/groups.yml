@@ -1,2 +1,35 @@
 # Track run groups. See docs/DATA-GUIDE.md before you edit this file.
-groups: []
+groups:
+  - id: the-forge-project
+    name: The Forge Project
+    website: https://theforgeproject.live/
+    social: { instagram: https://www.instagram.com/the_forgeproject/ }
+    logo: { file: the-forge-project.png, source: "https://theforgeproject.live/" }
+    visitors: unknown
+    visitorNote: The club does not state a visitor policy. A Fit Savanna calendar listing says that you can walk in.
+    source: https://www.instagram.com/the_forgeproject/
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "05:45"
+        tracks: [nyayo-national-stadium]
+        workout: Track Tuesdays
+        note: "A Fit Savanna calendar listing describes 5K time trials and a stadium fee of KES 200. Confirm with the club."
+
+  - id: team-jasho
+    name: Team Jasho
+    website: https://www.teamjasho.com/
+    social:
+      instagram: https://www.instagram.com/teamjasho/
+      facebook: https://www.facebook.com/teamjasho
+    logo: { file: team-jasho.png, source: "https://www.teamjasho.com/" }
+    visitors: welcome
+    visitorNote: No registration is necessary. The club brings together people of all ages and fitness levels.
+    source: https://www.teamjasho.com/
+    lastChecked: 2026-12-30
+    sessions:
+      - day: thursday
+        time: "06:30"
+        tracks: [nyayo-national-stadium]
+        workout: "Coached drills, intervals, mobility and speed work"
+        note: The stadium can charge an entry fee. Ask the club.

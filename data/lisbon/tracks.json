@@ -65,7 +65,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/relation/4463889"
+   "source": "https://www.openstreetmap.org/relation/4463889",
+   "school": true
   },
   {
    "id": "osm-relation-5937371",
@@ -126,7 +127,8 @@
    "access": "unknown",
    "source": "https://www.openstreetmap.org/relation/7282862",
    "surface": "tartan",
-   "lanes": 4
+   "lanes": 4,
+   "school": true
   },
   {
    "id": "osm-relation-7300123",
@@ -183,7 +185,8 @@
    "setting": "outdoor",
    "access": "unknown",
    "source": "https://www.openstreetmap.org/way/1163677105",
-   "surface": "unpaved"
+   "surface": "unpaved",
+   "school": true
   },
   {
    "id": "osm-way-1163677106",
