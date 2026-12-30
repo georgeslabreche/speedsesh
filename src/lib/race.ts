@@ -110,7 +110,7 @@ export function newRace(random: () => number = Math.random): Race {
   // The runner who takes the lead starts in one of the last three slots, so there is always a pass.
   const breakSlot = RUNNERS - 3 + pick(3);
   const injury = random();
-  const injuredSlot = injury < 0.2 ? breakSlot : injury < 0.45 ? pick(RUNNERS) : null;
+  const injuredSlot = injury < 0.28 ? breakSlot : injury < 0.6 ? pick(RUNNERS) : null;
   return { order, breakSlot, injuredSlot, stops: randomStops(random, injuredSlot !== null) };
 }
 
