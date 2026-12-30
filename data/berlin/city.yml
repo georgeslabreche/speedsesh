@@ -1,0 +1,9 @@
+name: Berlin
+region: Europe
+timezone: Europe/Berlin
+center: { lat: 52.52, lon: 13.405 }
+radiusKm: 16
+zoom: 11
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: center, name: City center, lat: 52.52, lon: 13.405 }

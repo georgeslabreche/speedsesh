@@ -1,0 +1,9 @@
+name: Lisbon
+region: Europe
+timezone: Europe/Lisbon
+center: { lat: 38.7369, lon: -9.1427 }
+radiusKm: 12
+zoom: 12
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: center, name: City center, lat: 38.7369, lon: -9.1427 }

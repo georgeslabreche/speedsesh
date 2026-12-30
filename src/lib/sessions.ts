@@ -11,13 +11,18 @@ export function addDays(iso: string, days: number): string {
   return toIso(d);
 }
 
-/** Current date in the time zone of the city, so that a visitor abroad sees the correct day. */
-export function todayIn(timezone: string, now = new Date()): string {
-  return new Intl.DateTimeFormat('en-CA', { timeZone: timezone }).format(now);
+export type Moment = { date: string; time: string };
+
+/** Current date and 24-hour time in the city, so that a visitor abroad sees the correct day. */
+export function nowIn(timezone: string, now = new Date()): Moment {
+  return {
+    date: new Intl.DateTimeFormat('en-CA', { timeZone: timezone }).format(now),
+    time: new Intl.DateTimeFormat('en-GB', { timeZone: timezone, hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).format(now),
+  };
 }
 
-/** Each session between two dates, both included, in time order. The range is limited to 31 days. */
-export function occurrences(groups: Group[], from: string, to: string): Occurrence[] {
+/** Each session between two dates, both included, in time order. The range is limited to 31 days. A session before `now` is left out. */
+export function occurrences(groups: Group[], from: string, to: string, now?: Moment): Occurrence[] {
   const result: Occurrence[] = [];
   for (let date = from, n = 0; date <= to && n < 31; date = addDays(date, 1), n++) {
     const day = DAYS[toDate(date).getUTCDay()];
@@ -25,10 +30,13 @@ export function occurrences(groups: Group[], from: string, to: string): Occurren
       for (const session of group.sessions) if (session.day === day) result.push({ date, group, session });
     }
   }
-  return result.sort((a, b) => (a.date + a.session.time).localeCompare(b.date + b.session.time));
+  return result
+    .filter((o) => !now || o.date + o.session.time >= now.date + now.time)
+    .sort((a, b) => (a.date + a.session.time).localeCompare(b.date + b.session.time));
 }
 
-export function formatTime(time: string): string {
+export function formatTime(time: string, use24Hours = false): string {
+  if (use24Hours) return time;
   const [h, m] = time.split(':').map(Number);
   return `${h % 12 || 12}:${String(m).padStart(2, '0')} ${h < 12 ? 'AM' : 'PM'}`;
 }

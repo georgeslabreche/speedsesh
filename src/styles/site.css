@@ -29,17 +29,27 @@ main > * { min-width: 0; }
 main.wide { max-width: 90rem; }
 footer { border-top: 1px solid var(--line); padding: 1.5rem 1rem; color: var(--muted); font-size: 0.9rem; display: grid; gap: 0.5rem; }
 
-/* Home: the hero is a piece of track with lane lines. */
-.hero { color: #fff; padding: clamp(2rem, 9vw, 4.5rem) clamp(1.25rem, 6vw, 3rem); border-radius: 0.5rem; display: grid; gap: 0.75rem;
-  padding-bottom: clamp(6.5rem, 16vw, 8.5rem);
-  background: repeating-linear-gradient(0deg, transparent 0 1.2rem, #ffffffb3 1.2rem 1.3rem) bottom / 100% 5.2rem no-repeat, var(--track-dark); }
-.hero h1 { font-size: clamp(2.5rem, 10vw, 4.5rem); }
+/* Home: the banner shows a race on a track. */
+main.home { max-width: 70rem; }
+.hero { color: #fff; background: var(--track-dark); border-radius: 0.5rem; padding: clamp(1.25rem, 4vw, 2.5rem); display: grid; gap: 1.5rem; align-items: center; }
+.hero > * { min-width: 0; }
+.hero > div:first-child { display: grid; gap: 0.75rem; }
+.race { position: relative; }
+.race svg { display: block; width: 100%; height: auto; overflow: visible; }
+.race button { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); min-height: 2.25rem; padding: 0.3rem 0.9rem; font-size: 0.95rem; border-color: #fff; }
+.figure path { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.figure .outline { stroke: #18211e; stroke-width: 4.6; }
+.figure .body { stroke: #fff; stroke-width: 2.6; }
+.figure circle { fill: #fff; stroke: #18211e; stroke-width: 1; }
+.winner .body { stroke: #ffd23f; }
+.winner circle { fill: #ffd23f; }
+.hero h1 { font-size: clamp(2.25rem, 6vw, 3.75rem); }
 .hero p { font-size: 1.15rem; max-width: 30rem; }
-.cities { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.75rem; }
-.city { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0.25rem 1rem; padding: 1.1rem; background: var(--card); border: 2px solid var(--track); border-radius: 0.5rem; text-decoration: none; color: var(--ink); }
-.city strong { font: 700 1.75rem/1.1 var(--display); }
+.region { display: grid; gap: 0.75rem; margin-top: 0.5rem; }
+.cities { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr)); gap: 0.6rem; }
+.city { display: flex; justify-content: center; flex-wrap: wrap; flex-direction: column; gap: 0.15rem; padding: 0.8rem 1rem; height: 100%; background: var(--card); border: 2px solid var(--track); border-radius: 0.5rem; text-decoration: none; color: var(--ink); }
+.city strong { font: 700 1.5rem/1.1 var(--display); }
 .city:hover { background: var(--track); color: #fff; }
-.planned { color: var(--muted); }
 
 /* Forms. The 1rem font size prevents zoom on iOS. */
 label { display: grid; gap: 0.25rem; font-weight: 600; font-size: 0.95rem; min-width: 0; }
@@ -56,9 +66,9 @@ button { min-height: 2.75rem; padding: 0.55rem 1rem; border: 1px solid var(--ink
 .popup .here { border-top: 1px solid var(--line); margin-top: 0.4rem; padding-top: 0.5rem; }
 .popup .here p { margin: 0; }
 .popup a { color: var(--track-dark); }
-.directions, .popup .directions { justify-self: start; padding: 0.55rem 1rem; border-radius: 0.35rem; background: var(--ink); color: #fff; font-weight: 600; text-align: center; text-decoration: none; }
-.directions:hover { background: var(--track-dark); }
-.popup .directions { justify-self: stretch; margin-top: 0.5rem; }
+.directions, .popup .directions { justify-self: start; padding: 0.2rem 0.7rem; border: 1px solid #7d8a84; border-radius: 0.35rem; background: #fff; color: var(--ink); font-weight: 600; font-size: 0.9rem; text-decoration: none; white-space: nowrap; }
+.directions:hover, .popup .directions:hover { border-color: var(--track-dark); color: var(--track-dark); }
+.popup .directions { margin-top: 0.4rem; }
 .legend { list-style: none; margin: 0; padding: 0.5rem 0 0; display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; font-size: 0.9rem; }
 .legend li { display: flex; align-items: center; gap: 0.4rem; }
 .dot { width: 1rem; height: 1rem; border-radius: 50%; background: #4a5a55; }
@@ -81,6 +91,10 @@ button { min-height: 2.75rem; padding: 0.55rem 1rem; border: 1px solid var(--ink
 .body { display: grid; gap: 0.5rem; }
 .club { display: flex; gap: 0.75rem; align-items: center; }
 .logo { width: 3.5rem; height: 3.5rem; flex: none; object-fit: contain; border-radius: 0.35rem; }
+.social { display: flex; flex: none; margin-left: auto; }
+.social a { display: grid; place-items: center; width: 2.4rem; height: 2.4rem; color: var(--ink); border-radius: 0.35rem; }
+.social a:hover { background: var(--paper); color: var(--track-dark); }
+.social svg { width: 1.25rem; height: 1.25rem; fill: currentColor; }
 .initials { display: grid; place-items: center; background: var(--ink); color: #fff; font: 700 1.1rem/1 var(--display); }
 .venues { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.75rem; }
 .venues li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.4rem 1rem; }
@@ -100,11 +114,13 @@ button { min-height: 2.75rem; padding: 0.55rem 1rem; border: 1px solid var(--ink
 .empty { padding: 1rem; background: var(--card); border-radius: 0.5rem; }
 
 @media (min-width: 40rem) {
+  .cities { grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr)); }
   #map { height: 36vh; }
   .trip { grid-template-columns: 10rem 10rem minmax(12rem, 1fr) auto; }
   .session { grid-template-columns: 6.5rem 1fr; }
 }
 @media (min-width: 60rem) {
+  .hero { grid-template-columns: 1fr 1.15fr; }
   .layout { grid-template-columns: minmax(24rem, 34rem) 1fr; align-items: start; }
   .map-wrap { order: 0; position: sticky; top: 1rem; }
   #map { height: calc(100vh - 4.5rem); }

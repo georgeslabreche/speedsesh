@@ -1,0 +1,18 @@
+name: New Orleans
+region: United States
+timezone: America/Chicago
+center: { lat: 29.965, lon: -90.09 }
+radiusKm: 15
+zoom: 12
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: french-quarter, name: French Quarter, lat: 29.9584, lon: -90.0644 }
+  - { id: cbd, name: Central Business District, lat: 29.9511, lon: -90.0715 }
+  - { id: warehouse-district, name: Warehouse District, lat: 29.9437, lon: -90.0686 }
+  - { id: garden-district, name: Garden District, lat: 29.9287, lon: -90.0843 }
+  - { id: marigny-bywater, name: Marigny and Bywater, lat: 29.9634, lon: -90.0459 }
+  - { id: treme, name: Tremé, lat: 29.9661, lon: -90.0723 }
+  - { id: mid-city, name: Mid-City, lat: 29.9733, lon: -90.0966 }
+  - { id: uptown, name: Uptown and Audubon, lat: 29.9352, lon: -90.1204 }
+  - { id: lakeview, name: Lakeview, lat: 30.0044, lon: -90.1053 }
+  - { id: metairie, name: Metairie, lat: 29.9978, lon: -90.1779 }

@@ -1,0 +1,9 @@
+name: Madrid
+region: Europe
+timezone: Europe/Madrid
+center: { lat: 40.43, lon: -3.69 }
+radiusKm: 13
+zoom: 12
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: center, name: City center, lat: 40.43, lon: -3.69 }

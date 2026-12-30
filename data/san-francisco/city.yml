@@ -1,0 +1,9 @@
+name: San Francisco
+region: United States
+timezone: America/Los_Angeles
+center: { lat: 37.765, lon: -122.44 }
+radiusKm: 10
+zoom: 12
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: center, name: City center, lat: 37.765, lon: -122.44 }

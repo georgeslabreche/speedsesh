@@ -1,0 +1,9 @@
+name: Montevideo
+region: South America
+timezone: America/Montevideo
+center: { lat: -34.88, lon: -56.16 }
+radiusKm: 12
+zoom: 12
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: center, name: City center, lat: -34.88, lon: -56.16 }

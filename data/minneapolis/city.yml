@@ -1,0 +1,9 @@
+name: Minneapolis
+region: United States
+timezone: America/Chicago
+center: { lat: 44.97, lon: -93.23 }
+radiusKm: 14
+zoom: 12
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: center, name: City center, lat: 44.97, lon: -93.23 }

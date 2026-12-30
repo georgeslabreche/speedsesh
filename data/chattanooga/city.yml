@@ -1,0 +1,9 @@
+name: Chattanooga
+region: United States
+timezone: America/New_York
+center: { lat: 35.0456, lon: -85.3097 }
+radiusKm: 15
+zoom: 12
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: center, name: City center, lat: 35.0456, lon: -85.3097 }

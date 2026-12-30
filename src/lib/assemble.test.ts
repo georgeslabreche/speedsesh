@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { assembleTracks } from './assemble';
+import { assembleTracks, requireNear } from './assemble';
 import type { Group, SiteTrack } from './schema';
 
 const track = (id: string): SiteTrack => ({
@@ -23,5 +23,13 @@ describe('assembleTracks', () => {
   });
   it('fails when a correction has no track', () => {
     expect(() => assembleTracks([track('a')], [], { b: {} }, [])).toThrow('unknown track: b');
+  });
+});
+
+describe('requireNear', () => {
+  const center = { lat: 40, lon: -73 };
+  it('accepts a point in the city and rejects a wrong coordinate', () => {
+    expect(() => requireNear(center, 20, [{ id: 'a', lat: 40.1, lon: -73 }])).not.toThrow();
+    expect(() => requireNear(center, 20, [{ id: 'a', lat: 40, lon: 73 }])).toThrow('a is too far');
   });
 });

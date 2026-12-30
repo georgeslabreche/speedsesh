@@ -1,0 +1,9 @@
+name: Denver
+region: United States
+timezone: America/Denver
+center: { lat: 39.7392, lon: -104.97 }
+radiusKm: 15
+zoom: 12
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: center, name: City center, lat: 39.7392, lon: -104.97 }

@@ -17,8 +17,9 @@ The site has no database. Each city has a folder in `data/`. The build reads the
 2. Copy an entry in `groups.yml` and change the values.
 3. Set `visitors` to `welcome`, `members` or `unknown`. Use `unknown` when the club does not state a rule.
 4. Do not include `cost` when the club does not state it.
-5. Use a 24-hour time in quotation marks, for example `"18:30"`.
-6. Set `source` to the page that states the schedule. Set `lastChecked` to the date of the check.
+5. Add the `social` addresses of the club for `instagram`, `facebook` and `x`. Leave out a network when the club has no profile there.
+6. Use a 24-hour time in quotation marks, for example `"18:30"`.
+7. Set `source` to the page that states the schedule. Set `lastChecked` to the date of the check.
 
 Put the logo in `public/logos/` as a PNG file. Take the logo from the website of the club and record that page in `logo.source`. Remove the logo if the club requests it.
 
@@ -26,13 +27,20 @@ Put the logo in `public/logos/` as a PNG file. Take the logo from the website of
 
 Add the track id and the new values to `corrections.yml`. Do not edit `tracks.json`, because the next import replaces it.
 
+## Add a city
+
+1. Create `data/<city>/city.yml`. Set the center, the radius in kilometers, the region and the time zone.
+2. Run the import for the city.
+3. Create `groups.yml`. Use `groups: []` when no club is known.
+4. Run `npm run build` to check the files.
+
 ## Update the imported tracks
 
 ```sh
-npm run import:tracks
+npm run import:tracks -- boston chicago
 ```
 
-The import uses OpenStreetMap, the NYC Parks running track directory and the NYC Athletic Facilities dataset. It applies these rules:
+The import uses OpenStreetMap. For New York it also uses the NYC Parks running track directory and the NYC Athletic Facilities dataset. It applies these rules:
 
 - An outdoor track must be at least about 200 meters long. This removes playground and schoolyard loops.
 - A small track in a playground is not included.

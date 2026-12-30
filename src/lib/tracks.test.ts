@@ -39,6 +39,12 @@ describe('isRunningTrack by sport', () => {
   });
 });
 
+describe('isRunningTrack by length', () => {
+  it('drops a long path that is tagged as a track', () => {
+    expect(isRunningTrack(shape(1, 40, -73, 0.005))).toBe(false);
+  });
+});
+
 describe('isLongEnough', () => {
   const track = (half: number, over = {}) => ({ ...fromOsm(shape(1, 40, -73, half), []), ...over });
   it('drops a playground loop and keeps a 200-meter track', () => {

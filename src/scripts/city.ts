@@ -6,8 +6,9 @@ import { setWorkerUrl } from 'maplibre-gl';
 import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url';
 import { distanceMeters, type Point } from '../lib/geo';
 import type { City, Group, SiteTrack } from '../lib/schema';
-import { addDays, formatDate, formatTime, occurrences, todayIn, type Occurrence } from '../lib/sessions';
+import { addDays, formatDate, formatTime, nowIn, occurrences, type Occurrence } from '../lib/sessions';
 import { correctionLink } from '../lib/contact';
+import { NETWORKS } from '../lib/social';
 import { RUNNER_SVG } from '../lib/runner';
 import { el } from './dom';
 
@@ -32,12 +33,13 @@ let shown = PAGE;
 // State from the URL
 const query = new URLSearchParams(location.search);
 const isDate = (v: string | null): v is string => /^\d{4}-\d{2}-\d{2}$/.test(v ?? '') && !Number.isNaN(Date.parse(v!));
-const today = todayIn(city.timezone);
+const { date: today } = nowIn(city.timezone);
+const metric = city.region !== 'United States';
 const from = query.get('from');
 const to = query.get('to');
 field(trip, 'from').value = isDate(from) ? from : today;
 field(trip, 'to').value = isDate(to) ? to : addDays(field(trip, 'from').value, 6);
-if (query.get('show') === 'tracks') tab = 'tracks';
+if (query.get('show') === 'tracks' || !groups.length) tab = 'tracks';
 for (const name of ['setting', 'access', 'size']) {
   const select = field(filters, name) as HTMLSelectElement;
   if (query.has(name) && [...select.options].some((o) => o.value === query.get(name))) select.value = query.get(name)!;
@@ -58,10 +60,10 @@ if (document.createElement('canvas').getContext('webgl2')) {
 const markers = L.layerGroup().addTo(map);
 const startMarker = L.layerGroup().addTo(map);
 
-const miles = (p: Point) => (start ? distanceMeters(start, p) / 1609.344 : null);
 const distanceText = (p: Point) => {
-  const d = miles(p);
-  return d === null ? null : `${d < 10 ? d.toFixed(1) : Math.round(d)} miles away`;
+  if (!start) return null;
+  const d = distanceMeters(start, p) / (metric ? 1000 : 1609.344);
+  return `${d < 10 ? d.toFixed(1) : Math.round(d)} ${metric ? 'km' : 'miles'} away`;
 };
 const directions = (t: SiteTrack) => `https://www.google.com/maps/dir/?api=1&destination=${t.lat},${t.lon}`;
 const link = (href: string, text: string, className = '') =>
@@ -97,18 +99,31 @@ function logo(g: Group) {
   return el('span', { class: 'logo initials', 'aria-hidden': 'true' }, g.name.split(' ').map((w) => w[0]).join('').slice(0, 4));
 }
 
+/** One icon for each social profile of the club, or nothing. */
+function socialIcons(g: Group) {
+  const found = NETWORKS.filter(({ id }) => g.social?.[id]);
+  if (!found.length) return null;
+  return el('span', { class: 'social' }, ...found.map(({ id, label, path }) => {
+    const a = link(g.social![id]!, '');
+    a.setAttribute('aria-label', `${g.name} on ${label}`);
+    a.title = label;
+    a.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${path}"/></svg>`;
+    return a;
+  }));
+}
+
 const VISITORS = { welcome: 'Visitors welcome', members: 'Members only', unknown: 'Ask if visitors can join' };
 
 function sessionCard({ group, session }: Occurrence) {
   const venues = session.tracks.map((id) => trackById.get(id)!);
   const one = venues.length === 1;
   return el('article', { class: 'card session' },
-    el('p', { class: 'time' }, formatTime(session.time)),
+    el('p', { class: 'time' }, formatTime(session.time, metric)),
     el('div', { class: 'body' },
       el('div', { class: 'club' }, logo(group), el('div', {},
         el('h3', {}, group.name),
         el('p', {}, session.workout),
-      )),
+      ), socialIcons(group)),
       el('ul', { class: 'venues' }, ...venues.map((t) => el('li', {},
         el('span', {}, el('strong', {}, t.name), distanceText(t) && ` ${distanceText(t)}`),
         directionsButton(t),
@@ -120,7 +135,8 @@ function sessionCard({ group, session }: Occurrence) {
       session.note && el('p', {}, session.note),
       el('p', {}, group.cost ? `Cost: ${group.cost}.`.replace('..', '.') : 'Cost: not stated by the club.'),
       el('p', { class: 'check' },
-        'Schedules change. Please check the ', link(group.website, `${group.name} website`), ' before you go.',
+        'Schedules change. Please check the ', link(group.website, `${group.name} website`),
+        ' before you go.',
       ),
       el('p', { class: 'meta' },
         `We checked this on ${group.lastChecked}. `, link(group.source, 'Source'), '. ',
@@ -147,7 +163,7 @@ function trackCard(t: SiteTrack) {
     t.access === 'unknown' && el('p', {}, 'Many school tracks are closed to the public. Check before you go.'),
     t.notice && el('p', { class: 'notice' }, t.notice),
     here.length
-      ? el('div', { class: 'here' }, el('strong', {}, 'Clubs that run here'), ...here.map((g) => el('p', {}, logo(g), link(g.website, g.name))))
+      ? el('div', { class: 'here' }, el('strong', {}, 'Clubs that run here'), ...here.map((g) => el('p', {}, logo(g), link(g.website, g.name), socialIcons(g))))
       : el('div', { class: 'start' },
           el('strong', {}, 'No known club runs here.'),
           el('p', {}, 'Be the first. Pick a day, invite a few runners and start a weekly track meetup.'),
@@ -160,7 +176,7 @@ function trackCard(t: SiteTrack) {
   );
 }
 
-const byDistance = (a: SiteTrack, b: SiteTrack) => (start ? miles(a)! - miles(b)! : a.name.localeCompare(b.name));
+const byDistance = (a: SiteTrack, b: SiteTrack) => (start ? distanceMeters(start, a) - distanceMeters(start, b) : a.name.localeCompare(b.name));
 
 function filteredTracks() {
   const [setting, access, size] = ['setting', 'access', 'size'].map((n) => field(filters, n).value);
@@ -212,12 +228,14 @@ function render() {
   document.querySelectorAll<HTMLButtonElement>('[data-tab]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.tab === tab)));
   if (tab === 'sessions') {
     const [first, last] = [field(trip, 'from').value, field(trip, 'to').value];
-    const found = first && last ? occurrences(groups, first, last) : [];
+    const found = first && last ? occurrences(groups, first, last, nowIn(city.timezone)) : [];
     const days = Map.groupBy(found, (o) => o.date);
     list.replaceChildren(
       ...(found.length
         ? [...days].map(([date, items]) => el('section', { class: 'day' }, el('h2', {}, formatDate(date)), ...items.map(sessionCard)))
-        : [el('p', { class: 'empty' }, last < first
+        : [el('p', { class: 'empty' }, !groups.length
+            ? `We do not know a club with a track session in ${city.name} yet. Find a track to run on your own.`
+            : last < first
             ? 'The last day is before the first day. Change one of the dates.'
             : 'No known club meets on a track on these days. Add a day to your visit, or find a track to run on your own.')]),
     );

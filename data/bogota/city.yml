@@ -1,0 +1,9 @@
+name: Bogotá
+region: South America
+timezone: America/Bogota
+center: { lat: 4.66, lon: -74.09 }
+radiusKm: 16
+zoom: 11
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: center, name: City center, lat: 4.66, lon: -74.09 }

@@ -42,6 +42,8 @@ export type Track = {
 const FULL_SIZE_DIAGONAL = 160;
 /** Shapes with a smaller diagonal are map noise. */
 const MINIMUM_DIAGONAL = 15;
+/** Shapes with a larger diagonal are running paths, not tracks. */
+const MAXIMUM_DIAGONAL = 350;
 /** Diagonal, in meters, of the smallest outdoor track that the site shows. It agrees with a 200 m loop. */
 const MINIMUM_OUTDOOR_DIAGONAL = 90;
 const MINIMUM_OUTDOOR_MILES = 0.12;
@@ -63,7 +65,8 @@ const round = (n: number) => Number(n.toFixed(5));
 
 /** True for a running track. False for an event area, or for a track of another sport such as cycling. */
 export function isRunningTrack(e: OsmElement): boolean {
-  if (e.tags.leisure !== 'track' || !e.bounds || diagonal(e.bounds) < MINIMUM_DIAGONAL) return false;
+  if (e.tags.leisure !== 'track' || !e.bounds) return false;
+  if (diagonal(e.bounds) < MINIMUM_DIAGONAL || diagonal(e.bounds) > MAXIMUM_DIAGONAL) return false;
   if (e.tags.sport && !/running|athletics/.test(e.tags.sport)) return false;
   return !e.tags.athletics || e.tags.athletics === 'running';
 }

@@ -1,3 +1,4 @@
+import { distanceMeters, type Point } from './geo';
 import type { Group, SiteTrack } from './schema';
 
 function requireUnique(kind: string, ids: string[]) {
@@ -28,4 +29,11 @@ export function assembleTracks(
     }
   }
   return tracks.map((t) => ({ ...t, ...corrections[t.id] }));
+}
+
+/** Fails when a point is far from the city, which usually means that a coordinate is wrong. */
+export function requireNear(center: Point, radiusKm: number, points: (Point & { id: string })[]) {
+  for (const p of points) {
+    if (distanceMeters(center, p) > radiusKm * 1000) throw new Error(`${p.id} is too far from the city`);
+  }
 }

@@ -1,6 +1,8 @@
 name: New York City
+region: United States
 timezone: America/New_York
 center: { lat: 40.73, lon: -73.95 }
+radiusKm: 30
 zoom: 11
 # Start points for a visitor who does not share a location. Coordinates are approximate.
 areas:

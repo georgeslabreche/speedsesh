@@ -1,0 +1,47 @@
+{
+ "tracks": [
+  {
+   "id": "osm-relation-12393384",
+   "name": "Unnamed track",
+   "lat": 35.1893,
+   "lon": -111.65058,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/12393384",
+   "lanes": 8
+  },
+  {
+   "id": "osm-relation-13154735",
+   "name": "Sinagua Middle School",
+   "lat": 35.19701,
+   "lon": -111.60506,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/13154735",
+   "lanes": 6
+  },
+  {
+   "id": "osm-relation-8467460",
+   "name": "Unnamed track",
+   "lat": 35.21536,
+   "lon": -111.6251,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/8467460",
+   "lanes": 8
+  },
+  {
+   "id": "osm-way-191173562",
+   "name": "Unnamed track",
+   "lat": 35.20625,
+   "lon": -111.64949,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/191173562"
+  }
+ ]
+}

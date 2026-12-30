@@ -1,0 +1,9 @@
+name: Houston
+region: United States
+timezone: America/Chicago
+center: { lat: 29.7604, lon: -95.3698 }
+radiusKm: 22
+zoom: 11
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: center, name: City center, lat: 29.7604, lon: -95.3698 }

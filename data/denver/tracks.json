@@ -1,0 +1,523 @@
+{
+ "tracks": [
+  {
+   "id": "osm-relation-12356728",
+   "name": "Track near West Middle School",
+   "lat": 39.62305,
+   "lon": -104.92528,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/12356728",
+   "lanes": 6
+  },
+  {
+   "id": "osm-relation-13302727",
+   "name": "Aurora Central High School",
+   "lat": 39.73142,
+   "lon": -104.84786,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/13302727",
+   "lanes": 8
+  },
+  {
+   "id": "osm-relation-13344036",
+   "name": "Adams City High School",
+   "lat": 39.8284,
+   "lon": -104.89814,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/13344036"
+  },
+  {
+   "id": "osm-relation-13647825",
+   "name": "Montbello Central Park",
+   "lat": 39.78478,
+   "lon": -104.82468,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/13647825"
+  },
+  {
+   "id": "osm-relation-15861069",
+   "name": "Abraham Lincoln High School",
+   "lat": 39.67773,
+   "lon": -105.02574,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/15861069"
+  },
+  {
+   "id": "osm-relation-17513725",
+   "name": "Wheat Ridge High School Track",
+   "lat": 39.76528,
+   "lon": -105.10375,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/17513725"
+  },
+  {
+   "id": "osm-relation-17520047",
+   "name": "North Arvada Middle School",
+   "lat": 39.82952,
+   "lon": -105.07457,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/17520047"
+  },
+  {
+   "id": "osm-relation-17520450",
+   "name": "Arvada High School",
+   "lat": 39.81627,
+   "lon": -105.08677,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/17520450"
+  },
+  {
+   "id": "osm-relation-1942073",
+   "name": "Track near Batting Cages",
+   "lat": 39.6953,
+   "lon": -105.0769,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/1942073"
+  },
+  {
+   "id": "osm-relation-19743128",
+   "name": "Unnamed track",
+   "lat": 39.85486,
+   "lon": -105.0369,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/19743128",
+   "surface": "gravel"
+  },
+  {
+   "id": "osm-relation-19748940",
+   "name": "Unnamed track",
+   "lat": 39.82857,
+   "lon": -105.03312,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/19748940"
+  },
+  {
+   "id": "osm-relation-19972297",
+   "name": "Skyview High School",
+   "lat": 39.85736,
+   "lon": -104.9552,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/19972297"
+  },
+  {
+   "id": "osm-relation-20403475",
+   "name": "Unnamed track",
+   "lat": 39.79641,
+   "lon": -104.87967,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/20403475",
+   "lanes": 8
+  },
+  {
+   "id": "osm-relation-21427901",
+   "name": "CMS Track & Field",
+   "lat": 39.62692,
+   "lon": -104.87736,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/21427901"
+  },
+  {
+   "id": "osm-relation-2879932",
+   "name": "Overland Campus",
+   "lat": 39.67952,
+   "lon": -104.84565,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/2879932"
+  },
+  {
+   "id": "osm-relation-2880045",
+   "name": "Overland Campus",
+   "lat": 39.68095,
+   "lon": -104.8388,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/2880045"
+  },
+  {
+   "id": "osm-relation-3157211",
+   "name": "George Washington High School",
+   "lat": 39.70635,
+   "lon": -104.91695,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/3157211",
+   "surface": "asphalt"
+  },
+  {
+   "id": "osm-relation-3696943",
+   "name": "Manual High School",
+   "lat": 39.75537,
+   "lon": -104.96777,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/3696943",
+   "lanes": 4
+  },
+  {
+   "id": "osm-relation-3719915",
+   "name": "Track near CCCS Administration",
+   "lat": 39.72697,
+   "lon": -104.88101,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/3719915"
+  },
+  {
+   "id": "osm-relation-3751934",
+   "name": "Track near Harvard Gulch North Park",
+   "lat": 39.67581,
+   "lon": -104.97992,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/3751934",
+   "surface": "dirt/sand"
+  },
+  {
+   "id": "osm-relation-3751979",
+   "name": "Unnamed track",
+   "lat": 39.6892,
+   "lon": -104.96566,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/3751979",
+   "surface": "asphalt",
+   "lit": true
+  },
+  {
+   "id": "osm-relation-3769486",
+   "name": "Track near Englewood High School",
+   "lat": 39.64643,
+   "lon": -104.98003,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/3769486",
+   "surface": "asphalt"
+  },
+  {
+   "id": "osm-relation-4185284",
+   "name": "North High School Running Track",
+   "lat": 39.76071,
+   "lon": -105.02121,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/4185284",
+   "surface": "tartan",
+   "lanes": 8
+  },
+  {
+   "id": "osm-relation-4429643",
+   "name": "William C. Hinkley High School",
+   "lat": 39.73348,
+   "lon": -104.80784,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/4429643",
+   "lanes": 8
+  },
+  {
+   "id": "osm-relation-5291122",
+   "name": "Goddard Middle School",
+   "lat": 39.61499,
+   "lon": -105.03751,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/5291122"
+  },
+  {
+   "id": "osm-relation-7390804",
+   "name": "West Denver High School",
+   "lat": 39.73242,
+   "lon": -104.99527,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/7390804"
+  },
+  {
+   "id": "osm-relation-8466346",
+   "name": "Gateway High School",
+   "lat": 39.6903,
+   "lon": -104.81641,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/8466346"
+  },
+  {
+   "id": "osm-way-1007804502",
+   "name": "Kearney Middle School",
+   "lat": 39.80823,
+   "lon": -104.91496,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1007804502"
+  },
+  {
+   "id": "osm-way-1022314413",
+   "name": "Unnamed track",
+   "lat": 39.84446,
+   "lon": -105.01767,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1022314413"
+  },
+  {
+   "id": "osm-way-1027240756",
+   "name": "Mullen High School",
+   "lat": 39.65066,
+   "lon": -105.03791,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1027240756"
+  },
+  {
+   "id": "osm-way-1165703042",
+   "name": "Addenbrooke Classical Academy",
+   "lat": 39.64595,
+   "lon": -105.07293,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1165703042"
+  },
+  {
+   "id": "osm-way-136978122",
+   "name": "Bear Creek High School",
+   "lat": 39.65875,
+   "lon": -105.10659,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/136978122",
+   "surface": "paved"
+  },
+  {
+   "id": "osm-way-143160754",
+   "name": "Alameda High School",
+   "lat": 39.69346,
+   "lon": -105.08234,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/143160754"
+  },
+  {
+   "id": "osm-way-143492507",
+   "name": "Carmody Middle School",
+   "lat": 39.67907,
+   "lon": -105.10675,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/143492507",
+   "surface": "asphalt"
+  },
+  {
+   "id": "osm-way-1454019380",
+   "name": "Unnamed track",
+   "lat": 39.63718,
+   "lon": -104.94331,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1454019380"
+  },
+  {
+   "id": "osm-way-217822816",
+   "name": "Stutler Bowl",
+   "lat": 39.62987,
+   "lon": -104.88363,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/217822816",
+   "surface": "asphalt"
+  },
+  {
+   "id": "osm-way-277481407",
+   "name": "Unnamed track",
+   "lat": 39.74267,
+   "lon": -104.95786,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/277481407"
+  },
+  {
+   "id": "osm-way-297465494",
+   "name": "Hamilton Middle School",
+   "lat": 39.65903,
+   "lon": -104.8929,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/297465494"
+  },
+  {
+   "id": "osm-way-297466140",
+   "name": "Holm Elementary School",
+   "lat": 39.65775,
+   "lon": -104.8935,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/297466140"
+  },
+  {
+   "id": "osm-way-333926495",
+   "name": "Track near Creighton Middle School",
+   "lat": 39.7159,
+   "lon": -105.10604,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/333926495"
+  },
+  {
+   "id": "osm-way-333926516",
+   "name": "Jeffco Stadium",
+   "lat": 39.72178,
+   "lon": -105.10806,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/333926516"
+  },
+  {
+   "id": "osm-way-335167225",
+   "name": "Unnamed track",
+   "lat": 39.73015,
+   "lon": -105.10552,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/335167225"
+  },
+  {
+   "id": "osm-way-342661118",
+   "name": "Westminster High School",
+   "lat": 39.82311,
+   "lon": -105.04271,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/342661118"
+  },
+  {
+   "id": "osm-way-354119871",
+   "name": "Unnamed track",
+   "lat": 39.63928,
+   "lon": -105.02769,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/354119871",
+   "surface": "rubber"
+  },
+  {
+   "id": "osm-way-358986545",
+   "name": "Everitt Middle School",
+   "lat": 39.7723,
+   "lon": -105.10817,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/358986545"
+  },
+  {
+   "id": "osm-way-415592585",
+   "name": "John F Kennedy High School Track",
+   "lat": 39.66127,
+   "lon": -105.07023,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/415592585"
+  },
+  {
+   "id": "osm-way-449112610",
+   "name": "Adams 12 Five Star Stadium",
+   "lat": 39.86625,
+   "lon": -104.97536,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/449112610"
+  },
+  {
+   "id": "osm-way-48163158",
+   "name": "STEM Launch",
+   "lat": 39.86753,
+   "lon": -105.00338,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/48163158"
+  },
+  {
+   "id": "osm-way-953886797",
+   "name": "Cory Elementary School",
+   "lat": 39.68796,
+   "lon": -104.94719,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/953886797",
+   "surface": "dirt",
+   "lit": false
+  },
+  {
+   "id": "osm-way-993997823",
+   "name": "Adams City Middle School",
+   "lat": 39.82914,
+   "lon": -104.93445,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/993997823"
+  }
+ ]
+}

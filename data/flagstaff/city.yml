@@ -1,0 +1,9 @@
+name: Flagstaff
+region: United States
+timezone: America/Phoenix
+center: { lat: 35.1983, lon: -111.6513 }
+radiusKm: 9
+zoom: 13
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: center, name: City center, lat: 35.1983, lon: -111.6513 }

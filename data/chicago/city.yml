@@ -1,0 +1,9 @@
+name: Chicago
+region: United States
+timezone: America/Chicago
+center: { lat: 41.8781, lon: -87.6598 }
+radiusKm: 22
+zoom: 11
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: center, name: City center, lat: 41.8781, lon: -87.6598 }

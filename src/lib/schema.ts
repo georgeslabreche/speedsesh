@@ -36,6 +36,11 @@ export const groupSchema = z.strictObject({
   name: z.string(),
   website: url,
   logo: z.strictObject({ file: z.string(), source: url, background: z.string().optional() }).optional(),
+  social: z.strictObject({
+    instagram: z.string().regex(/^https:\/\/www\.instagram\.com\/[A-Za-z0-9_.]+\/$/).optional(),
+    facebook: z.string().regex(/^https:\/\/www\.facebook\.com\/[A-Za-z0-9_.\/-]+$/).optional(),
+    x: z.string().regex(/^https:\/\/x\.com\/[A-Za-z0-9_]{1,15}$/).optional(),
+  }).optional(),
   visitors: z.enum(['welcome', 'members', 'unknown']),
   visitorNote: z.string().optional(),
   cost: z.string().optional(),
@@ -44,10 +49,14 @@ export const groupSchema = z.strictObject({
   sessions: z.array(sessionSchema).min(1),
 });
 
+export const REGIONS = ['United States', 'Europe', 'South America'] as const;
+
 export const citySchema = z.strictObject({
   name: z.string(),
+  region: z.enum(REGIONS),
   timezone: z.string(),
   center: z.strictObject(place),
+  radiusKm: z.number().positive(),
   zoom: z.number(),
   areas: z.array(z.strictObject({ id: z.string(), name: z.string(), ...place })),
 });

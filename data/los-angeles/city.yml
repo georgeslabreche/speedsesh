@@ -1,0 +1,9 @@
+name: Los Angeles
+region: United States
+timezone: America/Los_Angeles
+center: { lat: 34.0522, lon: -118.32 }
+radiusKm: 25
+zoom: 11
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: center, name: City center, lat: 34.0522, lon: -118.32 }

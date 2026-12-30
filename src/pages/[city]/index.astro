@@ -7,6 +7,9 @@ export async function getStaticPaths() {
   return (await loadCities()).map((data) => ({ params: { city: data.id }, props: data }));
 }
 const { id, city, groups, tracks } = Astro.props;
+// Most cities have no official list of public tracks, so their list starts with all tracks.
+const startPublic = tracks.filter((t) => t.access === 'public').length >= 15;
+const use24Hours = city.region !== 'United States';
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const payload = JSON.stringify({ id, city, groups, tracks, base }).replace(/</g, '\\u003c');
 ---
@@ -34,13 +37,13 @@ const payload = JSON.stringify({ id, city, groups, tracks, base }).replace(/</g,
       </div>
       <form id="filters" class="filters" hidden>
         <label>Setting <select name="setting"><option value="">Outdoor and indoor</option><option value="outdoor">Outdoor</option><option value="indoor">Indoor</option><option value="unknown">Not confirmed</option></select></label>
-        <label>Access <select name="access"><option value="public">Public</option><option value="private">Private</option><option value="unknown">Not confirmed</option><option value="">All</option></select></label>
+        <label>Access <select name="access">{!startPublic && <option value="">All</option>}<option value="public">Public</option><option value="private">Private</option><option value="unknown">Not confirmed</option>{startPublic && <option value="">All</option>}</select></label>
         <label>Size <select name="size"><option value="">All sizes</option><option value="full">Full size</option><option value="small">Small</option></select></label>
       </form>
       <div id="list"></div>
       <noscript>
         <p>Turn on JavaScript for the map and distances. These are the weekly sessions:</p>
-        <ul>{groups.map((g) => g.sessions.map((s) => <li><a href={g.website}>{g.name}</a>: {s.day}, {formatTime(s.time)}, {tracks.find((t) => t.id === s.tracks[0])?.name}</li>))}</ul>
+        <ul>{groups.map((g) => g.sessions.map((s) => <li><a href={g.website}>{g.name}</a>: {s.day}, {formatTime(s.time, use24Hours)}, {tracks.find((t) => t.id === s.tracks[0])?.name}</li>))}</ul>
       </noscript>
     </section>
     <div class="map-wrap">

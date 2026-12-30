@@ -1,0 +1,19 @@
+name: Rio de Janeiro
+region: South America
+timezone: America/Sao_Paulo
+center: { lat: -22.95, lon: -43.23 }
+radiusKm: 18
+zoom: 11
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: centro, name: Centro, lat: -22.906, lon: -43.178 }
+  - { id: santa-teresa, name: Santa Teresa, lat: -22.922, lon: -43.188 }
+  - { id: flamengo, name: Flamengo, lat: -22.932, lon: -43.175 }
+  - { id: botafogo, name: Botafogo, lat: -22.951, lon: -43.184 }
+  - { id: copacabana, name: Copacabana, lat: -22.971, lon: -43.185 }
+  - { id: ipanema, name: Ipanema, lat: -22.984, lon: -43.203 }
+  - { id: leblon, name: Leblon, lat: -22.984, lon: -43.224 }
+  - { id: lagoa, name: Lagoa, lat: -22.971, lon: -43.211 }
+  - { id: tijuca, name: Tijuca, lat: -22.925, lon: -43.234 }
+  - { id: maracana, name: Maracanã, lat: -22.912, lon: -43.23 }
+  - { id: barra-da-tijuca, name: Barra da Tijuca, lat: -23.004, lon: -43.335 }

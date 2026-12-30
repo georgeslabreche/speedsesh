@@ -1,0 +1,9 @@
+name: Boulder
+region: United States
+timezone: America/Denver
+center: { lat: 40.015, lon: -105.2705 }
+radiusKm: 9
+zoom: 13
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: center, name: City center, lat: 40.015, lon: -105.2705 }

@@ -1,0 +1,344 @@
+{
+ "tracks": [
+  {
+   "id": "osm-relation-13969383",
+   "name": "Colegio Lincoln;Campo de Deportes del Colegio Lincoln",
+   "lat": -34.49106,
+   "lon": -58.48004,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/13969383",
+   "surface": "tartan",
+   "lanes": 6
+  },
+  {
+   "id": "osm-relation-13999661",
+   "name": "Pista de atletismo del Centro Municipal Monte Dorrego",
+   "lat": -34.66811,
+   "lon": -58.53761,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/13999661",
+   "lanes": 6
+  },
+  {
+   "id": "osm-relation-13999686",
+   "name": "Pista de Atletismo Parque Chacabuco",
+   "lat": -34.63549,
+   "lon": -58.44486,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/13999686"
+  },
+  {
+   "id": "osm-relation-13999704",
+   "name": "Unnamed track",
+   "lat": -34.67492,
+   "lon": -58.44,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/13999704",
+   "surface": "tartan",
+   "lanes": 3
+  },
+  {
+   "id": "osm-relation-13999705",
+   "name": "Unnamed track",
+   "lat": -34.6732,
+   "lon": -58.44033,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/13999705",
+   "surface": "tartan",
+   "lanes": 4
+  },
+  {
+   "id": "osm-relation-14021758",
+   "name": "Unnamed track",
+   "lat": -34.55636,
+   "lon": -58.49931,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/14021758",
+   "surface": "sand",
+   "lit": false
+  },
+  {
+   "id": "osm-relation-15538167",
+   "name": "Campo deportivo Ciudad Universitaria",
+   "lat": -34.54384,
+   "lon": -58.44299,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/15538167"
+  },
+  {
+   "id": "osm-relation-15671424",
+   "name": "Polideportivo Avellaneda",
+   "lat": -34.64605,
+   "lon": -58.47574,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/15671424"
+  },
+  {
+   "id": "osm-relation-15696769",
+   "name": "Unnamed track",
+   "lat": -34.66402,
+   "lon": -58.46346,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/15696769"
+  },
+  {
+   "id": "osm-relation-15896305",
+   "name": "Track near Plazoleta Rotarismo Argentino",
+   "lat": -34.56649,
+   "lon": -58.55813,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/15896305",
+   "surface": "grass"
+  },
+  {
+   "id": "osm-relation-16473065",
+   "name": "Unnamed track",
+   "lat": -34.71896,
+   "lon": -58.3856,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/16473065"
+  },
+  {
+   "id": "osm-relation-16473845",
+   "name": "Club Deportivo Español",
+   "lat": -34.65516,
+   "lon": -58.46332,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/16473845"
+  },
+  {
+   "id": "osm-relation-16694153",
+   "name": "Escuela de Cadetes de Policía Federal - Comisario General Juan Ángel Pirker",
+   "lat": -34.66821,
+   "lon": -58.46812,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/16694153"
+  },
+  {
+   "id": "osm-relation-16694160",
+   "name": "Parque General San Martín",
+   "lat": -34.68734,
+   "lon": -58.4163,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/16694160"
+  },
+  {
+   "id": "osm-relation-16694224",
+   "name": "Plaza República Árabe de Egipto",
+   "lat": -34.57178,
+   "lon": -58.40918,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/16694224"
+  },
+  {
+   "id": "osm-relation-18811975",
+   "name": "Centro Deportivo Municipal 1",
+   "lat": -34.60176,
+   "lon": -58.57732,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/18811975",
+   "lanes": 4
+  },
+  {
+   "id": "osm-relation-8778113",
+   "name": "Pista de Atletismo \"Delfo Cabrera\"",
+   "lat": -34.54528,
+   "lon": -58.45546,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/8778113"
+  },
+  {
+   "id": "osm-relation-8786750",
+   "name": "Instituto Superior de Educación Física 01 Doctor Enrique Romero Brest",
+   "lat": -34.54433,
+   "lon": -58.4569,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/8786750"
+  },
+  {
+   "id": "osm-relation-8972296",
+   "name": "Unnamed track",
+   "lat": -34.71637,
+   "lon": -58.39089,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/8972296"
+  },
+  {
+   "id": "osm-relation-9144115",
+   "name": "Pista de Atletismo \"Osvaldo Suárez\"",
+   "lat": -34.54265,
+   "lon": -58.45333,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/9144115"
+  },
+  {
+   "id": "osm-relation-9994983",
+   "name": "Track near Club Atlético Vélez Sarsfield",
+   "lat": -34.63394,
+   "lon": -58.51514,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/9994983"
+  },
+  {
+   "id": "osm-relation-9995995",
+   "name": "Track near Plazoleta 8 de Marzo - Día Internacional de la Mujer",
+   "lat": -34.63567,
+   "lon": -58.51046,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/9995995"
+  },
+  {
+   "id": "osm-way-1230241882",
+   "name": "Track near Plaza República de Serbia",
+   "lat": -34.56781,
+   "lon": -58.41882,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1230241882"
+  },
+  {
+   "id": "osm-way-1447959182",
+   "name": "Club de médicos municipales",
+   "lat": -34.65138,
+   "lon": -58.45547,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1447959182"
+  },
+  {
+   "id": "osm-way-1473918532",
+   "name": "Centro Deportivo Municipal 2",
+   "lat": -34.60353,
+   "lon": -58.56869,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1473918532"
+  },
+  {
+   "id": "osm-way-1547492929",
+   "name": "Polo Educativo Saavedra",
+   "lat": -34.56026,
+   "lon": -58.49431,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1547492929"
+  },
+  {
+   "id": "osm-way-367627006",
+   "name": "Colegio Don Bosco",
+   "lat": -34.65991,
+   "lon": -58.56019,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/367627006"
+  },
+  {
+   "id": "osm-way-380015329",
+   "name": "Plaza de los Artilleros",
+   "lat": -34.6318,
+   "lon": -58.54784,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/380015329",
+   "surface": "asphalt",
+   "lanes": 1
+  },
+  {
+   "id": "osm-way-40134487",
+   "name": "Universidad Tecnológica Nacional - Facultad Regional Avellaneda",
+   "lat": -34.69224,
+   "lon": -58.32668,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "public",
+   "source": "https://www.openstreetmap.org/way/40134487",
+   "surface": "tartan",
+   "lanes": 6,
+   "lit": true
+  },
+  {
+   "id": "osm-way-446604105",
+   "name": "Plaza Irlanda",
+   "lat": -34.61458,
+   "lon": -58.45771,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/446604105",
+   "surface": "asphalt",
+   "lit": true
+  },
+  {
+   "id": "osm-way-448823107",
+   "name": "Plaza Túpac Amaru",
+   "lat": -34.64344,
+   "lon": -58.46182,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/448823107",
+   "surface": "concrete"
+  },
+  {
+   "id": "osm-way-592759601",
+   "name": "Colegio Ward",
+   "lat": -34.63382,
+   "lon": -58.56316,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/592759601",
+   "surface": "grass"
+  }
+ ]
+}
