@@ -34,15 +34,15 @@ main.home { max-width: 70rem; }
 .hero { color: #fff; background: var(--track-dark); border-radius: 0.5rem; padding: clamp(1.25rem, 4vw, 2.5rem); display: grid; gap: 1.5rem; align-items: center; }
 .hero > * { min-width: 0; }
 .hero > div:first-child { display: grid; gap: 0.75rem; }
-.race { position: relative; }
 .race svg { display: block; width: 100%; height: auto; overflow: visible; }
-.race button { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); min-height: 2.25rem; padding: 0.3rem 0.9rem; font-size: 0.95rem; border-color: #fff; }
 .figure path { fill: none; stroke-linecap: round; stroke-linejoin: round; }
 .figure .outline { stroke: #18211e; stroke-width: 4.6; }
-.figure .body { stroke: #fff; stroke-width: 2.6; }
-.figure circle { fill: #fff; stroke: #18211e; stroke-width: 1; }
-.winner .body { stroke: #ffd23f; }
-.winner circle { fill: #ffd23f; }
+.figure .body { stroke: var(--kit); stroke-width: 2.6; }
+.figure circle { fill: var(--kit); stroke: #18211e; stroke-width: 1; }
+.figure .hair { stroke: #18211e; stroke-width: 1.7; }
+.figure .bun { fill: #18211e; }
+.figure .drop { stroke: none; fill: #fff; }
+.figure .tear { fill: #bfe9ff; stroke: #18211e; stroke-width: 0.5; }
 .hero h1 { font-size: clamp(2.25rem, 6vw, 3.75rem); }
 .hero p { font-size: 1.15rem; max-width: 30rem; }
 .region { display: grid; gap: 0.75rem; margin-top: 0.5rem; }

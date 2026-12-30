@@ -1,23 +1,52 @@
 import { describe, expect, it } from 'vitest';
-import { FINISH, RUN_TIME, runnersAt, pointOnTrack } from './race';
+import { CYCLE, FINISH, RUNNERS, newRace, pointOnTrack, runnersAt, standings, type Race } from './race';
 
-const order = (seconds: number) => runnersAt(seconds).map((r, i) => ({ i, s: r.distance })).sort((a, b) => b.s - a.s).map((r) => r.i);
+/** Repeatable random numbers. */
+const seeded = (seed: number) => () => {
+  seed = (seed * 16807) % 2147483647;
+  return seed / 2147483647;
+};
+const races = Array.from({ length: 40 }, (_, i) => newRace(seeded(i * 7919 + 1)));
+const times = (step: number) => Array.from({ length: Math.floor(CYCLE / step) + 1 }, (_, i) => i * step);
 
 describe('race', () => {
-  it('starts with the winner at the back and ends with the winner in front', () => {
-    expect(order(0).at(-1)).toBe(0);
-    expect(order(RUN_TIME)[0]).toBe(0);
+  it('lets each runner win', () => {
+    expect(new Set(races.map((race) => standings(race)[0])).size).toBe(RUNNERS);
   });
-  it('keeps the other runners in lane 1 and moves the winner out to pass', () => {
-    const times = Array.from({ length: 100 }, (_, i) => (i / 100) * RUN_TIME);
-    expect(Math.max(...times.flatMap((t) => runnersAt(t).slice(1).map((r) => r.lane)))).toBe(1);
-    expect(Math.max(...times.map((t) => runnersAt(t)[0].lane))).toBeCloseTo(2, 1);
+  it('has the runners cross the finish line in the order of the standings', () => {
+    for (const race of races) {
+      const crossed: number[] = [];
+      for (const t of times(0.02)) {
+        const states = runnersAt(race, races[0], t);
+        for (const id of standings(race)) if (states[id].distance >= FINISH && !crossed.includes(id)) crossed.push(id);
+      }
+      expect(crossed).toEqual(standings(race));
+    }
   });
-  it('raises the arms only after the finish line', () => {
-    for (let t = 0; t <= RUN_TIME; t += 0.05) {
-      const [winner, ...others] = runnersAt(t);
-      expect(winner.celebrates).toBe(winner.distance >= FINISH);
-      expect(others.some((r) => r.celebrates)).toBe(false);
+  it('moves only the winner out of lane 1 before the finish line', () => {
+    for (const race of races) {
+      const winner = standings(race)[0];
+      const before = times(0.05).flatMap((t) => runnersAt(race, races[0], t).map((r, id) => ({ ...r, id }))).filter((r) => r.distance < FINISH);
+      expect(Math.max(...before.filter((r) => r.id !== winner).map((r) => r.lane))).toBe(1);
+      expect(Math.max(...before.filter((r) => r.id === winner).map((r) => r.lane))).toBeCloseTo(2, 1);
+    }
+  });
+  it('lets only the winner celebrate, and only after the finish line', () => {
+    for (const t of times(0.05)) {
+      for (const r of runnersAt(races[1], races[2], t)) if (r.celebrates) expect([r.place, r.distance >= FINISH]).toEqual([0, true]);
+    }
+  });
+  it('does not make a runner jump, also from one race to the next', () => {
+    const place = (race: Race, next: Race, t: number, id: number) => {
+      const r = runnersAt(race, next, t)[id];
+      return pointOnTrack(r.distance, r.lane);
+    };
+    for (let i = 0; i < races.length - 2; i++) {
+      for (let id = 0; id < RUNNERS; id++) {
+        const path = [...times(0.02).map((t) => place(races[i], races[i + 1], t, id)), place(races[i + 1], races[i + 2], 0, id)];
+        const steps = path.slice(1).map((p, n) => Math.hypot(p.x - path[n].x, p.y - path[n].y));
+        expect(Math.max(...steps)).toBeLessThan(5);
+      }
     }
   });
 });
