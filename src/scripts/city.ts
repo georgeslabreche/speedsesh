@@ -3,6 +3,7 @@ import 'leaflet/dist/leaflet.css';
 import { distanceMeters, type Point } from '../lib/geo';
 import type { City, Group, SiteTrack } from '../lib/schema';
 import { addDays, formatDate, formatTime, occurrences, todayIn, type Occurrence } from '../lib/sessions';
+import { correctionLink } from '../lib/contact';
 import { RUNNER_SVG } from '../lib/runner';
 import { el } from './dom';
 
@@ -60,8 +61,6 @@ const directionsButton = (t: SiteTrack) => {
   button.setAttribute('aria-label', `Get directions to ${t.name}`);
   return button;
 };
-const submitUrl = (type: string, extra: Record<string, string>) =>
-  `${base}/submit/?${new URLSearchParams({ type, city: city.name, ...extra })}`;
 
 function setStart(point: Point | null, choice: string, message: string) {
   start = point;
@@ -115,7 +114,7 @@ function sessionCard({ group, session }: Occurrence) {
       ),
       el('p', { class: 'meta' },
         `We checked this on ${group.lastChecked}. `, link(group.source, 'Source'), '. ',
-        el('a', { href: submitUrl('correct-group', { club: group.name }) }, 'Correct this'), '.',
+        el('a', { href: correctionLink(`${group.name}, ${city.name}`) }, 'Email a correction'), '.',
       ),
     ),
   );
@@ -141,13 +140,12 @@ function trackCard(t: SiteTrack) {
       ? el('div', { class: 'here' }, el('strong', {}, 'Clubs that run here'), ...here.map((g) => el('p', {}, logo(g), link(g.website, g.name))))
       : el('div', { class: 'start' },
           el('strong', {}, 'No known club runs here.'),
-          el('p', {}, 'Start a weekly meetup and we will list it.'),
-          el('a', { class: 'button', href: submitUrl('start-group', { track: t.name, trackId: t.id }) }, 'Start a group here'),
+          el('p', {}, 'Be the first. Pick a day, invite a few runners and start a weekly track meetup.'),
         ),
     directionsButton(t),
     el('p', { class: 'actions' },
       t.website && link(t.website, 'Website'), link(t.source, 'Source'),
-      el('a', { href: submitUrl('correct-track', { track: t.name, trackId: t.id }) }, 'Correct this'),
+      el('a', { href: correctionLink(`${t.name}, ${city.name}`, [`Track id: ${t.id}`]) }, 'Email a correction'),
     ),
   );
 }
