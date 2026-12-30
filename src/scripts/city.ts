@@ -1,0 +1,254 @@
+import L from 'leaflet';
+import 'leaflet/dist/leaflet.css';
+import { distanceMeters, type Point } from '../lib/geo';
+import type { City, Group, SiteTrack } from '../lib/schema';
+import { addDays, formatDate, formatTime, occurrences, todayIn, type Occurrence } from '../lib/sessions';
+import { el } from './dom';
+
+type Data = { id: string; city: City; groups: Group[]; tracks: SiteTrack[]; base: string };
+const { city, groups, tracks, base }: Data = JSON.parse(document.getElementById('data')!.textContent!);
+const trackById = new Map(tracks.map((t) => [t.id, t]));
+const groupsAt = new Map<string, Group[]>();
+for (const g of groups) {
+  for (const id of new Set(g.sessions.flatMap((s) => s.tracks))) groupsAt.set(id, [...(groupsAt.get(id) ?? []), g]);
+}
+
+const trip = document.getElementById('trip') as HTMLFormElement;
+const filters = document.getElementById('filters') as HTMLFormElement;
+const list = document.getElementById('list')!;
+const status = document.getElementById('status')!;
+const field = (form: HTMLFormElement, name: string) => form.elements.namedItem(name) as HTMLInputElement | HTMLSelectElement;
+const PAGE = 20;
+let tab: 'sessions' | 'tracks' = 'sessions';
+let start: Point | null = null;
+let shown = PAGE;
+
+// State from the URL
+const query = new URLSearchParams(location.search);
+const isDate = (v: string | null): v is string => /^\d{4}-\d{2}-\d{2}$/.test(v ?? '') && !Number.isNaN(Date.parse(v!));
+const today = todayIn(city.timezone);
+const from = query.get('from');
+const to = query.get('to');
+field(trip, 'from').value = isDate(from) ? from : today;
+field(trip, 'to').value = isDate(to) ? to : addDays(field(trip, 'from').value, 6);
+if (query.get('show') === 'tracks') tab = 'tracks';
+for (const name of ['setting', 'access', 'size']) {
+  const select = field(filters, name) as HTMLSelectElement;
+  if (query.has(name) && [...select.options].some((o) => o.value === query.get(name))) select.value = query.get(name)!;
+}
+
+// Map
+const map = L.map('map', { preferCanvas: true }).setView([city.center.lat, city.center.lon], city.zoom);
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+  maxZoom: 19,
+  attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+}).addTo(map);
+const markers = L.layerGroup().addTo(map);
+const startMarker = L.layerGroup().addTo(map);
+
+const miles = (p: Point) => (start ? distanceMeters(start, p) / 1609.344 : null);
+const distanceText = (p: Point) => {
+  const d = miles(p);
+  return d === null ? null : `${d < 10 ? d.toFixed(1) : Math.round(d)} miles away`;
+};
+const directions = (t: SiteTrack) => `https://www.google.com/maps/dir/?api=1&destination=${t.lat},${t.lon}`;
+const link = (href: string, text: string, className = '') =>
+  el('a', { href, class: className, target: '_blank', rel: 'noopener' }, text);
+const submitUrl = (type: string, extra: Record<string, string>) =>
+  `${base}/submit/?${new URLSearchParams({ type, city: city.name, ...extra })}`;
+
+function setStart(point: Point | null, choice: string, message: string) {
+  start = point;
+  const select = field(trip, 'near') as HTMLSelectElement;
+  for (const o of select.options) if (o.value === 'pin' || o.value === 'me') o.hidden = o.value !== choice;
+  select.value = choice;
+  status.textContent = message;
+  startMarker.clearLayers();
+  if (point) {
+    L.circleMarker([point.lat, point.lon], { radius: 9, color: '#fff', weight: 3, fillColor: '#1d5fa8', fillOpacity: 1 })
+      .bindTooltip('Your start point').addTo(startMarker);
+    map.setView([point.lat, point.lon], 13);
+  }
+}
+
+function logo(g: Group) {
+  if (g.logo) {
+    return el('img', {
+      class: 'logo', src: `${base}/logos/${g.logo.file}`, alt: '', width: '56', height: '56', loading: 'lazy',
+      style: g.logo.background ? `background:${g.logo.background}` : '',
+    });
+  }
+  return el('span', { class: 'logo initials', 'aria-hidden': 'true' }, g.name.split(' ').map((w) => w[0]).join('').slice(0, 4));
+}
+
+const VISITORS = { welcome: 'Visitors welcome', members: 'Members only', unknown: 'Ask if visitors can join' };
+
+function sessionCard({ group, session }: Occurrence) {
+  const venues = session.tracks.map((id) => trackById.get(id)!);
+  const one = venues.length === 1;
+  return el('article', { class: 'card session' },
+    el('p', { class: 'time' }, formatTime(session.time)),
+    el('div', { class: 'body' },
+      el('div', { class: 'club' }, logo(group), el('div', {},
+        el('h3', {}, group.name),
+        el('p', {}, session.workout),
+      )),
+      el('ul', { class: 'venues' }, ...venues.map((t) => el('li', {},
+        link(directions(t), t.name), distanceText(t) && ` ${distanceText(t)}`,
+        t.notice && el('span', { class: 'notice' }, t.notice),
+      ))),
+      !one && el('p', { class: 'notice' }, 'The venue changes. Ask the club before you travel.'),
+      el('p', { class: `badge ${group.visitors}` }, VISITORS[group.visitors]),
+      group.visitorNote && el('p', {}, group.visitorNote),
+      session.note && el('p', {}, session.note),
+      el('p', {}, group.cost ? `Cost: ${group.cost}.`.replace('..', '.') : 'Cost: not stated by the club.'),
+      el('p', { class: 'check' },
+        'Schedules change. Please check the ', link(group.website, `${group.name} website`), ' before you go.',
+      ),
+      el('p', { class: 'meta' },
+        `We checked this on ${group.lastChecked}. `, link(group.source, 'Source'), '. ',
+        el('a', { href: submitUrl('correct-group', { club: group.name }) }, 'Correct this'), '.',
+      ),
+    ),
+  );
+}
+
+const ACCESS = { public: 'Public', private: 'Private', unknown: 'Access not confirmed' };
+const SETTING = { outdoor: 'Outdoor', indoor: 'Indoor', unknown: 'Indoor or outdoor not confirmed' };
+const SIZE = { full: 'Full size', small: 'Small', unknown: 'Size not confirmed' };
+
+function trackCard(t: SiteTrack) {
+  const here = groupsAt.get(t.id) ?? [];
+  const facts = [t.length, t.lanes && `${t.lanes} lanes`, t.surface, t.lit && 'lights'].filter(Boolean).join(', ');
+  return el('article', { class: 'card track', id: `track-${t.id}` },
+    el('h3', {}, t.name),
+    distanceText(t) && el('p', { class: 'away' }, distanceText(t)),
+    el('p', { class: 'tags' }, el('span', { class: t.access }, ACCESS[t.access]), el('span', {}, SETTING[t.setting]), el('span', {}, SIZE[t.size])),
+    facts && el('p', {}, facts),
+    t.address && el('p', {}, t.address),
+    t.accessNote && el('p', {}, t.accessNote),
+    t.access === 'unknown' && el('p', {}, 'Many school tracks are closed to the public. Check before you go.'),
+    t.notice && el('p', { class: 'notice' }, t.notice),
+    here.length
+      ? el('div', { class: 'here' }, el('strong', {}, 'Clubs that run here'), ...here.map((g) => el('p', {}, logo(g), link(g.website, g.name))))
+      : el('div', { class: 'start' },
+          el('strong', {}, 'No known club runs here.'),
+          el('p', {}, 'Start a weekly meetup and we will list it.'),
+          el('a', { class: 'button', href: submitUrl('start-group', { track: t.name, trackId: t.id }) }, 'Start a group here'),
+        ),
+    el('p', { class: 'actions' },
+      link(directions(t), 'Directions'), t.website && link(t.website, 'Website'), link(t.source, 'Source'),
+      el('a', { href: submitUrl('correct-track', { track: t.name, trackId: t.id }) }, 'Correct this'),
+    ),
+  );
+}
+
+const byDistance = (a: SiteTrack, b: SiteTrack) => (start ? miles(a)! - miles(b)! : a.name.localeCompare(b.name));
+
+function filteredTracks() {
+  const [setting, access, size] = ['setting', 'access', 'size'].map((n) => field(filters, n).value);
+  return tracks
+    .filter((t) => (!setting || t.setting === setting) && (!access || t.access === access) && (!size || t.size === size))
+    .sort(byDistance);
+}
+
+function drawMarkers(visible: SiteTrack[]) {
+  markers.clearLayers();
+  for (const t of visible) {
+    const club = groupsAt.has(t.id);
+    L.circleMarker([t.lat, t.lon], {
+      radius: club ? 10 : 6, color: '#fff', weight: 2, fillColor: club ? '#b93f26' : '#4a5a55', fillOpacity: 0.95, bubblingMouseEvents: false,
+    })
+      .bindPopup(() => el('div', { class: 'popup' },
+        el('strong', {}, t.name),
+        el('span', {}, `${ACCESS[t.access]}. ${SETTING[t.setting]}. ${SIZE[t.size]}.`),
+        ...(groupsAt.get(t.id) ?? []).map((g) => el('span', {}, link(g.website, g.name))),
+        link(directions(t), 'Directions'),
+      ))
+      .addTo(markers);
+  }
+}
+
+function saveUrl() {
+  const q = new URLSearchParams();
+  if (field(trip, 'from').value !== today) q.set('from', field(trip, 'from').value);
+  if (field(trip, 'to').value !== addDays(today, 6)) q.set('to', field(trip, 'to').value);
+  const near = field(trip, 'near').value;
+  // The location of the visitor is never put in the URL.
+  if (near === 'pin' && start) q.set('near', `${start.lat.toFixed(3)},${start.lon.toFixed(3)}`);
+  else if (near && near !== 'me') q.set('near', near);
+  if (tab === 'tracks') {
+    q.set('show', 'tracks');
+    for (const name of ['setting', 'access', 'size']) {
+      const select = field(filters, name) as HTMLSelectElement;
+      if (select.selectedIndex !== 0) q.set(name, select.value);
+    }
+  }
+  history.replaceState(null, '', q.size ? `?${q}` : location.pathname);
+}
+
+function render() {
+  filters.hidden = tab !== 'tracks';
+  document.querySelectorAll<HTMLButtonElement>('[data-tab]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.tab === tab)));
+  if (tab === 'sessions') {
+    const [first, last] = [field(trip, 'from').value, field(trip, 'to').value];
+    const found = first && last ? occurrences(groups, first, last) : [];
+    const days = Map.groupBy(found, (o) => o.date);
+    list.replaceChildren(
+      ...(found.length
+        ? [...days].map(([date, items]) => el('section', { class: 'day' }, el('h2', {}, formatDate(date)), ...items.map(sessionCard)))
+        : [el('p', { class: 'empty' }, last < first
+            ? 'The last day is before the first day. Change one of the dates.'
+            : 'No known club meets on a track on these days. Add a day to your visit, or find a track to run on your own.')]),
+    );
+    drawMarkers(tracks.filter((t) => groupsAt.has(t.id)));
+  } else {
+    const found = filteredTracks();
+    const more = el('button', { type: 'button', class: 'more' }, 'Show more tracks');
+    more.onclick = () => { shown += PAGE; render(); };
+    list.replaceChildren(
+      el('p', { class: 'count' }, `${found.length} ${found.length === 1 ? 'track' : 'tracks'}${start ? ', closest first' : ''}. Distances are in a straight line.`),
+      ...found.slice(0, shown).map(trackCard),
+      ...(found.length > shown ? [more] : []),
+      ...(found.length ? [] : [el('p', { class: 'empty' }, 'No track matches these filters. Change one of them to see more.')]),
+    );
+    drawMarkers(found);
+  }
+  saveUrl();
+}
+
+// Events
+for (const form of [trip, filters]) form.addEventListener('submit', (e) => e.preventDefault());
+const pin = (p: Point) => setStart(p, 'pin', 'Distances are from the point on the map.');
+const chooseArea = (id: string) => {
+  const area = city.areas.find((a) => a.id === id);
+  if (area) setStart(area, id, `Distances are from ${area.name}.`);
+  else setStart(null, '', 'Choose an area or tap the map to see distances.');
+};
+trip.addEventListener('change', (e) => {
+  if ((e.target as HTMLElement).getAttribute('name') === 'near') chooseArea(field(trip, 'near').value);
+  shown = PAGE;
+  render();
+});
+filters.addEventListener('change', () => { shown = PAGE; render(); });
+document.querySelectorAll<HTMLButtonElement>('[data-tab]').forEach((b) =>
+  b.addEventListener('click', () => { tab = b.dataset.tab as typeof tab; shown = PAGE; render(); }));
+map.on('click', (e) => { pin({ lat: e.latlng.lat, lon: e.latlng.lng }); render(); });
+document.getElementById('locate')!.addEventListener('click', () => {
+  if (!navigator.geolocation) { status.textContent = 'This browser cannot share a location. Choose an area.'; return; }
+  status.textContent = 'Finding your location.';
+  navigator.geolocation.getCurrentPosition(
+    ({ coords }) => {
+      setStart({ lat: coords.latitude, lon: coords.longitude }, 'me', 'Distances are from your location. It stays in your browser.');
+      render();
+    },
+    () => { status.textContent = 'Your location is not available. Choose an area or tap the map.'; },
+    { timeout: 10_000 },
+  );
+});
+
+const near = query.get('near') ?? '';
+const coordinates = near.match(/^(-?\d+(?:\.\d+)?),(-?\d+(?:\.\d+)?)$/);
+if (coordinates && Math.abs(+coordinates[1]) <= 90 && Math.abs(+coordinates[2]) <= 180) pin({ lat: +coordinates[1], lon: +coordinates[2] });
+else if (near) chooseArea(near);
+render();

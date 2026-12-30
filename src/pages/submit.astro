@@ -1,0 +1,70 @@
+---
+import Base from '../layouts/Base.astro';
+import { PLANNED, loadCities } from '../lib/cities';
+const cities = [...(await loadCities()).map((c) => c.city.name), ...PLANNED];
+const days = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
+---
+<Base title="Add or correct a club or track" description="Add a track run group, start a new one or request a correction.">
+  <h1>Add or correct a club</h1>
+  <p>Tell us about a club, a track or a meetup that you want to start.</p>
+  <form id="submission" class="submission">
+    <label>What do you want to do?
+      <select name="type">
+        <option value="new-group">Add a club or group</option>
+        <option value="correct-group">Correct or remove a club</option>
+        <option value="start-group">Start a group at a track</option>
+        <option value="correct-track">Correct or add a track</option>
+      </select>
+    </label>
+    <label>City <select name="city">{cities.map((c) => <option>{c}</option>)}</select></label>
+    <label>Track <input name="track" maxlength="120" /></label>
+    <input type="hidden" name="trackId" />
+    <div data-for="new-group correct-group start-group">
+      <label>Club or group name <input name="club" maxlength="120" /></label>
+      <label>Website or social page <input name="website" type="url" placeholder="https://" maxlength="300" /></label>
+      <label>Day <select name="day"><option value="">Choose a day</option>{days.map((d) => <option>{d}</option>)}</select></label>
+      <label>Start time <input name="time" type="time" /></label>
+      <label>Can visitors join?
+        <select name="visitors"><option value="">Choose an answer</option><option>Yes</option><option>Members only</option><option>Contact the club first</option></select>
+      </label>
+      <label>Cost <input name="cost" maxlength="120" /></label>
+    </div>
+    <label>Details or correction <textarea name="details" rows="5" maxlength="2000"></textarea></label>
+    <p class="notice">The next page is a GitHub issue with your answers filled in. You need a free GitHub account to send it. Issues are public, so do not include private contact details.</p>
+    <button type="submit" class="button">Continue to GitHub</button>
+  </form>
+  <script>
+    import { issueUrl } from '../lib/submission';
+    const form = document.getElementById('submission') as HTMLFormElement;
+    const input = (name: string) => form.elements.namedItem(name) as HTMLInputElement;
+    const query = new URLSearchParams(location.search);
+    for (const name of ['type', 'city', 'track', 'trackId', 'club']) {
+      const value = query.get(name);
+      const target = input(name) as HTMLInputElement | HTMLSelectElement;
+      if (value && (!(target instanceof HTMLSelectElement) || [...target.options].some((o) => o.value === value))) target.value = value;
+    }
+    const update = () => {
+      const type = input('type').value;
+      form.querySelectorAll<HTMLElement>('[data-for]').forEach((s) => { s.hidden = !s.dataset.for!.split(' ').includes(type); });
+      input('club').required = type === 'new-group' || type === 'correct-group';
+      input('website').required = type === 'new-group';
+      input('track').required = type === 'start-group' || type === 'correct-track';
+      input('details').required = type.startsWith('correct');
+    };
+    input('type').addEventListener('change', update);
+    update();
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const select = form.elements.namedItem('type') as HTMLSelectElement;
+      const action = select.selectedOptions[0].text;
+      const group = select.value !== 'correct-track';
+      const subject = (group && input('club').value) || input('track').value;
+      const labels: [string, string][] = [
+        ['City', 'city'], ['Track', 'track'], ['Track id', 'trackId'],
+        ...(group ? ([['Club', 'club'], ['Website', 'website'], ['Day', 'day'], ['Start time', 'time'], ['Can visitors join?', 'visitors'], ['Cost', 'cost']] as [string, string][]) : []),
+        ['Details', 'details'],
+      ];
+      location.href = issueUrl(`${action}: ${subject}`, labels.map(([label, name]) => [label, input(name).value]));
+    });
+  </script>
+</Base>

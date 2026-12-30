@@ -1,13 +1,21 @@
 ---
+import Base from '../layouts/Base.astro';
+import { PLANNED, loadCities } from '../lib/cities';
+const cities = await loadCities();
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Track Finder</title>
-  </head>
-  <body>
-    <h1>Track Finder</h1>
-  </body>
-</html>
+<Base title="Track Finder: run on a track in a new city" description="Find a track session to join and the closest running track when you visit a US city.">
+  <section class="hero">
+    <h1>Find a track session in a new city</h1>
+    <p>See which clubs meet while you are in town, or find the closest track to run on your own.</p>
+  </section>
+  <h2>Where are you going to run?</h2>
+  <ul class="cities">
+    {cities.map(({ id, city, groups, tracks }) => (
+      <li><a class="city" href={`${base}/${id}/`}><strong>{city.name}</strong><span>{groups.length} clubs and {tracks.length} tracks</span></a></li>
+    ))}
+  </ul>
+  <h2>Cities that come next</h2>
+  <p class="planned">{PLANNED.join(', ')}.</p>
+  <p>Do you run with a club in one of these cities? <a href={`${base}/submit/?type=new-group`}>Send us its track session</a>.</p>
+</Base>
