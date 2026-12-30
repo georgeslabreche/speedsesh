@@ -36,6 +36,7 @@ groups:
     logo: { file: queens-distance-runners.png, source: "https://queensdistance.org/" }
     visitors: welcome
     visitorNote: Beginner friendly. The club says "Join us any time!"
+    cost: Free
     source: https://queensdistance.org/weekly-runs/middle-village-community-track/
     lastChecked: 2026-12-30
     sessions:

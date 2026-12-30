@@ -16,8 +16,10 @@
   "dependencies": {
     "@fontsource/barlow": "^6.0.2",
     "@fontsource/barlow-condensed": "^6.0.2",
+    "@maplibre/maplibre-gl-leaflet": "^0.1.4",
     "astro": "^7.5.5",
-    "leaflet": "^1.9.4"
+    "leaflet": "^1.9.4",
+    "maplibre-gl": "^6.23.1"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
