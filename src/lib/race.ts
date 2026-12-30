@@ -43,9 +43,9 @@ const LEAD = 32;
 
 /** Times in one cycle, in seconds. The runners wait, run, react to the result and then line up again. */
 const READY = 1;
-const SPRINT_TIME = 10;
+const SPRINT_TIME = 13;
 const SPEED_UP = 0.8;
-const LINE_UP_AT = 21;
+const LINE_UP_AT = 24;
 const LINE_UP_TIME = 4;
 export const CYCLE = LINE_UP_AT + LINE_UP_TIME;
 
@@ -55,11 +55,19 @@ const slotDistance = (slot: number) => (startAngle(slotLane(slot)) / Math.PI) * 
 const PACE = (FINISH - slotDistance(0)) / (SPRINT_TIME - SPEED_UP / 2);
 
 /** An injury occurs at the start of the last straight. After it, the runner limps to the finish line. */
-const INJURY_TIME = 8;
+const INJURY_TIME = 9.9;
 const SLOW_DOWN = 0.5;
-const LIMP_PACE = 36;
+const LIMP_PACE = 42;
 
 const LIMP_LANE = 3;
+
+/** The runners pass each other at these times, before one runner breaks away. */
+const PASS_TIMES = [3, 4.35, 5.7];
+const PASS_TIME = 1.25;
+/** Start and end of the break. The early one is complete before an injury, so that the runner loses a race that looks won. */
+const BREAK = { early: [7, 9.7], normal: [8, 12] } as const;
+/** End of the last changes in the order. */
+const KICK_END = 12.3;
 
 /** Where a runner stops. The distance is from the finish line. A lane below 1 is on the grass. */
 type Stop = { distance: number; lane: number };
@@ -89,16 +97,30 @@ function randomStops(random: () => number, injury: boolean): Stop[] {
   return stops;
 }
 
+/** One runner moves forward in the line, from one position to a better one. */
+type Pass = { from: number; to: number };
+
 export type Race = {
   /** The runners from front to back at the start. */
   order: number[];
-  /** Slot of the runner who leaves the line and takes the lead. */
+  passes: Pass[];
+  /** Slot of the runner who leaves the line and takes the lead. A slot is a position at the start. */
   breakSlot: number;
   /** Slot of the runner who gets an injury. This runner is last. It can be the runner in the lead. */
   injuredSlot: number | null;
+  /** The runner behind this place passes at the end of a race with no injury. The first place does not change. */
+  kick: number | null;
   /** Where each place stops after the finish line. */
   stops: Stop[];
 };
+
+const move = (line: number[], { from, to }: Pass) => {
+  const result = [...line];
+  result.splice(to, 0, ...result.splice(from, 1));
+  return result;
+};
+/** Slots from front to back after the passes. */
+const lineAfter = (passes: Pass[]) => passes.reduce(move, Array.from({ length: RUNNERS }, (_, i) => i));
 
 export function newRace(random: () => number = Math.random): Race {
   const pick = (count: number) => Math.floor(random() * count);
@@ -107,19 +129,25 @@ export function newRace(random: () => number = Math.random): Race {
     const j = pick(i + 1);
     [order[i], order[j]] = [order[j], order[i]];
   }
-  // The runner who takes the lead starts in one of the last three slots, so there is always a pass.
-  const breakSlot = RUNNERS - 3 + pick(3);
   const injury = random();
+  const passes = PASS_TIMES.map(() => {
+    const from = 1 + pick(RUNNERS - 1);
+    return { from, to: Math.max(0, from - 1 - pick(3)) };
+  });
+  // The runner who takes the lead is in one of the last three positions, so there is always a long pass.
+  const breakSlot = lineAfter(passes)[RUNNERS - 3 + pick(3)];
   const injuredSlot = injury < 0.28 ? breakSlot : injury < 0.6 ? pick(RUNNERS) : null;
-  return { order, breakSlot, injuredSlot, stops: randomStops(random, injuredSlot !== null) };
+  const kick = injuredSlot === null && random() < 0.7 ? 1 + pick(RUNNERS - 2) : null;
+  return { order, passes, breakSlot, injuredSlot, kick, stops: randomStops(random, injuredSlot !== null) };
 }
 
 /** Slots in their order after the break and before an injury. */
-const breakOrder = ({ breakSlot }: Race) => [breakSlot, ...Array.from({ length: RUNNERS }, (_, i) => i).filter((i) => i !== breakSlot)];
+const breakOrder = ({ breakSlot, passes }: Race) => [breakSlot, ...lineAfter(passes).filter((slot) => slot !== breakSlot)];
 /** Slots in their order at the finish line. */
 const finishOrder = (race: Race) => {
-  const slots = breakOrder(race).filter((slot) => slot !== race.injuredSlot);
-  return race.injuredSlot === null ? slots : [...slots, race.injuredSlot];
+  const slots = breakOrder(race);
+  if (race.injuredSlot !== null) return [...slots.filter((slot) => slot !== race.injuredSlot), race.injuredSlot];
+  return race.kick === null ? slots : move(slots, { from: race.kick + 1, to: race.kick });
 };
 
 /** The runners from first to last at the finish line. */
@@ -153,16 +181,34 @@ function racing(race: Race, slot: number, t: number) {
   const fails = race.injuredSlot === race.breakSlot;
   const start = slotDistance(slot);
   const inLine = slotDistance(0) - slot * GAP;
+  const afterPasses = slotDistance(0) - lineAfter(race.passes).indexOf(slot) * GAP;
   const afterBreak = slotDistance(0) + offsetAt(breakOrder(race).indexOf(slot), true);
   const atFinish = slotDistance(0) + offsetAt(finishOrder(race).indexOf(slot), !fails);
   // After the start, the runners move to lane 1 and make one line.
-  const merge = smooth(0.8, 3.2, t);
-  // The lead is complete before an injury, so that the runner loses a race that looks won.
-  const [from, to] = fails ? [4.4, 7.8] : [5.8, 9.4];
+  const merge = smooth(0.8, 2.9, t);
+  const [from, to] = fails ? BREAK.early : BREAK.normal;
   const run = t < SPEED_UP ? (PACE * t * t) / (2 * SPEED_UP) : PACE * (t - SPEED_UP / 2);
+
+  // A runner who passes uses lane 2 and then goes back to lane 1.
+  let position = slot;
+  let gained = 0;
+  let out = 0;
+  let line = lineAfter([]);
+  const outside = (begin: number, end: number) => smooth(begin - 0.3, begin + 0.25, t) - smooth(end - 0.25, end + 0.15, t);
+  race.passes.forEach((pass, i) => {
+    const begin = PASS_TIMES[i];
+    line = move(line, pass);
+    const next = line.indexOf(slot);
+    gained += (position - next) * GAP * smooth(begin, begin + PASS_TIME, t);
+    if (next < position) out += outside(begin, begin + PASS_TIME);
+    position = next;
+  });
+  if (race.kick !== null && finishOrder(race)[race.kick] === slot) out += outside(INJURY_TIME + 0.2, KICK_END);
+  if (breaks) out += smooth(from - 0.3, from + 0.5, t) - (fails ? 0 : smooth(to - 0.8, to, t));
+
   return {
-    distance: start + run + (inLine - start) * merge + (afterBreak - inLine) * smooth(from, to, t) + (atFinish - afterBreak) * smooth(INJURY_TIME + 0.2, 9.6, t),
-    lane: 1 + (slotLane(slot) - 1) * (1 - merge) + (breaks ? smooth(from - 0.2, from + 0.6, t) - (fails ? 0 : smooth(8.6, 9.4, t)) : 0),
+    distance: start + run + (inLine - start) * merge + gained + (afterBreak - afterPasses) * smooth(from, to, t) + (atFinish - afterBreak) * smooth(INJURY_TIME + 0.2, KICK_END, t),
+    lane: 1 + (slotLane(slot) - 1) * (1 - merge) + Math.min(1, out),
   };
 }
 
