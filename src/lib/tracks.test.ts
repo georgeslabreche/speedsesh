@@ -1,0 +1,74 @@
+import { describe, expect, it } from 'vitest';
+import { distanceMeters } from './geo';
+import { fromOsm, isRunningTrack, mergeOfficial, nameFor, removeNested, type OsmElement } from './tracks';
+
+const shape = (id: number, lat: number, lon: number, half: number, tags = {}): OsmElement => ({
+  type: 'way',
+  id,
+  bounds: { minlat: lat - half, minlon: lon - half, maxlat: lat + half, maxlon: lon + half },
+  tags: { leisure: 'track', ...tags },
+});
+const place = (name: string, lat: number, lon: number, half: number): OsmElement => ({
+  ...shape(900, lat, lon, half),
+  tags: { name },
+});
+const official = (over = {}) => ({
+  Prop_ID: 'B1', Name: 'McCarren Park', Size: '0.25 miles', RunningTracks_Type: 'Rubber',
+  Location: 'Lorimer Street', lat: '40.72', lon: '-73.95', ...over,
+});
+
+describe('distanceMeters', () => {
+  it('measures one degree of latitude', () => {
+    expect(distanceMeters({ lat: 40, lon: -73 }, { lat: 41, lon: -73 })).toBeCloseTo(111195, -1);
+  });
+});
+
+describe('isRunningTrack', () => {
+  it('keeps small tracks but drops event areas and map noise', () => {
+    expect(isRunningTrack(shape(1, 40, -73, 0.0002))).toBe(true);
+    expect(isRunningTrack(shape(2, 40, -73, 0.0002, { athletics: 'long_jump' }))).toBe(false);
+    expect(isRunningTrack(shape(3, 40, -73, 0.00001))).toBe(false);
+  });
+});
+
+describe('removeNested', () => {
+  it('keeps the outer shape and separate shapes', () => {
+    const kept = removeNested([shape(1, 40, -73, 0.0002), shape(2, 40, -73, 0.001), shape(3, 41, -73, 0.0002)]);
+    expect(kept.map((e) => e.id).sort()).toEqual([2, 3]);
+  });
+});
+
+describe('nameFor', () => {
+  it('prefers the smallest place around the track', () => {
+    const places = [place('Big Park', 40, -73, 0.01), place('School', 40, -73, 0.002)];
+    expect(nameFor(shape(1, 40, -73, 0.0005), places)).toBe('School');
+  });
+  it('says when the place is only near', () => {
+    expect(nameFor(shape(1, 40, -73, 0.0002), [place('School', 40.001, -73, 0.0003)])).toBe('Track near School');
+  });
+});
+
+describe('fromOsm', () => {
+  it('does not claim public access without a tag', () => {
+    expect(fromOsm(shape(1, 40, -73, 0.001), []).access).toBe('unknown');
+    expect(fromOsm(shape(1, 40, -73, 0.001, { access: 'private' }), []).access).toBe('private');
+  });
+});
+
+describe('mergeOfficial', () => {
+  it('puts official facts on the matching shape', () => {
+    const osm = fromOsm(shape(7, 40.72, -73.95, 0.001), []);
+    const merged = mergeOfficial([osm], [official()], {}, 'parks');
+    expect(merged).toHaveLength(1);
+    expect(merged[0]).toMatchObject({ id: 'osm-way-7', name: 'McCarren Park', access: 'public', length: '0.25 miles' });
+  });
+  it('adds an indoor track as a separate track', () => {
+    const osm = fromOsm(shape(7, 40.72, -73.95, 0.001), []);
+    const merged = mergeOfficial([osm], [official({ RunningTracks_Type: 'Indoor', Size: '0.03 miles' })], {}, 'parks');
+    expect(merged[1]).toMatchObject({ id: 'parks-mccarren-park', setting: 'indoor', size: 'small' });
+    expect(merged[0].access).toBe('unknown');
+  });
+  it('fails when an official track has no coordinates', () => {
+    expect(() => mergeOfficial([], [official({ lat: null, lon: null })], {}, 'parks')).toThrow('B1');
+  });
+});

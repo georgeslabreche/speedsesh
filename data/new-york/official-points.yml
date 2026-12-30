@@ -1,0 +1,10 @@
+# Coordinates for tracks that have none in the NYC Parks directory.
+# The key is the Prop_ID in the directory.
+X092: { lat: 40.8893, lon: -73.8985 } # Van Cortlandt Park, near West 240 Street
+B192: { lat: 40.6271, lon: -74.0393 } # Fort Hamilton High School Athletic Field
+M047: { lat: 40.7932, lon: -73.9354 } # Thomas Jefferson Park
+M103: { lat: 40.72962, lon: -74.00544 } # Tony Dapolito Recreation Center
+X998: { lat: 40.81497, lon: -73.88924 } # Hunts Point Recreation Center
+R149: { lat: 40.58307, lon: -74.07516 } # Ocean Breeze Athletic Complex
+M011: { lat: 40.75023, lon: -74.00141 } # Chelsea Park
+B141: { lat: 40.67959, lon: -73.87553 } # City Line Park
