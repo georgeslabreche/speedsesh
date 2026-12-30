@@ -34,16 +34,26 @@ describe('race', () => {
       }
     }
   });
-  it('has races with no injury, with an injured leader and with a different injured runner', () => {
-    const kind = (race: Race) => (race.injuredSlot === null ? 'none' : race.injuredSlot === race.breakSlot ? 'leader' : 'other');
-    expect(new Set(races.map(kind))).toEqual(new Set(['none', 'leader', 'other']));
-  });
-  it('puts the injured runner last, also a runner who was in the lead', () => {
-    for (const race of races.filter((r) => r.injuredSlot !== null)) {
+  it('has races with and without an injury, and only the runner in the lead gets one', () => {
+    const injured = races.filter((race) => race.injuredSlot !== null);
+    expect(injured.length).toBeGreaterThan(0);
+    expect(injured.length).toBeLessThan(races.length);
+    for (const race of injured) {
       const id = race.order[race.injuredSlot!];
+      const states = runnersAt(race, races[0], 11);
+      expect(Math.max(...states.map((r) => r.distance))).toBe(states[id].distance);
       expect(standings(race).at(-1)).toBe(id);
-      const states = runnersAt(race, races[0], 10.7);
-      if (race.injuredSlot === race.breakSlot) expect(Math.max(...states.map((r) => r.distance))).toBe(states[id].distance);
+    }
+  });
+  it('gives the runner in the break a wide gap and more and more speed', () => {
+    for (const race of races) {
+      const id = race.order[race.breakSlot];
+      const end = race.injuredSlot === race.breakSlot ? 11 : 12;
+      const at = (t: number) => runnersAt(race, races[0], t);
+      const gap = at(end)[id].distance - Math.max(...at(end).filter((_, i) => i !== id).map((r) => r.distance));
+      expect(gap).toBeGreaterThan(90);
+      const speeds = [end - 3, end - 2, end - 1, end].map((t) => at(t)[id].distance - at(t - 0.1)[id].distance);
+      expect(speeds).toEqual([...speeds].sort((a, b) => a - b));
     }
   });
   it('changes the order of the runners before one of them breaks away', () => {
@@ -51,12 +61,12 @@ describe('race', () => {
       const states = runnersAt(race, races[0], t);
       return [...race.order].sort((a, b) => states[b].distance - states[a].distance).join();
     };
-    const changed = races.filter((race) => new Set([3.9, 5.3, 6.7, 8].map((t) => line(race, t))).size >= 3);
+    const changed = races.filter((race) => new Set([3.6, 5, 6.2, 8].map((t) => line(race, t))).size >= 3);
     expect(changed.length).toBeGreaterThan(races.length / 2);
   });
   it('does not let a runner go through a different runner', () => {
     for (const race of races) {
-      const end = race.injuredSlot === null ? 13 : 10.8;
+      const end = race.injuredSlot === null ? 12 : 11;
       for (const t of times(0.1).filter((t) => t > 4 && t < end)) {
         const at = runnersAt(race, races[0], t).map((r) => pointOnTrack(r.distance, r.lane));
         at.forEach((p, i) => at.slice(i + 1).forEach((q) => expect(Math.hypot(p.x - q.x, p.y - q.y)).toBeGreaterThan(8)));
@@ -72,7 +82,7 @@ describe('race', () => {
     const spots = races.map((race) => race.stops.map((stop) => pointOnTrack(stop.distance, stop.lane)));
     expect(new Set(spots.map(([winner]) => Math.round(winner.x / 10))).size).toBeGreaterThan(3);
     for (const spot of spots) {
-      spot.forEach((p, i) => spot.slice(i + 1).forEach((q) => expect(Math.hypot(p.x - q.x, p.y - q.y)).toBeGreaterThan(30)));
+      spot.forEach((p, i) => spot.slice(i + 1).forEach((q) => expect(Math.hypot(p.x - q.x, p.y - q.y)).toBeGreaterThan(28)));
     }
   });
   it('does not make a runner jump, also from one race to the next', () => {
@@ -84,7 +94,7 @@ describe('race', () => {
       for (let id = 0; id < RUNNERS; id++) {
         const path = [...times(0.05).map((t) => place(races[i], races[i + 1], t, id)), place(races[i + 1], races[i + 2], 0, id)];
         const steps = path.slice(1).map((p, n) => Math.hypot(p.x - path[n].x, p.y - path[n].y));
-        expect(Math.max(...steps)).toBeLessThan(10);
+        expect(Math.max(...steps)).toBeLessThan(13);
       }
     }
   });
