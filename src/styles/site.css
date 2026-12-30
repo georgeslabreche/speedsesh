@@ -43,14 +43,11 @@ footer { border-top: 1px solid var(--line); padding: 1.5rem 1rem; color: var(--m
 
 /* Forms. The 1rem font size prevents zoom on iOS. */
 label { display: grid; gap: 0.25rem; font-weight: 600; font-size: 0.95rem; min-width: 0; }
-input, select, textarea, button { font: inherit; font-size: 1rem; }
-input, select, textarea { width: 100%; min-width: 0; min-height: 2.75rem; padding: 0.5rem 0.6rem; border: 1px solid #7d8a84; border-radius: 0.35rem; background: #fff; color: var(--ink); font-weight: 400; }
-button, .button { min-height: 2.75rem; padding: 0.55rem 1rem; border: 1px solid var(--ink); border-radius: 0.35rem; background: #fff; color: var(--ink); font-weight: 600; cursor: pointer; }
-.button { display: inline-block; background: var(--track); border-color: var(--track); color: #fff; text-decoration: none; }
-.button:hover { background: var(--track-dark); }
+input, select, button { font: inherit; font-size: 1rem; }
+input, select { width: 100%; min-width: 0; min-height: 2.75rem; padding: 0.5rem 0.6rem; border: 1px solid #7d8a84; border-radius: 0.35rem; background: #fff; color: var(--ink); font-weight: 400; }
+button { min-height: 2.75rem; padding: 0.55rem 1rem; border: 1px solid var(--ink); border-radius: 0.35rem; background: #fff; color: var(--ink); font-weight: 600; cursor: pointer; }
 .trip { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; align-items: end; }
 .hint { color: var(--muted); }
-.submission, .submission [data-for] { display: grid; gap: 1rem; }
 
 .layout { display: grid; gap: 1rem; }
 .layout > * { min-width: 0; }

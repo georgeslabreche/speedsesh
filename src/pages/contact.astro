@@ -1,0 +1,15 @@
+---
+import Base from '../layouts/Base.astro';
+import { CONTACT_EMAIL, correctionLink } from '../lib/contact';
+---
+<Base title="Send a correction to Track Finder" description="Email a correction for a club, a track session or a running track.">
+  <h1>Send a correction</h1>
+  <p>Is a club, a session or a track not correct on this site? Send an email to <a href={correctionLink('')}>{CONTACT_EMAIL}</a>.</p>
+  <p>Include these details:</p>
+  <ul>
+    <li>The city and the name of the club or track.</li>
+    <li>What is not correct, and the correct information.</li>
+    <li>A link to a page that shows the correct information, if there is one.</li>
+  </ul>
+  <p>If you represent a club, you can also ask us to change or remove its name and logo.</p>
+</Base>
