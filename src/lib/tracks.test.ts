@@ -73,6 +73,9 @@ describe('nameFor', () => {
     const places = [place('Big Park', 40, -73, 0.01), place('School', 40, -73, 0.002)];
     expect(nameFor(shape(1, 40, -73, 0.0005), places)).toBe('School');
   });
+  it('does not use a very large park, because its bounds include the streets around it', () => {
+    expect(nameFor(shape(1, 40.01, -73, 0.0005), [place('Central Park', 40, -73, 0.02)])).toBe('Unnamed track');
+  });
   it('says when the place is only near', () => {
     expect(nameFor(shape(1, 40, -73, 0.0002), [place('School', 40.001, -73, 0.0003)])).toBe('Track near School');
   });

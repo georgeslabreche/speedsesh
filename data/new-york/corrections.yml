@@ -6,3 +6,9 @@ corrections:
     name: Riverbank State Park
   parks-east-river-park:
     notice: This track can be closed. The city is rebuilding the park, and OpenStreetMap no longer shows a track here.
+  osm-relation-14590125:
+    name: Wagner College
+  osm-way-1053425609:
+    name: Flushing Meadows-Corona Park
+  osm-way-533490533:
+    name: Pelham Bay Park
