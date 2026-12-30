@@ -162,8 +162,11 @@ function drawMarkers(visible: SiteTrack[]) {
       .bindPopup(() => el('div', { class: 'popup' },
         el('strong', {}, t.name),
         el('span', {}, `${ACCESS[t.access]}. ${SETTING[t.setting]}. ${SIZE[t.size]}.`),
-        ...(groupsAt.get(t.id) ?? []).map((g) => el('span', {}, link(g.website, g.name))),
-        link(directions(t), 'Directions'),
+        club && el('div', { class: 'here' },
+          el('strong', {}, 'Clubs that run here'),
+          ...groupsAt.get(t.id)!.map((g) => el('p', {}, logo(g), link(g.website, g.name))),
+        ),
+        link(directions(t), 'Get directions', 'directions'),
       ))
       .addTo(markers);
   }

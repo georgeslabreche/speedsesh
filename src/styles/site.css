@@ -56,6 +56,10 @@ button, .button { min-height: 2.75rem; padding: 0.55rem 1rem; border: 1px solid 
 .layout > * { min-width: 0; }
 .map-wrap { order: -1; }
 #map { height: 24vh; min-height: 10rem; border-radius: 0.5rem; z-index: 0; }
+.popup .here { border-top: 1px solid var(--line); margin-top: 0.4rem; padding-top: 0.5rem; }
+.popup .here p { margin: 0; }
+.popup a { color: var(--track-dark); }
+.popup .directions { margin-top: 0.5rem; padding: 0.6rem 1rem; border-radius: 0.35rem; background: var(--ink); color: #fff; font-weight: 600; text-align: center; text-decoration: none; }
 .legend { list-style: none; margin: 0; padding: 0.5rem 0 0; display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; font-size: 0.9rem; }
 .legend li { display: flex; align-items: center; gap: 0.4rem; }
 .dot { width: 0.8rem; height: 0.8rem; border-radius: 50%; background: #4a5a55; }
