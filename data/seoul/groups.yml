@@ -1,2 +1,19 @@
 # Track run groups. See docs/DATA-GUIDE.md before you edit this file.
-groups: []
+groups:
+  - id: seoul-flyers
+    name: Seoul Flyers Running Club
+    website: https://seoulflyers.wixsite.com/seoulflyers
+    social:
+      instagram: https://www.instagram.com/seoulflyers/
+      facebook: https://www.facebook.com/seoulflyersrunningclub
+    visitors: welcome
+    visitorNote: Group runs are open to runners of all levels, Korean and expat. Short-term visitors to Korea do not need a membership.
+    cost: Free
+    source: https://seoulflyers.wixsite.com/seoulflyers/runs
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "19:00"
+        tracks: [osm-way-1356777142, osm-relation-6163484]
+        workout: "Track workout that changes each week, with no set pace or distance"
+        note: "Two sessions occur at the same time. One is at the Yonsei University track near the South Gate. The other is at the Sinbanpo track in the Banpo sports complex, near Sinbanpo Station exit 4. Message the club before you go, because its Meetup calendar lists only the weekend runs."

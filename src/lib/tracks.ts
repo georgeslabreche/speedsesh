@@ -33,6 +33,8 @@ export type Track = {
   address?: string;
   website?: string;
   accessNote?: string;
+  /** True for a track of a school, college or university. */
+  school?: boolean;
   source: string;
   /** Diagonal of the bounding box in meters. The import removes it before it writes the file. */
   diagonal?: number;
@@ -71,8 +73,9 @@ export function isRunningTrack(e: OsmElement): boolean {
   return !e.tags.athletics || e.tags.athletics === 'running';
 }
 
-/** False for a playground loop or another short outdoor loop. Indoor and private tracks have no minimum. */
+/** False for a cycling track, a playground loop or another short outdoor loop. Indoor and private tracks have no minimum. */
 export function isLongEnough(t: Track): boolean {
+  if (/vel[oó]drom|競輪/i.test(t.name)) return false;
   if (t.setting === 'indoor' || t.access === 'private') return true;
   if (t.size !== 'full' && /playground/i.test(t.name)) return false;
   if (t.length) return parseFloat(t.length) >= MINIMUM_OUTDOOR_MILES;
@@ -89,19 +92,48 @@ export function removeNested(elements: OsmElement[]): OsmElement[] {
   return kept;
 }
 
-/** Names a track from its own tag, then the smallest place around it, then the nearest place. */
-export function nameFor(track: OsmElement, places: OsmElement[]): string {
-  if (track.tags.name) return track.tags.name;
+const LATIN = /\p{Script=Latin}/u;
+const OTHER_SCRIPT = /(?!\p{Script=Latin})\p{L}/u;
+
+/** Name that a visitor can read. A local name in a different script stays in parentheses, because signs use it. */
+function readableName(tags: Record<string, string>): string {
+  const { name } = tags;
+  const latin = [tags['name:en'], tags['name:fr']].find((n) => n && LATIN.test(n) && !OTHER_SCRIPT.test(n));
+  if (!latin || !OTHER_SCRIPT.test(name)) return name;
+  return LATIN.test(name) ? latin : `${latin} (${name})`;
+}
+
+const SCHOOL_NAME = /\b(schools?|elementary|polytechnic|educativ\w+|escolar|hoërskool|college|academy|universi\w+|institut\w*|escuela|colegio|colégio|escola|liceo|lycée|lycee|collège|école|\w*schule|\w*gymnasium|scuola|istituto|ies|ceip)(?![\p{L}])|高校|高等学校|中学|小学校|中等教育|学園|大学|학교/iu;
+/** True for the name of a school, college or university. */
+export const isSchoolName = (name: string) => SCHOOL_NAME.test(name);
+
+/** The smallest place around a track, then the nearest place. */
+function placeOf(track: OsmElement, places: OsmElement[]): { place: OsmElement; around: boolean } | undefined {
   const c = center(track.bounds!);
   const around = places
     .filter((p) => p.bounds && diagonal(p.bounds) <= MAXIMUM_PLACE_DIAGONAL && contains(p.bounds, c))
     .sort((a, b) => diagonal(a.bounds!) - diagonal(b.bounds!));
-  if (around.length) return around[0].tags.name;
+  if (around.length) return { place: around[0], around: true };
   const near = places
     .map((p) => ({ p, d: distanceMeters(c, p.bounds ? center(p.bounds) : { lat: p.lat!, lon: p.lon! }) }))
     .filter(({ d }) => d <= 200)
     .sort((a, b) => a.d - b.d);
-  return near.length ? `Track near ${near[0].p.tags.name}` : 'Unnamed track';
+  return near.length ? { place: near[0].p, around: false } : undefined;
+}
+
+/** Names a track from its own tag, or from a place. */
+export function nameFor(track: OsmElement, places: OsmElement[]): string {
+  if (track.tags.name) return readableName(track.tags);
+  const found = placeOf(track, places);
+  if (!found) return 'Unnamed track';
+  return found.around ? readableName(found.place.tags) : `Track near ${readableName(found.place.tags)}`;
+}
+
+/** True when the track has the name of a school, or when the place that identifies it is a school. */
+function isSchoolTrack(track: OsmElement, places: OsmElement[]): boolean {
+  if (isSchoolName(track.tags.name ?? '')) return true;
+  const found = placeOf(track, places);
+  return Boolean(found?.place.tags.amenity && (found.around || !track.tags.name));
 }
 
 export function fromOsm(e: OsmElement, places: OsmElement[]): Track {
@@ -119,6 +151,7 @@ export function fromOsm(e: OsmElement, places: OsmElement[]): Track {
     source: `https://www.openstreetmap.org/${e.type}/${e.id}`,
     diagonal: diagonal(e.bounds!),
   };
+  if (isSchoolTrack(e, places)) track.school = true;
   if (surface) track.surface = surface;
   if (Number(lanes) > 0) track.lanes = Number(lanes);
   if (lit === 'yes' || lit === 'no') track.lit = lit === 'yes';
@@ -165,6 +198,7 @@ export function mergeOfficial(
           .sort((a, b) => Number(b.t.size === size) - Number(a.t.size === size) || a.d - b.d)[0]?.t;
     if (match) {
       Object.assign(match, facts);
+      delete match.school;
       used.add(match.id);
     } else {
       const id = `parks-${slug(decode(o.Name))}`;
@@ -209,6 +243,7 @@ export function mergeFacilities(
       .sort((a, b) => a.d - b.d)[0]?.t;
     if (match) {
       if (match.access === 'public') continue;
+      delete match.school;
       Object.assign(match, { access: 'public', source }, name && { name }, surface && !match.surface && { surface });
       continue;
     }

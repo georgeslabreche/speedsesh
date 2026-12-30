@@ -1,0 +1,11 @@
+# Tracks in YMCAs, private clubs and other facilities. See docs/DATA-GUIDE.md before you edit this file.
+facilities:
+  - id: higashi-shinkoiwa
+    name: Higashi-Shinkoiwa Sports Ground (東新小岩運動場)
+    lat: 35.7219
+    lon: 139.8636
+    size: full
+    setting: outdoor
+    access: public
+    accessNote: Atomi Club says that entry costs ¥300 and that individuals and other clubs use the track at the same time.
+    source: https://www.openstreetmap.org/relation/20449779

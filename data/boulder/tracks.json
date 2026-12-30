@@ -10,7 +10,8 @@
    "access": "unknown",
    "source": "https://www.openstreetmap.org/relation/10219763",
    "surface": "tartan",
-   "lanes": 6
+   "lanes": 6,
+   "school": true
   },
   {
    "id": "osm-relation-11135822",
@@ -21,7 +22,8 @@
    "setting": "outdoor",
    "access": "unknown",
    "source": "https://www.openstreetmap.org/relation/11135822",
-   "lanes": 6
+   "lanes": 6,
+   "school": true
   },
   {
    "id": "osm-relation-11135824",
@@ -45,7 +47,8 @@
    "access": "unknown",
    "source": "https://www.openstreetmap.org/relation/12819725",
    "surface": "tartan",
-   "lanes": 6
+   "lanes": 6,
+   "school": true
   },
   {
    "id": "osm-relation-18710883",
@@ -56,7 +59,8 @@
    "setting": "outdoor",
    "access": "unknown",
    "source": "https://www.openstreetmap.org/relation/18710883",
-   "lanes": 6
+   "lanes": 6,
+   "school": true
   },
   {
    "id": "osm-way-167317982",

@@ -1,6 +1,7 @@
 # Tracks in YMCAs, private clubs and other facilities. See docs/DATA-GUIDE.md before you edit this file.
 facilities:
   - id: university-of-minnesota-field-house
+    school: true
     name: University of Minnesota Field House
     lat: 44.97679
     lon: -93.23105
@@ -14,6 +15,7 @@ facilities:
     source: https://recwell.umn.edu/facilities
 
   - id: university-recreation-and-wellness-center
+    school: true
     name: University Recreation and Wellness Center
     lat: 44.97567
     lon: -93.22995

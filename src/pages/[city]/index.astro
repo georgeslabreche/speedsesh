@@ -39,6 +39,7 @@ const payload = JSON.stringify({ id, city, groups, tracks, base }).replace(/</g,
         <label>Setting <select name="setting"><option value="">Outdoor and indoor</option><option value="outdoor">Outdoor</option><option value="indoor">Indoor</option><option value="unknown">Not confirmed</option></select></label>
         <label>Access <select name="access">{!startPublic && <option value="">All</option>}<option value="public">Public</option><option value="private">Private</option><option value="unknown">Not confirmed</option>{startPublic && <option value="">All</option>}</select></label>
         <label>Size <select name="size"><option value="">All sizes</option><option value="full">Full size</option><option value="small">Small</option></select></label>
+        <label>Schools and colleges <select name="schools"><option value="">Show their tracks</option><option value="no">Hide their tracks</option></select></label>
       </form>
       <div id="list"></div>
       <noscript>

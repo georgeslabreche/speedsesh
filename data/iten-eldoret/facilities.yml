@@ -1,0 +1,14 @@
+# Tracks that are not in tracks.json. See docs/DATA-GUIDE.md before you edit this file.
+facilities:
+  - id: hatc-track
+    name: Lornah Kiplagat Sports Academy (HATC Track)
+    lat: 0.64767
+    lon: 35.48243
+    size: full
+    setting: outdoor
+    access: private
+    length: 400 m
+    surface: tartan
+    accessNote: Free for guests who stay at the High Altitude Training Centre. The website does not state a fee or a rule for other runners. Ask the centre.
+    website: https://hatc-iten.com/
+    source: https://hatc-iten.com/about/

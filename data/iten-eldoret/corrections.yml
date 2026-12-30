@@ -1,0 +1,9 @@
+# Corrections to tracks.json. The key is the track id. These values replace the imported values.
+corrections:
+  osm-relation-14326158:
+    notice: Kipchoge Keino Stadium is under construction. In December 2026 the new track surface was not in place. Ask in Eldoret before you go.
+    source: https://k24.digital/sports/afcon/kipchoge-keino-stadium-construction-update-canopy-installation-gathers-pace-ahead-of-completion-deadline
+  osm-way-1376081260:
+    name: Kamariny Stadium
+    notice: The Kamariny track closed for construction in July 2025. No source confirms that it is open again.
+    source: https://www.theswissside.com/kamariny

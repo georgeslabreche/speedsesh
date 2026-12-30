@@ -1,5 +1,6 @@
 facilities:
   - id: walkup-skydome
+    school: true
     name: Walkup Skydome (NAU Indoor Track)
     lat: 35.18051
     lon: -111.6529

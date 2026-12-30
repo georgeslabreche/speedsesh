@@ -1,2 +1,86 @@
 # Track run groups. See docs/DATA-GUIDE.md before you edit this file.
-groups: []
+groups:
+  - id: namban-rengo
+    name: Namban Rengo (南蛮連合)
+    website: https://namban.org/
+    social:
+      instagram: https://www.instagram.com/nambanrengo/
+      facebook: https://www.facebook.com/NambanRengo
+    logo: { file: namban-rengo.png, source: "https://namban.org/" }
+    visitors: welcome
+    visitorNote: Anyone can join, at any level and of any nationality. The club says that you can join the session whenever you visit Japan.
+    cost: Free. Membership is optional and costs ¥2,075 a year.
+    source: https://namban.org/faq/
+    lastChecked: 2026-12-30
+    sessions:
+      - day: wednesday
+        time: "19:30"
+        tracks: [osm-relation-17573365]
+        workout: Intervals in three groups of similar speed
+        note: New runners meet the leader at 7:15 PM inside Oda Field, at the corner closest to the entrance. The club sometimes uses a different venue. Check its Instagram page before you go.
+
+  - id: harriers
+    name: Harriers (ハリアーズ)
+    website: https://www.harriers.jp/
+    social:
+      facebook: https://www.facebook.com/harriers.jp
+      x: https://x.com/tokyoharriers
+    logo: { file: harriers.png, source: "https://www.harriers.jp/" }
+    visitors: welcome
+    visitorNote: Visitors can pay for one session. The first trial session is free. Apply at least 3 days before.
+    cost: The first trial is free. After that, a visitor pays ¥3,800 for one session.
+    source: https://www.harriers.jp/program/
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "19:00"
+        tracks: [osm-relation-17573365]
+        workout: "Coached intervals, build-up runs or pace runs in groups by ability"
+        note: The session moves to a different place when Oda Field is not available. Check the monthly schedule on the club website.
+
+  - id: popolo-ac
+    name: Popolo AC (ポポロAC)
+    website: https://www.popoloac.com/
+    logo: { file: popolo-ac.png, source: "https://www.popoloac.com/" }
+    visitors: welcome
+    visitorNote: The club offers a free trial session to people who are interested in membership. Apply by Thursday of the week before. There is no trial on the time trial day at the end of the month.
+    cost: The trial is free. Membership is ¥6,000 a year.
+    source: https://www.popoloac.com/recruiting/
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "19:00"
+        tracks: [osm-relation-17573365]
+        workout: "Pace runs, intervals or build-up runs in groups by ability"
+        note: The session moves to a different place when Oda Field is not available. The club also meets there on one Friday a month.
+
+  - id: tokyo-dom-runners
+    name: Tokyo DoM Runners (東京ドMランナーズ)
+    website: https://tokyommmrunners.jimdofree.com/
+    social: { instagram: https://www.instagram.com/tokyo_tdmr_runners/ }
+    visitors: welcome
+    visitorNote: First-time runners can join. Contact the club on LINE first. The club prefers runners who can do 5 km in less than 40 minutes or 10 km in 70 minutes.
+    cost: Free
+    source: https://tokyommmrunners.jimdofree.com/④活動拠点-練習内容/
+    lastChecked: 2026-12-30
+    sessions:
+      - day: friday
+        time: "19:40"
+        tracks: [osm-relation-17573365]
+        workout: "Intervals or pace runs, with an easy run as an option"
+        note: The group meets at 7:40 PM and starts to run just before 8 PM. Some Fridays are at a different place. Check the dates on the club website.
+
+  - id: atomi-club
+    name: Atomi Club (アトミクラブ)
+    website: https://atomi.main.jp/v2/
+    visitors: members
+    visitorNote: The sessions are for members. The club accepts new members through a form on its website.
+    cost: Membership is ¥1,500 a year plus a ¥2,000 joining fee. Each session costs ¥500 at Oda Field or ¥300 at Higashi-Shinkoiwa.
+    source: https://atomi.main.jp/v2/%e7%b7%b4%e7%bf%92%e3%83%a1%e3%83%8b%e3%83%a5%e3%83%bc/
+    lastChecked: 2026-12-30
+    sessions:
+      - day: thursday
+        time: "18:55"
+        tracks: [osm-relation-17573365, higashi-shinkoiwa]
+        workout: "Pace runs, build-up runs or long intervals"
+        note: The venue changes. The group meets at 6:55 PM at Oda Field or at 7:05 PM at Higashi-Shinkoiwa. Check the schedule on the club website.

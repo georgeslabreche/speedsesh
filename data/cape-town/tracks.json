@@ -46,7 +46,8 @@
    "setting": "outdoor",
    "access": "unknown",
    "source": "https://www.openstreetmap.org/relation/16786685",
-   "surface": "grass"
+   "surface": "grass",
+   "school": true
   },
   {
    "id": "osm-relation-17046360",
@@ -68,7 +69,8 @@
    "setting": "outdoor",
    "access": "unknown",
    "source": "https://www.openstreetmap.org/relation/17064876",
-   "surface": "grass"
+   "surface": "grass",
+   "school": true
   },
   {
    "id": "osm-relation-20685105",
@@ -132,7 +134,8 @@
    "size": "full",
    "setting": "outdoor",
    "access": "unknown",
-   "source": "https://www.openstreetmap.org/way/476408277"
+   "source": "https://www.openstreetmap.org/way/476408277",
+   "school": true
   }
  ]
 }

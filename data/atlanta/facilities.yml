@@ -13,6 +13,7 @@ facilities:
     source: https://ymcaatlanta.org/locations/decatur-family-ymca
 
   - id: georgia-tech-crc
+    school: true
     name: Georgia Tech Campus Recreation Center
     lat: 33.77553
     lon: -84.40395

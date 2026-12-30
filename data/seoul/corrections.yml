@@ -1,0 +1,4 @@
+# Corrections to tracks.json. The key is the track id. These values replace the imported values.
+corrections:
+  osm-way-1356777142:
+    name: Yonsei University (연세대학교)
