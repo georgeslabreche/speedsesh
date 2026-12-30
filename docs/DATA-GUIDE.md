@@ -1,0 +1,33 @@
+# Data guide
+
+The site has no database. Each city has a folder in `data/`. The build reads these files and fails when a value is not valid.
+
+| File | Contents | Who edits it |
+|---|---|---|
+| `city.yml` | City name, map position and start points. | A person. |
+| `groups.yml` | Clubs and their track sessions. | A person. |
+| `facilities.yml` | Tracks in YMCAs, private clubs and other facilities. | A person. |
+| `corrections.yml` | Values that replace an imported value. | A person. |
+| `official-points.yml` | Coordinates that the city directory does not have. | A person. |
+| `tracks.json` | Tracks from OpenStreetMap and the city directory. | The import script only. |
+
+## Add or change a group
+
+1. Find the track id in `tracks.json` or `facilities.yml`.
+2. Copy an entry in `groups.yml` and change the values.
+3. Set `visitors` to `welcome`, `members` or `unknown`. Use `unknown` when the club does not state a rule.
+4. Do not include `cost` when the club does not state it.
+5. Use a 24-hour time in quotation marks, for example `"18:30"`.
+6. Set `source` to the page that states the schedule. Set `lastChecked` to the date of the check.
+
+Put the logo in `public/logos/` as a PNG file. Take the logo from the website of the club and record that page in `logo.source`. Remove the logo if the club requests it.
+
+## Correct a track
+
+Add the track id and the new values to `corrections.yml`. Do not edit `tracks.json`, because the next import replaces it.
+
+## Update the imported tracks
+
+```sh
+npm run import:tracks
+```

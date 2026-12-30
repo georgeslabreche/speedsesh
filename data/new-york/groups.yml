@@ -1,0 +1,118 @@
+# Track run groups. See docs/DATA-GUIDE.md before you edit this file.
+groups:
+  - id: brooklyn-track-club
+    name: Brooklyn Track Club
+    website: https://www.brooklyntrackclub.org/
+    logo: { file: brooklyn-track-club.png, source: "https://www.brooklyntrackclub.org/" }
+    visitors: welcome
+    visitorNote: Sessions are for members, but the club invites people who visit New York to come to a practice. It recommends Tuesday.
+    cost: Membership is $18 a month or $200 a year. The website does not state a visitor fee.
+    source: https://www.brooklyntrackclub.org/run
+    lastChecked: 2026-12-30
+    sessions:
+      - { day: tuesday, time: "07:00", tracks: [osm-relation-4102021], workout: "Short, fast intervals" }
+      - { day: tuesday, time: "19:00", tracks: [osm-relation-4102021], workout: "Short, fast intervals" }
+
+  - id: north-brooklyn-runners
+    name: North Brooklyn Runners
+    website: https://northbrooklynrunners.org/
+    logo: { file: north-brooklyn-runners.png, source: "https://northbrooklynrunners.org/" }
+    visitors: welcome
+    visitorNote: Every run welcomes new members, and the evening workout is open to all paces.
+    cost: Free
+    source: https://northbrooklynrunners.org/nbr-schedule-day
+    lastChecked: 2026-12-30
+    sessions:
+      - { day: thursday, time: "06:45", tracks: [osm-relation-4102021], workout: Track workout of 3 to 5 miles }
+      - day: thursday
+        time: "19:30"
+        tracks: [osm-relation-4102021]
+        workout: Track workout of 3 to 5 miles
+        note: The guided warm-up starts at 7:10 PM. Meet at the recycle bins at the north side of the track.
+
+  - id: queens-distance-runners
+    name: Queens Distance Runners
+    website: https://queensdistance.org/
+    logo: { file: queens-distance-runners.png, source: "https://queensdistance.org/" }
+    visitors: welcome
+    visitorNote: Beginner friendly. The club says "Join us any time!"
+    source: https://queensdistance.org/weekly-runs/middle-village-community-track/
+    lastChecked: 2026-12-30
+    sessions:
+      - day: wednesday
+        time: "06:30"
+        tracks: [osm-relation-5318175]
+        workout: Track workout of 1 to 3 miles
+        note: The session starts with a group photo at about 6:30 AM.
+
+  - id: manhattan-track-club
+    name: Manhattan Track Club
+    website: https://www.manhattantc.com/
+    logo: { file: manhattan-track-club.png, source: "https://www.manhattantc.com/" }
+    visitors: welcome
+    visitorNote: Adults of all levels can join. Sign up on Heylo for a 30-day free trial.
+    cost: $20 a month or $185 a year after the free trial
+    source: https://www.manhattantc.com/membership
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "19:00"
+        tracks: [osm-relation-5751937, armory, parks-east-river-park]
+        workout: Intervals
+        note: The venue changes. It can also be the Williamsburg Bridge. Ask the club which one is in use.
+
+  - id: central-park-track-club
+    name: Central Park Track Club
+    website: https://centralparktc.org/
+    visitors: unknown
+    source: https://centralparktc.org/
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "18:30"
+        tracks: [osm-relation-5751986, osm-relation-5751937]
+        workout: Coached track workout
+        note: The venue is Icahn Stadium or Riverbank. Ask the club which one is in use.
+      - day: thursday
+        time: "18:30"
+        tracks: [osm-relation-5751986, osm-relation-5751937]
+        workout: Coached track workout
+        note: The venue is Icahn Stadium or Riverbank. Ask the club which one is in use.
+
+  - id: saints-run-club
+    name: Saints Run Club
+    website: https://saintsrunclub.com/
+    logo: { file: saints-run-club.png, source: "https://saintsrunclub.com/" }
+    visitors: unknown
+    visitorNote: The club says that no runner is left behind, regardless of pace.
+    source: https://saintsrunclub.com/
+    lastChecked: 2026-12-30
+    sessions:
+      - { day: wednesday, time: "06:00", tracks: [osm-relation-1635623], workout: Speed workout }
+
+  - id: astoria-runners
+    name: Astoria Runners
+    website: https://astoriarunners.com/
+    logo: { file: astoria-runners.png, source: "https://astoriarunners.com/", background: "#1b1b1f" }
+    visitors: welcome
+    visitorNote: All levels and all paces are welcome.
+    source: https://www.meetup.com/astoriarunners/
+    lastChecked: 2026-12-30
+    sessions:
+      - day: friday
+        time: "07:30"
+        tracks: [osm-relation-1635623]
+        workout: 45-minute interval run
+        note: The day and time come from Meetup listings, not from the club website. Confirm them on Meetup.
+
+  - id: tmirce
+    name: "The Most Informal Running Club, Ever"
+    website: https://www.nyc-informalrunning.com/
+    logo: { file: tmirce.png, source: "https://www.nyc-informalrunning.com/" }
+    visitors: unknown
+    visitorNote: The club asks runners to RSVP on Meetup.
+    cost: Free membership
+    source: https://www.nyc-informalrunning.com/monday-track
+    lastChecked: 2026-12-30
+    sessions:
+      - { day: monday, time: "19:00", tracks: [osm-relation-4102021], workout: Group speed workout }

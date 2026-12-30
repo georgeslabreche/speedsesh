@@ -1,0 +1,144 @@
+# Tracks in YMCAs, private clubs and other facilities. See docs/DATA-GUIDE.md before you edit this file.
+facilities:
+  - id: bedford-stuyvesant-ymca
+    name: Bedford-Stuyvesant YMCA
+    lat: 40.68537
+    lon: -73.9559
+    size: unknown
+    setting: unknown
+    access: private
+    accessNote: YMCA membership or a guest pass can be necessary. Ask the branch.
+    address: 1121 Bedford Avenue, Brooklyn
+    website: https://ymcanyc.org/locations/bedford-stuyvesant-ymca
+    source: https://ymcanyc.org/locations/bedford-stuyvesant-ymca
+
+  - id: cross-island-ymca
+    name: Cross Island YMCA
+    lat: 40.73274
+    lon: -73.72987
+    size: unknown
+    setting: unknown
+    access: private
+    accessNote: YMCA membership or a guest pass can be necessary. Ask the branch.
+    address: 238-10 Hillside Avenue, Bellerose
+    website: https://ymcanyc.org/locations/cross-island-ymca
+    source: https://ymcanyc.org/locations/cross-island-ymca
+
+  - id: long-island-city-ymca
+    name: Long Island City YMCA
+    lat: 40.74533
+    lon: -73.93441
+    size: unknown
+    setting: unknown
+    access: private
+    accessNote: YMCA membership or a guest pass can be necessary. Ask the branch.
+    website: https://ymcanyc.org/locations/long-island-city-ymca
+    source: https://ymcanyc.org/locations/long-island-city-ymca
+
+  - id: mcburney-ymca
+    name: McBurney YMCA
+    lat: 40.738
+    lon: -73.99993
+    size: small
+    setting: indoor
+    access: private
+    accessNote: YMCA membership or a guest pass can be necessary. Ask the branch.
+    address: 125 West 14th Street, New York
+    website: https://ymcanyc.org/locations/mcburney-ymca
+    source: https://ymcanyc.org/locations/mcburney-ymca
+
+  - id: north-brooklyn-ymca
+    name: North Brooklyn YMCA
+    lat: 40.68473
+    lon: -73.88503
+    size: unknown
+    setting: unknown
+    access: private
+    accessNote: YMCA membership or a guest pass can be necessary. Ask the branch.
+    address: 570 Jamaica Avenue, Brooklyn
+    website: https://ymcanyc.org/locations/north-brooklyn-ymca
+    source: https://ymcanyc.org/locations/north-brooklyn-ymca
+
+  - id: park-slope-armory-ymca
+    name: Park Slope Armory YMCA
+    lat: 40.66284
+    lon: -73.98501
+    size: small
+    setting: indoor
+    access: private
+    accessNote: YMCA membership or a guest pass can be necessary. Ask the branch.
+    address: 361 15th Street, Brooklyn
+    website: https://ymcanyc.org/locations/park-slope-armory-ymca
+    source: https://ymcanyc.org/locations/park-slope-armory-ymca
+
+  - id: prospect-park-ymca
+    name: Prospect Park YMCA
+    lat: 40.66859
+    lon: -73.98663
+    size: unknown
+    setting: unknown
+    access: private
+    accessNote: YMCA membership or a guest pass can be necessary. Ask the branch.
+    address: 357 Ninth Street, Brooklyn
+    website: https://ymcanyc.org/locations/prospect-park-ymca
+    source: https://ymcanyc.org/locations/prospect-park-ymca
+
+  - id: south-shore-ymca
+    name: South Shore YMCA
+    lat: 40.54261
+    lon: -74.165
+    size: unknown
+    setting: unknown
+    access: private
+    accessNote: YMCA membership or a guest pass can be necessary. Ask the branch.
+    address: 3939 Richmond Avenue, Staten Island
+    website: https://ymcanyc.org/locations/south-shore-ymca
+    source: https://ymcanyc.org/locations/south-shore-ymca
+
+  - id: vanderbilt-ymca
+    name: Vanderbilt YMCA
+    lat: 40.75338
+    lon: -73.97322
+    size: unknown
+    setting: unknown
+    access: private
+    accessNote: YMCA membership or a guest pass can be necessary. Ask the branch.
+    address: 224 East 47th Street, New York
+    website: https://ymcanyc.org/locations/vanderbilt-ymca
+    source: https://ymcanyc.org/locations/vanderbilt-ymca
+
+  - id: west-side-ymca
+    name: West Side YMCA
+    lat: 40.77094
+    lon: -73.98274
+    size: small
+    setting: indoor
+    access: private
+    accessNote: YMCA membership or a guest pass can be necessary. Ask the branch.
+    address: 5 West 63rd Street, New York
+    website: https://ymcanyc.org/locations/west-side-ymca
+    source: https://ymcanyc.org/locations/west-side-ymca
+
+  - id: armory
+    name: The Armory
+    lat: 40.84216
+    lon: -73.94133
+    size: small
+    setting: indoor
+    access: private
+    accessNote: The venue hosts more than 100 meets a year. Ask about sessions that are open to the public.
+    address: 216 Fort Washington Avenue, New York
+    website: https://www.armory.nyc/
+    source: https://www.armory.nyc/
+
+  - id: chelsea-piers-fitness
+    name: Chelsea Piers Fitness
+    lat: 40.7456
+    lon: -74.00997
+    size: unknown
+    setting: indoor
+    access: private
+    accessNote: Private club. Ask about day passes.
+    address: Pier 60, New York
+    website: https://www.chelseapiers.com/fitness/locations/chelsea/
+    source: https://fullthrottle.nyc/guides/running-101/
