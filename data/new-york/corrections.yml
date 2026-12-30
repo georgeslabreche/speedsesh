@@ -1,0 +1,8 @@
+# Corrections to tracks.json. The key is the track id. These values replace the imported values.
+corrections:
+  osm-relation-5751986:
+    name: "Icahn Stadium, Randall's Island"
+  osm-relation-5751937:
+    name: Riverbank State Park
+  parks-east-river-park:
+    notice: This track can be closed. The city is rebuilding the park, and OpenStreetMap no longer shows a track here.
