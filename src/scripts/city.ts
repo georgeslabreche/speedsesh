@@ -4,6 +4,7 @@ import { distanceMeters, type Point } from '../lib/geo';
 import type { City, Group, SiteTrack } from '../lib/schema';
 import { addDays, formatDate, formatTime, occurrences, todayIn, type Occurrence } from '../lib/sessions';
 import { correctionLink } from '../lib/contact';
+import { RUNNER_SVG } from '../lib/runner';
 import { el } from './dom';
 
 type Data = { id: string; city: City; groups: Group[]; tracks: SiteTrack[]; base: string };
@@ -64,8 +65,9 @@ function setStart(point: Point | null, choice: string, message: string) {
   status.textContent = message;
   startMarker.clearLayers();
   if (point) {
-    L.circleMarker([point.lat, point.lon], { radius: 9, color: '#fff', weight: 3, fillColor: '#1d5fa8', fillOpacity: 1 })
-      .bindTooltip('Your starting point').addTo(startMarker);
+    const icon = L.divIcon({ html: RUNNER_SVG, className: 'runner', iconSize: [40, 42] });
+    L.marker([point.lat, point.lon], { icon, alt: 'Your starting point', keyboard: false, interactive: false })
+      .addTo(startMarker);
     map.setView([point.lat, point.lon], 13);
   }
 }
@@ -155,7 +157,7 @@ function drawMarkers(visible: SiteTrack[]) {
   for (const t of visible) {
     const club = groupsAt.has(t.id);
     L.circleMarker([t.lat, t.lon], {
-      radius: club ? 10 : 6, color: '#fff', weight: 2, fillColor: club ? '#b93f26' : '#4a5a55', fillOpacity: 0.95, bubblingMouseEvents: false,
+      radius: 8, color: '#fff', weight: 2, fillColor: club ? '#b93f26' : '#4a5a55', fillOpacity: 0.95, bubblingMouseEvents: false,
     })
       .bindPopup(() => el('div', { class: 'popup' },
         el('strong', {}, t.name),

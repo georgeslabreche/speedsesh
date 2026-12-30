@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { loadCities } from '../../lib/cities';
+import { RUNNER_SVG } from '../../lib/runner';
 import { formatTime } from '../../lib/sessions';
 export async function getStaticPaths() {
   return (await loadCities()).map((data) => ({ params: { city: data.id }, props: data }));
@@ -47,7 +48,7 @@ const payload = JSON.stringify({ id, city, groups, tracks, base }).replace(/</g,
       <ul class="legend">
         <li><i class="dot club"></i>A club runs here</li>
         <li><i class="dot"></i>No known club</li>
-        <li><i class="dot you"></i>Your starting point</li>
+        <li><span class="runner" set:html={RUNNER_SVG} />Your starting point</li>
       </ul>
     </div>
   </div>
