@@ -140,7 +140,7 @@ function trackCard(t: SiteTrack) {
       ? el('div', { class: 'here' }, el('strong', {}, 'Clubs that run here'), ...here.map((g) => el('p', {}, logo(g), link(g.website, g.name))))
       : el('div', { class: 'start' },
           el('strong', {}, 'No known club runs here.'),
-          el('p', {}, 'Be the first. Pick a day, invite a few runners and start a weekly track meetup here.'),
+          el('p', {}, 'Be the first. Pick a day, invite a few runners and start a weekly track meetup.'),
         ),
     directionsButton(t),
     el('p', { class: 'actions' },
