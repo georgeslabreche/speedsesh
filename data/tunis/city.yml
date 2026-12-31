@@ -1,0 +1,18 @@
+name: Tunis
+region: Africa
+timezone: Africa/Tunis
+center: { lat: 36.82, lon: 10.2 }
+radiusKm: 16
+zoom: 11
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: medina, name: Medina, lat: 36.7992, lon: 10.1706 }
+  - { id: avenue-habib-bourguiba, name: Avenue Habib Bourguiba, lat: 36.8005, lon: 10.185 }
+  - { id: belvedere, name: Belvédère, lat: 36.822, lon: 10.172 }
+  - { id: el-menzah, name: El Menzah, lat: 36.838, lon: 10.18 }
+  - { id: ennasr, name: Ennasr, lat: 36.86, lon: 10.16 }
+  - { id: les-berges-du-lac, name: Les Berges du Lac, lat: 36.833, lon: 10.235 }
+  - { id: carthage, name: Carthage, lat: 36.8545, lon: 10.33 }
+  - { id: sidi-bou-said, name: Sidi Bou Said, lat: 36.87, lon: 10.3417 }
+  - { id: la-marsa, name: La Marsa, lat: 36.878, lon: 10.324 }
+  - { id: tunis-carthage-airport, name: Tunis-Carthage Airport, lat: 36.8475, lon: 10.2175 }

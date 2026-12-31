@@ -1,0 +1,17 @@
+name: Abidjan
+region: Africa
+timezone: Africa/Abidjan
+center: { lat: 5.34, lon: -4.0 }
+radiusKm: 17
+zoom: 11
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: plateau, name: Plateau, lat: 5.323, lon: -4.02 }
+  - { id: cocody, name: Cocody, lat: 5.348, lon: -3.995 }
+  - { id: riviera, name: Riviera, lat: 5.355, lon: -3.965 }
+  - { id: deux-plateaux, name: Deux Plateaux, lat: 5.375, lon: -3.995 }
+  - { id: treichville, name: Treichville, lat: 5.305, lon: -4.008 }
+  - { id: marcory, name: Marcory, lat: 5.302, lon: -3.985 }
+  - { id: zone-4, name: Zone 4, lat: 5.29, lon: -3.98 }
+  - { id: yopougon, name: Yopougon, lat: 5.34, lon: -4.075 }
+  - { id: felix-houphouet-boigny-airport, name: Félix Houphouët-Boigny Airport, lat: 5.2614, lon: -3.9263 }

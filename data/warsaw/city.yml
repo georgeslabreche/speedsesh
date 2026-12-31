@@ -1,0 +1,20 @@
+name: Warsaw
+region: Europe
+timezone: Europe/Warsaw
+center: { lat: 52.23, lon: 21.01 }
+radiusKm: 16
+zoom: 11
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: old-town, name: Old Town, lat: 52.2497, lon: 21.0122 }
+  - { id: warsaw-central-station, name: Warsaw Central Station, lat: 52.2288, lon: 21.0033 }
+  - { id: srodmiescie, name: Śródmieście, lat: 52.23, lon: 21.015 }
+  - { id: powisle, name: Powiśle, lat: 52.238, lon: 21.028 }
+  - { id: praga, name: Praga, lat: 52.253, lon: 21.037 }
+  - { id: mokotow, name: Mokotów, lat: 52.193, lon: 21.023 }
+  - { id: wola, name: Wola, lat: 52.234, lon: 20.979 }
+  - { id: ochota, name: Ochota, lat: 52.214, lon: 20.978 }
+  - { id: zoliborz, name: Żoliborz, lat: 52.269, lon: 20.988 }
+  - { id: wilanow, name: Wilanów, lat: 52.164, lon: 21.086 }
+  - { id: ursynow, name: Ursynów, lat: 52.15, lon: 21.045 }
+  - { id: chopin-airport, name: Chopin Airport, lat: 52.1657, lon: 20.9671 }

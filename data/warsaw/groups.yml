@@ -1,0 +1,59 @@
+# Track run groups. See docs/DATA-GUIDE.md before you edit this file.
+groups:
+  - id: new-balance-run-club-warsaw
+    name: New Balance Run Club Warsaw
+    website: https://bieganie.pl/newsy/new-balance-run-club-zmienia-lokalizacje-czwartkowych-treningow/
+    visitors: welcome
+    visitorNote: The training is open to all and runners from other cities are welcome. The July 2026 notice asks runners to register in a form.
+    cost: Free
+    source: https://polmaratonwarszawski.com/en/news/3000na5km-copy-copy/
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "18:30"
+        tracks: [osm-relation-6430566]
+        workout: Coached training in pace groups
+        note: The club also trains on Thursday but the sources do not agree on the place and time. The 2026 season started in the middle of January, so there can be a winter break. Check the Instagram page of the club before you go.
+
+  - id: aktywna-warszawa
+    name: Aktywna Warszawa
+    website: https://sport.um.warszawa.pl/waw/aktywna-warszawa/osrodek-nowa-skra
+    visitors: welcome
+    visitorNote: The city organizes this group for adults of all levels.
+    cost: Free
+    source: https://biegniepodleglosci.waw.pl/pl/treningi/
+    lastChecked: 2026-12-30
+    sessions:
+      - day: monday
+        time: "19:00"
+        tracks: [osm-relation-6464195]
+        workout: Running and functional training with a coach
+        note: The winter schedule is not confirmed. Check the website before you go.
+
+  - id: kiprun-warsaw
+    name: KIPRUN Wednesdays (Środy z KIPRUN)
+    website: https://go.decathlon.pl/l/srody-z-kiprun/196eb534-e41e-4cfc-ba31-c1821d6ff6fa
+    visitors: welcome
+    visitorNote: Register on Decathlon GO before the session.
+    cost: Free
+    source: https://biegniepodleglosci.waw.pl/pl/treningi/
+    lastChecked: 2026-12-30
+    sessions:
+      - day: wednesday
+        time: "18:00"
+        tracks: [osm-way-24924840]
+        workout: Group running training
+        note: Meet at the entrance to the track. The winter schedule is not confirmed. Look for the date on Decathlon GO.
+
+  - id: team-zabieganedni
+    name: Team ZabieganeDni
+    website: https://zabieganedni.pl/
+    social: { instagram: https://www.instagram.com/team_zabieganedni/, facebook: https://www.facebook.com/TeamZabieganeDni, strava: https://www.strava.com/clubs/700686 }
+    logo: { file: team-zabieganedni.png, source: "https://zabieganedni.pl/" }
+    visitors: welcome
+    visitorNote: The club welcomes runners of all levels.
+    cost: Free
+    source: https://zabieganedni.pl/
+    lastChecked: 2026-12-30
+    sessions:
+      - { day: wednesday, time: "19:00", tracks: [osm-relation-6464195], workout: Group running training }

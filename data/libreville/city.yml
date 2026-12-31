@@ -1,0 +1,17 @@
+name: Libreville
+region: Africa
+timezone: Africa/Libreville
+center: { lat: 0.42, lon: 9.46 }
+radiusKm: 15
+zoom: 10
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: city-center, name: City center, lat: 0.3901, lon: 9.4544 }
+  - { id: louis, name: Louis, lat: 0.406, lon: 9.443 }
+  - { id: batterie-iv, name: Batterie IV, lat: 0.418, lon: 9.435 }
+  - { id: glass, name: Glass, lat: 0.375, lon: 9.456 }
+  - { id: nombakele, name: Nombakélé, lat: 0.385, lon: 9.456 }
+  - { id: nzeng-ayong, name: Nzeng-Ayong, lat: 0.4244, lon: 9.4784 }
+  - { id: owendo, name: Owendo, lat: 0.3, lon: 9.5 }
+  - { id: angondje, name: Angondjé, lat: 0.515, lon: 9.4 }
+  - { id: leon-mba-airport, name: Léon-Mba Airport, lat: 0.4586, lon: 9.4123 }
