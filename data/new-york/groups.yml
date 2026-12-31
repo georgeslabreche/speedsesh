@@ -207,3 +207,228 @@ groups:
         workout: One-hour coached speed workout of about 4 miles
         season: { from: "04-01", to: "09-30" }
         note: The club schedule lists April to September. Ask the club about winter sessions.
+
+  - id: south-brooklyn-running-club
+    name: South Brooklyn Running Club
+    website: https://southbrooklynrunningclub.com/
+    social: { instagram: https://www.instagram.com/southbrooklynrc/, facebook: https://www.facebook.com/southbrooklynrunningclub/, strava: https://www.strava.com/clubs/SBRC }
+    logo: { file: south-brooklyn-running-club.png, source: "https://www.instagram.com/southbrooklynrc/" }
+    visitors: welcome
+    visitorNote: The track session is open to all runners of any speed.
+    source: https://southbrooklynrunningclub.com/runs/
+    lastChecked: 2026-12-31
+    sessions:
+      - day: tuesday
+        time: "06:15"
+        tracks: [parks-red-hook-recreation-area]
+        workout: Drills and a workout that changes each week
+
+  - id: hellgate-road-runners
+    name: Hellgate Road Runners
+    website: https://www.hrronline.org/
+    social: { instagram: https://www.instagram.com/hellgaterr/, strava: https://www.strava.com/clubs/hellgate-road-runners }
+    logo: { file: hellgate-road-runners.png, source: "https://www.instagram.com/hellgaterr/" }
+    visitors: unknown
+    visitorNote: The club splits into three pace groups.
+    source: https://www.hrronline.org/workouts.html
+    lastChecked: 2026-12-31
+    sessions:
+      - day: wednesday
+        time: "06:00"
+        tracks: [osm-relation-1635623]
+        workout: Intervals in three pace groups
+        note: Meet inside the track across from the skate park.
+      - day: wednesday
+        time: "19:30"
+        tracks: [osm-relation-1635623]
+        workout: Intervals in three pace groups
+        note: Meet inside the track across from the skate park.
+
+  - id: polska-running-team
+    name: Polska Running Team
+    website: https://sites.google.com/view/polskarunningteam/home
+    social: { instagram: https://www.instagram.com/polskarunningteam/ }
+    logo: { file: polska-running-team.png, source: "https://www.instagram.com/polskarunningteam/" }
+    visitors: welcome
+    visitorNote: Training is open to runners of all abilities and paces.
+    cost: Free
+    source: https://sites.google.com/view/polskarunningteam/training
+    lastChecked: 2026-12-31
+    sessions:
+      - day: thursday
+        time: "19:00"
+        tracks: [osm-relation-5318175]
+        workout: Group track training
+
+  - id: bedstuy-flyers
+    name: BedStuy Flyers
+    website: https://www.bedstuyflyers.com/
+    social: { instagram: https://www.instagram.com/bedstuyflyers/, strava: https://www.strava.com/clubs/723040 }
+    logo: { file: bedstuy-flyers.png, source: "https://www.instagram.com/bedstuyflyers/" }
+    visitors: welcome
+    visitorNote: All paces and levels are welcome. Fill out the runner contact form on the club website before your first run.
+    cost: Free
+    source: https://www.bedstuyflyers.com/workouts
+    lastChecked: 2026-12-31
+    sessions:
+      - day: tuesday
+        time: "06:15"
+        tracks: [osm-relation-7084781]
+        workout: Intervals
+        note: The track entrance is down the school driveway on Schenectady Avenue between Fulton Street and Atlantic Avenue. The session is on in rain or shine.
+
+  - id: new-york-harriers
+    name: New York Harriers
+    website: https://www.newyorkharriers.com/
+    social: { instagram: https://www.instagram.com/newyorkharriers/, strava: https://www.strava.com/clubs/46538 }
+    logo: { file: new-york-harriers.png, source: "https://www.instagram.com/newyorkharriers/" }
+    visitors: welcome
+    visitorNote: You can try a workout or two before you join. Contact the club first to confirm the time and place.
+    cost: $60 a year for members
+    source: https://www.newyorkharriers.com/faqs
+    lastChecked: 2026-12-31
+    sessions:
+      - day: wednesday
+        time: "19:00"
+        tracks: [parks-east-river-park, osm-relation-1635623, osm-relation-4102021, osm-relation-5751937]
+        workout: Intervals of 200 m to 1 mile
+        season: { from: "05-31", to: "09-06" }
+        note: The club uses a track only in summer, from about Memorial Day to Labor Day. In the other months it meets at Tavern on the Green in Central Park. When the East River track is closed the club changes between the other tracks.
+
+  - id: van-cortlandt-track-club
+    name: Van Cortlandt Track Club
+    website: https://vctc.org/
+    visitors: unknown
+    visitorNote: The website does not state a rule for visitors.
+    source: https://vctc.org/train/workouts/
+    lastChecked: 2026-12-31
+    sessions:
+      - day: tuesday
+        time: "19:00"
+        tracks: [osm-relation-13443039]
+        workout: Club speed workout
+        season: { from: "04-01", to: "11-30" }
+        note: The season dates are approximate. In winter the club runs hills near the Fieldston School. In summer some weeks are on the Back Hills and not on the track. Check the club calendar.
+
+  - id: nyc-sprint-collective
+    name: NYC Sprint Collective
+    website: https://withforte.co/@nycsprint
+    social: { instagram: https://www.instagram.com/nycsprintcollective/ }
+    logo: { file: nyc-sprint-collective.png, source: "https://www.instagram.com/nycsprintcollective/" }
+    visitors: welcome
+    visitorNote: You do not need a membership for the training sessions.
+    source: https://withforte.co/@nycsprint
+    lastChecked: 2026-12-31
+    sessions:
+      - day: wednesday
+        time: "19:00"
+        tracks: [osm-relation-4102021]
+        workout: Sprint training
+        season: { from: "04-01", to: "11-30" }
+        note: Outdoor sessions stop for the winter. The season dates are approximate. Meet on the turf by the 100 m start.
+
+  - id: bronx-burners
+    name: Bronx Burners
+    website: https://www.bronxburnersrc.org/
+    social: { instagram: https://www.instagram.com/bronxburnersrc/ }
+    logo: { file: bronx-burners.png, source: "https://www.instagram.com/bronxburnersrc/" }
+    visitors: welcome
+    visitorNote: Adults and young runners can join. Fill out the enrollment form on the club website before your first practice.
+    cost: Free
+    source: https://www.bronxburnersrc.org/join-us
+    lastChecked: 2026-12-31
+    sessions:
+      - day: wednesday
+        time: "19:00"
+        tracks: [osm-relation-2435396]
+        workout: Group track practice
+        season: { from: "03-01", to: "12-31" }
+        note: In January and February the club website lists Saturday practice in Central Park. The date when track practice starts again is approximate. Meet at the finish line.
+
+  - id: the-leftovers-run-club
+    name: The Leftovers Run Club
+    website: https://www.instagram.com/theleftoversrun/
+    social: { instagram: https://www.instagram.com/theleftoversrun/ }
+    logo: { file: the-leftovers-run-club.png, source: "https://www.instagram.com/theleftoversrun/" }
+    visitors: unknown
+    visitorNote: The club does not state a rule for visitors.
+    source: https://www.instagram.com/theleftoversrun/
+    lastChecked: 2026-12-31
+    sessions:
+      - day: tuesday
+        time: "19:00"
+        tracks: [osm-relation-2435396]
+        workout: Speed workout
+      - day: saturday
+        time: "07:00"
+        tracks: [osm-relation-2435396]
+        workout: Speed workout
+
+  - id: girls-run-nyc
+    name: Girls Run NYC
+    website: https://www.instagram.com/girlsrunnyc/
+    social: { instagram: https://www.instagram.com/girlsrunnyc/ }
+    logo: { file: girls-run-nyc.png, source: "https://www.instagram.com/girlsrunnyc/" }
+    visitors: unknown
+    visitorNote: This is a running group for women. Ask the group before you go.
+    source: https://www.runclubs.nyc/girlsrunnyc
+    lastChecked: 2026-12-31
+    sessions:
+      - day: wednesday
+        time: "18:15"
+        tracks: [osm-relation-4102021]
+        workout: Group track workout
+        starts: "2027-01-13"
+        note: The time comes from run club listings, and one listing says 6:30 PM. Confirm it on Instagram.
+
+  - id: queers-run-brooklyn
+    name: Queers Run Brooklyn
+    website: https://www.instagram.com/queersrunbrooklyn/
+    social: { instagram: https://www.instagram.com/queersrunbrooklyn/ }
+    logo: { file: queers-run-brooklyn.png, source: "https://www.instagram.com/queersrunbrooklyn/" }
+    visitors: unknown
+    visitorNote: This is a running group for queer people. Ask the group before you go.
+    cost: Free
+    source: https://10thmuses.com/community/events/1b18426a-990b-49e5-8ab3-093bfa417299
+    lastChecked: 2026-12-31
+    sessions:
+      - day: monday
+        time: "19:00"
+        tracks: [osm-relation-4102021]
+        workout: Group track workout
+        weeks: [2, 4]
+        note: The session is on the second and fourth Monday of the month. The schedule comes from an event page of October 2026. Confirm it on Instagram.
+
+  - id: ridge-runners-nyc
+    name: Ridge Runners NYC
+    website: https://www.instagram.com/ridgerunnersnyc/
+    social: { instagram: https://www.instagram.com/ridgerunnersnyc/, facebook: https://www.facebook.com/groups/ridgerunnersnyc/ }
+    logo: { file: ridge-runners-nyc.png, source: "https://www.instagram.com/ridgerunnersnyc/" }
+    visitors: welcome
+    visitorNote: Listings say that anyone can come without joining.
+    cost: Free
+    source: https://www.crewruns.com/crew/ridge_runners_nyc
+    lastChecked: 2026-12-31
+    sessions:
+      - day: wednesday
+        time: "18:30"
+        tracks: [osm-relation-13628505]
+        workout: Wednesday night track
+        note: The time comes from run club listings, and one listing says 7:30 PM. Confirm it on Instagram.
+
+  - id: off-the-hook-track-club
+    name: Off the Hook Track Club
+    website: https://www.instagram.com/offthehooktc/
+    social: { instagram: https://www.instagram.com/offthehooktc/ }
+    logo: { file: off-the-hook-track-club.png, source: "https://www.instagram.com/offthehooktc/" }
+    visitors: welcome
+    visitorNote: Listings say that all levels are welcome.
+    cost: Free
+    source: https://www.runclubs.nyc/offthehooktc
+    lastChecked: 2026-12-31
+    sessions:
+      - day: tuesday
+        time: "06:30"
+        tracks: [parks-red-hook-recreation-area]
+        workout: Speed workout
+        note: The time comes from run club listings, and one listing says 6:45 AM. Confirm it on Instagram.

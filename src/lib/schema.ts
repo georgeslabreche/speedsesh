@@ -33,6 +33,8 @@ const sessionSchema = z.strictObject({
   workout: z.string(),
   /** Months of the year with sessions. The season can continue into the next year. */
   season: z.strictObject({ from: monthDay, to: monthDay }).optional(),
+  /** Weeks of the month with sessions, for example [2, 4] for the second and fourth Monday. */
+  weeks: z.array(z.number().int().min(1).max(5)).min(1).optional(),
   /** First date after a break. */
   starts: z.string().regex(/^\d{4}-\d{2}-\d{2}$/, 'Use a date in quotation marks, for example "2027-01-05"').optional(),
   note: z.string().optional(),

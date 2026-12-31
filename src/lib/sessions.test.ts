@@ -24,6 +24,11 @@ describe('occurrences', () => {
       ['2027-01-04', '19:00'], ['2027-01-11', '06:00'], ['2027-01-11', '19:00'],
     ]);
   });
+  it('lists a session only in its weeks of the month', () => {
+    const club = group('a', ['monday', '19:00']);
+    club.sessions[0].weeks = [2, 4];
+    expect(occurrences([club], '2027-01-01', '2027-01-31').map((o) => o.date)).toEqual(['2027-01-11', '2027-01-25']);
+  });
   it('returns nothing when the visit ends before it starts', () => {
     expect(occurrences([group('a', ['monday', '19:00'])], '2027-01-11', '2027-01-04')).toEqual([]);
   });
