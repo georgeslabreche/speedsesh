@@ -298,6 +298,8 @@ groups:
   - id: van-cortlandt-track-club
     name: Van Cortlandt Track Club
     website: https://vctc.org/
+    social: { instagram: https://www.instagram.com/vancortlandttc/ }
+    logo: { file: van-cortlandt-track-club.png, source: "https://www.instagram.com/vancortlandttc/" }
     visitors: unknown
     visitorNote: The website does not state a rule for visitors.
     source: https://vctc.org/train/workouts/
@@ -432,3 +434,31 @@ groups:
         tracks: [parks-red-hook-recreation-area]
         workout: Speed workout
         note: The time comes from run club listings, and one listing says 6:45 AM. Confirm it on Instagram.
+
+  - id: recess-run-club
+    name: Recess Run Club
+    website: https://www.instagram.com/recessrunclubnyc/
+    social: { instagram: https://www.instagram.com/recessrunclubnyc/, strava: https://www.strava.com/clubs/recessrunclubnyc }
+    logo: { file: recess-run-club.png, source: "https://www.instagram.com/recessrunclubnyc/" }
+    visitors: welcome
+    visitorNote: Listings say that beginners and faster runners can join.
+    source: https://www.instagram.com/recessrunclubnyc/
+    lastChecked: 2026-12-31
+    sessions:
+      - { day: monday, time: "19:00", tracks: [osm-relation-4102021], workout: Group track workout }
+
+  - id: dashing-whippets
+    name: Dashing Whippets
+    website: https://www.dashingwhippets.org/
+    social: { instagram: https://www.instagram.com/dashingwhippets/ }
+    logo: { file: dashing-whippets.png, source: "https://www.instagram.com/dashingwhippets/" }
+    visitors: unknown
+    visitorNote: The website does not state a rule for visitors.
+    source: https://www.dashingwhippets.org/training/
+    lastChecked: 2026-12-31
+    sessions:
+      - day: thursday
+        time: "19:00"
+        tracks: [osm-relation-5751937, parks-east-river-park]
+        workout: Short intervals
+        note: The club website states Thursday evening in Upper Manhattan. The time and the tracks come from run club listings, and the listings do not agree on the track. Ask the club which one is in use.
