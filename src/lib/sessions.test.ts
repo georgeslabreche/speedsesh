@@ -38,7 +38,6 @@ describe('dates', () => {
     expect(nowIn('America/New_York', new Date('2027-01-01T04:05:00Z'))).toEqual({ date: '2026-12-31', time: '23:05' });
     expect(nowIn('Europe/Paris', new Date('2027-01-01T23:05:00Z'))).toEqual({ date: '2027-01-02', time: '00:05' });
   });
-  it('keeps a 24-hour time where people use it', () => expect(formatTime('19:05', true)).toBe('19:05'));
   it('formats noon and midnight', () => {
     expect([formatTime('12:00'), formatTime('00:05')]).toEqual(['12:00 PM', '12:05 AM']);
   });

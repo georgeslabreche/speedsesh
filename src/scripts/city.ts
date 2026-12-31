@@ -118,7 +118,7 @@ function sessionCard({ group, session, date }: Occurrence, showDate = false) {
   const venues = session.tracks.map((id) => trackById.get(id)!);
   const one = venues.length === 1;
   return el('article', { class: 'card session' },
-    el('p', { class: 'time' }, formatTime(session.time, metric)),
+    el('p', { class: 'time' }, formatTime(session.time)),
     el('div', { class: 'body' },
       showDate && el('p', { class: 'next' }, `Next session: ${formatDate(date)}`),
       el('div', { class: 'club' }, logo(group), el('div', {},
