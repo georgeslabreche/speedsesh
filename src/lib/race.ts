@@ -53,8 +53,12 @@ export const RUNNERS = 5;
 const LEAD = 150;
 const LEAD_BEFORE_INJURY = 120;
 
-/** Times in one cycle, in seconds. The runners wait, run, react to the result and then line up again. */
-const READY = 1;
+/** Times in one cycle, in seconds. The runners crouch, run, react to the result and then line up again. */
+export const READY = 2.4;
+/** The runners go down on their marks, lift their hips, and rise during the first strides. */
+const MARKS = [0.1, 0.8] as const;
+const SET = [1.5, 1.8] as const;
+const RISE_TIME = 0.9;
 const SPRINT_TIME = 13;
 const SPEED_UP = 0.8;
 /** The group starts at this part of its final speed and becomes faster until this time. */
@@ -214,6 +218,10 @@ export type Runner = {
   /** Seconds after the runner stops. It is negative before that. */
   sinceStop: number;
   celebrates: boolean;
+  /** How much the runner is in the crouch for the start, from 0 to 1. */
+  crouch: number;
+  /** 0 is on the marks, with a knee on the ground. 1 is the set position, with the hips up. */
+  set: number;
   injured: boolean;
   finale: FinaleName;
   /** How much the runner limps, from 0 to 1. */
@@ -317,12 +325,12 @@ export function runnersAt(race: Race, next: Race, time: number): Runner[] {
     const injured = slot === race.injuredSlot;
     const sinceInjury = injured ? t - INJURY_TIME : -1;
     const finish = finishOf(race, slot);
-    const state = { place, injured, finale: race.finales[place], sinceInjury, heading: 1 as 1 | -1, reaction: 0, sinceStop: -1, celebrates: false, limp: 0, blast: 0 };
+    const state = { place, injured, finale: race.finales[place], sinceInjury, heading: 1 as 1 | -1, reaction: 0, sinceStop: -1, celebrates: false, limp: 0, blast: 0, crouch: 0, set: 0 };
 
     if (t < finish.time) {
       if (sinceInjury <= 0) {
         const { from } = breakOf(race);
-        return { ...state, ...racing(race, slot, t), speed: Math.min(1, t / SPEED_UP), blast: slot === race.breakSlot ? smooth(from + 0.3, from + 1.5, t) : 0 };
+        return { ...state, ...racing(race, slot, t), speed: Math.min(1, t / SPEED_UP), blast: slot === race.breakSlot ? smooth(from + 0.3, from + 1.5, t) : 0, crouch: smooth(...MARKS, time) * (1 - smooth(0, RISE_TIME, t)), set: smooth(...SET, time) };
       }
       const at = racing(race, slot, INJURY_TIME);
       const speed = speedAt(race, slot, INJURY_TIME);

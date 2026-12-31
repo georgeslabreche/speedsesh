@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { INJURED, VICTORY } from './finales';
 import { landed } from './poses';
-import { FINISH, HALF_TURN, RUNNERS, cycleOf, newRace, pointOnTrack, runnersAt, standings, startAngle, type Race } from './race';
+import { FINISH, HALF_TURN, READY, RUNNERS, cycleOf, newRace, pointOnTrack, runnersAt, standings, startAngle, type Race } from './race';
 
 /** Repeatable random numbers. */
 const seeded = (seed: number) => () => {
@@ -51,7 +51,7 @@ describe('race', () => {
   it('gives the runner in the break a wide gap and more and more speed', () => {
     for (const race of races) {
       const id = race.order[race.breakSlot];
-      const end = race.injuredSlot === race.breakSlot ? 11 : 12;
+      const end = READY + (race.injuredSlot === race.breakSlot ? 10 : 11);
       const at = (t: number) => runnersAt(race, races[0], t);
       const gap = at(end)[id].distance - Math.max(...at(end).filter((_, i) => i !== id).map((r) => r.distance));
       expect(gap).toBeGreaterThan(90);
@@ -64,13 +64,13 @@ describe('race', () => {
       const states = runnersAt(race, races[0], t);
       return [...race.order].sort((a, b) => states[b].distance - states[a].distance).join();
     };
-    const changed = races.filter((race) => new Set([3.6, 5, 6.2, 8].map((t) => line(race, t))).size >= 3);
+    const changed = races.filter((race) => new Set([2.6, 4, 5.2, 7].map((t) => line(race, READY + t))).size >= 3);
     expect(changed.length).toBeGreaterThan(races.length / 2);
   });
   it('does not let a runner go through a different runner', () => {
     for (const race of races) {
-      const end = race.injuredSlot === null ? 12 : 11;
-      for (const t of times(0.1).filter((t) => t > 4 && t < end)) {
+      const end = READY + (race.injuredSlot === null ? 11 : 10);
+      for (const t of times(0.1).filter((t) => t > READY + 3 && t < end)) {
         const at = runnersAt(race, races[0], t).map((r) => pointOnTrack(r.distance, r.lane));
         at.forEach((p, i) => at.slice(i + 1).forEach((q) => expect(Math.hypot(p.x - q.x, p.y - q.y)).toBeGreaterThan(8)));
       }
