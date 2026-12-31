@@ -1,0 +1,15 @@
+name: Toulouse
+region: Europe
+timezone: Europe/Paris
+center: { lat: 43.6000, lon: 1.4440 }
+radiusKm: 9
+zoom: 12
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: capitole, name: Capitole, lat: 43.6044, lon: 1.4434 }
+  - { id: matabiau, name: Matabiau station, lat: 43.6113, lon: 1.4537 }
+  - { id: carmes, name: Les Carmes, lat: 43.5976, lon: 1.4453 }
+  - { id: saint-cyprien, name: Saint-Cyprien, lat: 43.5978, lon: 1.4318 }
+  - { id: ile-du-ramier, name: Île du Ramier, lat: 43.5833, lon: 1.4353 }
+  - { id: rangueil, name: Rangueil, lat: 43.5745, lon: 1.4627 }
+  - { id: compans, name: Compans-Caffarelli, lat: 43.6107, lon: 1.4356 }

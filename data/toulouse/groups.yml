@@ -1,0 +1,88 @@
+# Track run groups. See docs/DATA-GUIDE.md before you edit this file.
+groups:
+  - id: satuc-toulouse-athle
+    name: SATUC Toulouse Athlé
+    website: https://satuc.fr/
+    social: { instagram: https://www.instagram.com/satuc_toulouse/ }
+    logo: { file: satuc-toulouse-athle.png, source: "https://www.instagram.com/satuc_toulouse/" }
+    visitors: unknown
+    visitorNote: All levels can join a group. Contact the coach of the group before you go.
+    source: https://satuc.fr/presentation-hors-stade
+    lastChecked: 2026-12-31
+    sessions:
+      - day: monday
+        time: "19:00"
+        tracks: [osm-relation-2983817]
+        workout: Les Tortues and Team JR groups
+        note: The group trains from the track stadium. Part of the session can be off the track.
+      - day: tuesday
+        time: "19:00"
+        tracks: [osm-relation-2983817]
+        workout: Les Tortues and Les Jardiniers groups
+        note: The group trains from the track stadium. Part of the session can be off the track.
+      - day: wednesday
+        time: "19:00"
+        tracks: [osm-relation-2983817]
+        workout: Team JR group
+        note: The group trains from the track stadium. Part of the session can be off the track.
+      - day: thursday
+        time: "19:00"
+        tracks: [osm-relation-2983817]
+        workout: Les Tortues and Les Jardiniers groups
+        note: The group trains from the track stadium. Part of the session can be off the track.
+
+  - id: stade-toulousain-athletisme
+    name: Stade Toulousain Athlétisme
+    website: https://stadetoulousainathle.fr/
+    social: { instagram: https://www.instagram.com/stadetoulousainathletisme/ }
+    logo: { file: stade-toulousain-athletisme.png, source: "https://www.instagram.com/stadetoulousainathletisme/" }
+    visitors: unknown
+    visitorNote: The group is for beginners and experienced runners. Contact the club before you go.
+    source: https://stadetoulousainathle.fr/entrainement-hors-stade/
+    lastChecked: 2026-12-31
+    sessions:
+      - day: tuesday
+        time: "18:45"
+        tracks: [osm-relation-2156423]
+        workout: Running and trail group
+        note: The group trains on the track and off the track.
+      - day: thursday
+        time: "18:45"
+        tracks: [osm-relation-2156423]
+        workout: Running and trail group
+        note: The group trains on the track and off the track.
+
+  - id: aseat-toulouse
+    name: ASEAT Toulouse
+    website: https://aseat.fr/
+    social: { facebook: https://www.facebook.com/AseatToulouse }
+    logo: { file: aseat-toulouse.png, source: "https://aseat.fr/" }
+    visitors: unknown
+    visitorNote: The website does not state a rule for visitors. Contact the club before you go.
+    cost: €109 a year
+    source: https://aseat.fr/course-a-pied-toulouse/
+    lastChecked: 2026-12-31
+    sessions:
+      - day: tuesday
+        time: "12:30"
+        tracks: [osm-relation-19585083]
+        workout: Lunchtime intervals
+      - day: thursday
+        time: "12:30"
+        tracks: [osm-relation-19585083]
+        workout: Lunchtime intervals
+
+  - id: toulouse-triathlon
+    name: Toulouse Triathlon
+    website: https://www.toulouse-tri.com/
+    social: { instagram: https://www.instagram.com/toulouse_triathlon/ }
+    logo: { file: toulouse-triathlon.png, source: "https://www.instagram.com/toulouse_triathlon/" }
+    visitors: unknown
+    visitorNote: The website does not state a rule for visitors. Contact the club before you go.
+    source: https://www.toulouse-tri.com/?page_id=34
+    lastChecked: 2026-12-31
+    sessions:
+      - day: tuesday
+        time: "20:00"
+        tracks: [osm-relation-19585083]
+        workout: Track session

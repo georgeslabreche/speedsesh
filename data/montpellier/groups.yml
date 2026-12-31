@@ -1,0 +1,63 @@
+# Track run groups. See docs/DATA-GUIDE.md before you edit this file.
+groups:
+  - id: montpellier-start-running
+    name: Montpellier StaRT Running
+    website: https://start-running.fr/
+    social: { instagram: https://www.instagram.com/montpellierstartrunning/ }
+    logo: { file: montpellier-start-running.png, source: "https://start-running.fr/" }
+    visitors: welcome
+    visitorNote: You can sign up for a trial session on the club website.
+    source: https://start-running.fr/
+    lastChecked: 2026-12-31
+    sessions:
+      - day: tuesday
+        time: "19:30"
+        tracks: [osm-relation-3143562]
+        workout: Intervals
+      - day: thursday
+        time: "19:30"
+        tracks: [osm-relation-3143562]
+        workout: Intervals
+
+  - id: trail-city-run-montpellier
+    name: Trail City Run Montpellier
+    website: https://www.facebook.com/TraCRMtp
+    social: { instagram: https://www.instagram.com/trail_city_run_montpellier/, facebook: https://www.facebook.com/TraCRMtp }
+    logo: { file: trail-city-run-montpellier.png, source: "https://antigonedesassociations.montpellier.fr/trail-city-run-montpellier" }
+    visitors: unknown
+    visitorNote: The club page does not state a rule for visitors. Contact the club before you go.
+    cost: €60 a year
+    source: https://antigonedesassociations.montpellier.fr/trail-city-run-montpellier
+    lastChecked: 2026-12-31
+    sessions:
+      - day: thursday
+        time: "19:30"
+        tracks: [osm-relation-3143562]
+        workout: Intervals with a coach
+
+  - id: ma2m
+    name: MA2M
+    website: https://www.ma2m.fr/
+    social: { instagram: https://www.instagram.com/MA2M_OFFICIEL/ }
+    logo: { file: ma2m.png, source: "https://www.ma2m.fr/" }
+    visitors: unknown
+    visitorNote: The website does not state a rule for visitors. Contact the club before you go.
+    cost: From €240 a year
+    source: https://www.ma2m.fr/activites/
+    lastChecked: 2026-12-31
+    sessions:
+      - day: monday
+        time: "18:30"
+        tracks: [osm-relation-3143562]
+        workout: Road and trail running group
+        note: The group trains from the track stadium. Part of the session can be off the track.
+      - day: wednesday
+        time: "18:30"
+        tracks: [osm-relation-3143562]
+        workout: Road and trail running group
+        note: The group trains from the track stadium. Part of the session can be off the track.
+      - day: friday
+        time: "18:30"
+        tracks: [osm-relation-3143562]
+        workout: Road and trail running group
+        note: The group trains from the track stadium. Part of the session can be off the track.

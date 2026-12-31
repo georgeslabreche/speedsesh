@@ -1,0 +1,16 @@
+name: Lyon
+region: Europe
+timezone: Europe/Paris
+center: { lat: 45.7578, lon: 4.8420 }
+radiusKm: 9
+zoom: 12
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: part-dieu, name: Part-Dieu station, lat: 45.7605, lon: 4.8597 }
+  - { id: bellecour, name: Bellecour, lat: 45.7577, lon: 4.8322 }
+  - { id: vieux-lyon, name: Vieux Lyon, lat: 45.7622, lon: 4.8272 }
+  - { id: croix-rousse, name: Croix-Rousse, lat: 45.7744, lon: 4.8317 }
+  - { id: confluence, name: Confluence, lat: 45.7405, lon: 4.8184 }
+  - { id: gerland, name: Gerland, lat: 45.7277, lon: 4.8306 }
+  - { id: tete-d-or, name: Parc de la Tête d'Or, lat: 45.7772, lon: 4.8553 }
+  - { id: villeurbanne, name: Villeurbanne, lat: 45.7667, lon: 4.8796 }

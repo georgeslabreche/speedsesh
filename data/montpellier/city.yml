@@ -1,0 +1,14 @@
+name: Montpellier
+region: Europe
+timezone: Europe/Paris
+center: { lat: 43.6119, lon: 3.8772 }
+radiusKm: 8
+zoom: 12
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: comedie, name: Place de la Comédie, lat: 43.6086, lon: 3.8798 }
+  - { id: saint-roch, name: Saint-Roch station, lat: 43.6046, lon: 3.8808 }
+  - { id: ecusson, name: Écusson, lat: 43.6112, lon: 3.8745 }
+  - { id: antigone, name: Antigone, lat: 43.6084, lon: 3.8889 }
+  - { id: port-marianne, name: Port Marianne, lat: 43.6, lon: 3.9 }
+  - { id: universities, name: University quarter, lat: 43.6317, lon: 3.863 }

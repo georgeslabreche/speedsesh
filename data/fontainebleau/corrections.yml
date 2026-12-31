@@ -1,0 +1,10 @@
+# Corrections to tracks.json. The key is the track id. These values replace the imported values.
+corrections:
+  osm-relation-4426076:
+    name: Stade Philippe Mahut
+    size: full
+    setting: outdoor
+    length: 400 m
+    lanes: 8
+    address: "Route de l'Ermitage, 77300 Fontainebleau"
+    source: https://www.athle.fr/contacts/511479/S

@@ -1,0 +1,14 @@
+# Corrections to tracks.json. The key is the track id. These values replace the imported values.
+corrections:
+  osm-relation-2156423:
+    name: Stade Serge Lévy (Sesquières)
+    size: full
+    setting: outdoor
+    address: "62 chemin de Fenouillet, 31200 Toulouse"
+    source: https://stadetoulousainathle.fr/contact/
+  osm-relation-19585083:
+    name: ASEAT track
+    size: full
+    setting: outdoor
+    address: "8 rue d'Oran, Toulouse"
+    source: https://aseat.fr/course-a-pied-toulouse/

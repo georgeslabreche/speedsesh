@@ -1,0 +1,230 @@
+{
+ "tracks": [
+  {
+   "id": "osm-relation-11040408",
+   "name": "Plateau sportif de la Tour",
+   "lat": 43.56085,
+   "lon": 3.94814,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/11040408"
+  },
+  {
+   "id": "osm-relation-13558277",
+   "name": "Lycée polyvalent Jean-François Champollion",
+   "lat": 43.58576,
+   "lon": 3.93165,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/13558277",
+   "school": true,
+   "surface": "asphalt"
+  },
+  {
+   "id": "osm-relation-14074749",
+   "name": "Lycée polyvalent Georges Pompidou",
+   "lat": 43.64779,
+   "lon": 3.91851,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/14074749",
+   "school": true
+  },
+  {
+   "id": "osm-relation-14553343",
+   "name": "Collège Gérard Philipe",
+   "lat": 43.59786,
+   "lon": 3.88346,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "private",
+   "source": "https://www.openstreetmap.org/relation/14553343",
+   "school": true
+  },
+  {
+   "id": "osm-relation-15268491",
+   "name": "Plateau Sportif",
+   "lat": 43.60558,
+   "lon": 3.8429,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/15268491",
+   "surface": "asphalt"
+  },
+  {
+   "id": "osm-relation-20125874",
+   "name": "Complexe sportif Jean Scialo",
+   "lat": 43.58671,
+   "lon": 3.87424,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/20125874",
+   "surface": "tartan",
+   "lanes": 4,
+   "lit": true
+  },
+  {
+   "id": "osm-relation-3143561",
+   "name": "Parc Montcalm",
+   "lat": 43.59769,
+   "lon": 3.85824,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/3143561",
+   "surface": "tartan",
+   "lanes": 6,
+   "lit": false
+  },
+  {
+   "id": "osm-relation-3143562",
+   "name": "Stade Philippidès",
+   "lat": 43.618,
+   "lon": 3.86826,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/3143562",
+   "surface": "tartan",
+   "lanes": 8
+  },
+  {
+   "id": "osm-relation-3187074",
+   "name": "Stade de l'Institut Agro",
+   "lat": 43.61724,
+   "lon": 3.85879,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "private",
+   "source": "https://www.openstreetmap.org/relation/3187074",
+   "school": true
+  },
+  {
+   "id": "osm-relation-3187087",
+   "name": "Lycée polyvalent Jules Guesde",
+   "lat": 43.6126,
+   "lon": 3.85039,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/3187087",
+   "school": true,
+   "surface": "tartan"
+  },
+  {
+   "id": "osm-relation-3193831",
+   "name": "Plateau sportif",
+   "lat": 43.62362,
+   "lon": 3.83214,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/3193831"
+  },
+  {
+   "id": "osm-relation-3193938",
+   "name": "Track near Dojo Françoise Spinosi",
+   "lat": 43.59932,
+   "lon": 3.91847,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/3193938",
+   "school": true
+  },
+  {
+   "id": "osm-relation-3200137",
+   "name": "Lycée polyvalent Jean Mermoz",
+   "lat": 43.61071,
+   "lon": 3.89244,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/3200137",
+   "school": true,
+   "surface": "tartan",
+   "lanes": 4
+  },
+  {
+   "id": "osm-relation-3498348",
+   "name": "Complexe sportif municipal de La Parre",
+   "lat": 43.5784,
+   "lon": 3.82102,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/3498348"
+  },
+  {
+   "id": "osm-relation-5336459",
+   "name": "Lycée général et technologique Joffre",
+   "lat": 43.61172,
+   "lon": 3.88878,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/5336459",
+   "school": true
+  },
+  {
+   "id": "osm-relation-6845602",
+   "name": "Lycée agricole Frédéric Bazille",
+   "lat": 43.64505,
+   "lon": 3.86307,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/6845602",
+   "school": true
+  },
+  {
+   "id": "osm-way-1005816261",
+   "name": "Collège Marcel Pagnol",
+   "lat": 43.5972,
+   "lon": 3.84771,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "private",
+   "source": "https://www.openstreetmap.org/way/1005816261",
+   "school": true,
+   "surface": "asphalt"
+  },
+  {
+   "id": "osm-way-1124389643",
+   "name": "Collège Port Marianne",
+   "lat": 43.60178,
+   "lon": 3.90905,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "private",
+   "source": "https://www.openstreetmap.org/way/1124389643",
+   "school": true
+  },
+  {
+   "id": "osm-way-1280165056",
+   "name": "Lycée privé Notre-Dame de la Merci",
+   "lat": 43.60919,
+   "lon": 3.86853,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "private",
+   "source": "https://www.openstreetmap.org/way/1280165056",
+   "school": true
+  },
+  {
+   "id": "osm-way-322545338",
+   "name": "Track near Piscine des Néréïdes",
+   "lat": 43.56622,
+   "lon": 3.89814,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/322545338"
+  }
+ ]
+}

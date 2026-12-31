@@ -1,0 +1,8 @@
+# Corrections to tracks.json. The key is the track id. These values replace the imported values.
+corrections:
+  osm-relation-6632544:
+    name: La Doua track (UFR STAPS)
+    size: full
+    setting: outdoor
+    address: "Campus de la Doua, 69100 Villeurbanne"
+    source: https://www.couriralyon.fr/

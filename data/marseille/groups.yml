@@ -1,0 +1,60 @@
+# Track run groups. See docs/DATA-GUIDE.md before you edit this file.
+groups:
+  - id: om-athletisme
+    name: OM Athlétisme
+    website: https://omathletisme.com/
+    social: { instagram: https://www.instagram.com/om_athletisme/ }
+    logo: { file: om-athletisme.png, source: "https://www.instagram.com/om_athletisme/" }
+    visitors: welcome
+    visitorNote: The first trial session is free.
+    cost: €200 a year for leisure members
+    source: https://omathletisme.com/16-ans-et-plus/
+    lastChecked: 2026-12-31
+    sessions:
+      - day: tuesday
+        time: "18:30"
+        tracks: [osm-relation-6037887]
+        workout: Leisure running group
+        note: Ask the club about school holidays, because the schedule can change.
+      - day: thursday
+        time: "18:30"
+        tracks: [osm-relation-6037887]
+        workout: Leisure running group
+        note: Ask the club about school holidays, because the schedule can change.
+
+  - id: front-runners-marseille
+    name: Front Runners Marseille
+    website: https://frontrunnersmarseille.org/
+    social: { instagram: https://www.instagram.com/front_runners_marseille/ }
+    logo: { file: front-runners-marseille.png, source: "https://www.instagram.com/front_runners_marseille/" }
+    visitors: welcome
+    visitorNote: LGBTQIA+ club that is open to friends. There is no minimum level.
+    source: https://frontrunnersmarseille.org/section-course-s4942
+    lastChecked: 2026-12-31
+    sessions:
+      - day: thursday
+        time: "19:00"
+        tracks: [osm-relation-6037887]
+        workout: Group track session
+        note: Meet at 6:50 PM.
+
+  - id: smuc-athletisme
+    name: SMUC Athlétisme
+    website: https://www.smuc.fr/smuc-athletisme
+    social: { instagram: https://www.instagram.com/smuc_athletisme/ }
+    logo: { file: smuc-athletisme.png, source: "https://www.smuc.fr/smuc-athletisme" }
+    visitors: welcome
+    visitorNote: The first two sessions are free. Contact the coach of the group before you go.
+    source: https://www.smuc.fr/smuc-athletisme
+    lastChecked: 2026-12-31
+    sessions:
+      - day: tuesday
+        time: "18:30"
+        tracks: [osm-relation-3048925]
+        workout: Road, cross country and trail group
+        note: The club website lists Stade Jean Bouin as its main site but does not name the stadium for this group. Confirm the place with the club.
+      - day: thursday
+        time: "18:30"
+        tracks: [osm-relation-3048925]
+        workout: Road, cross country and trail group
+        note: The club website lists Stade Jean Bouin as its main site but does not name the stadium for this group. Confirm the place with the club.

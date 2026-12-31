@@ -1,0 +1,14 @@
+name: Rennes
+region: Europe
+timezone: Europe/Paris
+center: { lat: 48.1020, lon: -1.6800 }
+radiusKm: 8
+zoom: 12
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: center, name: City center, lat: 48.1113, lon: -1.6800 }
+  - { id: rennes-station, name: Rennes station, lat: 48.1035, lon: -1.6724 }
+  - { id: thabor, name: Parc du Thabor, lat: 48.1144, lon: -1.6696 }
+  - { id: brequigny, name: Bréquigny, lat: 48.0883, lon: -1.6900 }
+  - { id: villejean, name: Villejean, lat: 48.1212, lon: -1.7040 }
+  - { id: beaulieu, name: Beaulieu, lat: 48.1190, lon: -1.6380 }
