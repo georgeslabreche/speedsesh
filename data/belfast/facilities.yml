@@ -1,0 +1,16 @@
+# Tracks that the clubs use. See docs/DATA-GUIDE.md before you edit this file.
+facilities:
+  - id: mary-peters-track
+    name: Mary Peters Track
+    lat: 54.54874
+    lon: -5.96721
+    size: full
+    setting: outdoor
+    access: unknown
+    length: 400 m
+    surface: Synthetic
+    lanes: 6
+    lit: true
+    address: "Upper Malone, Belfast"
+    website: https://www.marypeterstrack.com/
+    source: https://www.marypeterstrack.com/

@@ -1,0 +1,38 @@
+# Track run groups. See docs/DATA-GUIDE.md before you edit this file.
+groups:
+  - id: brat-club
+    name: "BRAT Club (Birmingham Running, Athletics and Triathlon Club)"
+    website: https://bratclub.co.uk/
+    logo: { file: brat-club.png, source: "https://bratclub.co.uk/" }
+    visitors: welcome
+    visitorNote: The Thursday beginners session is open to all abilities. Book on the Clubspark page of the club, where the session is available to everyone.
+    cost: £4 for each session
+    source: https://bratclub.co.uk/training-with-the-brat-club/athletics-with-brat/
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "19:15"
+        tracks: [university-of-birmingham]
+        workout: Senior endurance for intermediate runners
+        note: Drills start at 7 PM at the 1,500 m start. Warm up on the road before that.
+      - { day: thursday, time: "18:30", tracks: [university-of-birmingham], workout: Beginners track session, note: The session ends at 7 PM. }
+      - { day: thursday, time: "19:00", tracks: [university-of-birmingham], workout: Senior endurance }
+
+  - id: rocup
+    name: ROCUP
+    website: https://rocup.com/
+    social:
+      instagram: https://www.instagram.com/rocup_/
+      strava: https://www.strava.com/clubs/1207775
+    logo: { file: rocup.png, source: "https://rocup.com/" }
+    visitors: welcome
+    visitorNote: Everyone can buy a ticket on the website. Sessions can sell out.
+    cost: £5 for each session
+    source: https://rocup.com/products/run-club-birmingham-track-sessions
+    lastChecked: 2026-12-30
+    sessions:
+      - day: monday
+        time: "19:00"
+        tracks: [alexander-stadium]
+        workout: "Track session in three pace groups: faster than 4:30, 5:30 and 6:30 per km"
+        note: Bag drop opens at 6:30 PM. Check the day on the ticket before you come.

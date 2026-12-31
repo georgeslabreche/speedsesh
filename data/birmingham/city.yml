@@ -1,0 +1,19 @@
+name: Birmingham
+region: Europe
+timezone: Europe/London
+center: { lat: 52.4797, lon: -1.9027 }
+radiusKm: 13
+zoom: 12
+partial: true
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: center, name: City center, lat: 52.4797, lon: -1.9027 }
+  - { id: jewellery-quarter, name: Jewellery Quarter, lat: 52.4890, lon: -1.9130 }
+  - { id: digbeth, name: Digbeth, lat: 52.4750, lon: -1.8840 }
+  - { id: edgbaston, name: Edgbaston, lat: 52.4620, lon: -1.9200 }
+  - { id: harborne, name: Harborne, lat: 52.4600, lon: -1.9500 }
+  - { id: selly-oak, name: Selly Oak, lat: 52.4420, lon: -1.9360 }
+  - { id: moseley, name: Moseley, lat: 52.4460, lon: -1.8880 }
+  - { id: perry-barr, name: Perry Barr, lat: 52.5170, lon: -1.9020 }
+  - { id: erdington, name: Erdington, lat: 52.5240, lon: -1.8390 }
+  - { id: bhx, name: Birmingham Airport (BHX), lat: 52.4539, lon: -1.7480 }

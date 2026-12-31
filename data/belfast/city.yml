@@ -1,0 +1,18 @@
+name: Belfast
+region: Europe
+timezone: Europe/London
+center: { lat: 54.5973, lon: -5.9301 }
+radiusKm: 10
+zoom: 12
+partial: true
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: center, name: City center, lat: 54.5973, lon: -5.9301 }
+  - { id: cathedral-quarter, name: Cathedral Quarter, lat: 54.6020, lon: -5.9270 }
+  - { id: titanic-quarter, name: Titanic Quarter, lat: 54.6080, lon: -5.9090 }
+  - { id: queens-quarter, name: Queen's Quarter, lat: 54.5840, lon: -5.9340 }
+  - { id: ormeau, name: Ormeau, lat: 54.5800, lon: -5.9180 }
+  - { id: ballyhackamore, name: Ballyhackamore, lat: 54.5960, lon: -5.8680 }
+  - { id: stranmillis, name: Stranmillis, lat: 54.5730, lon: -5.9330 }
+  - { id: malone, name: Malone, lat: 54.5640, lon: -5.9500 }
+  - { id: bhd, name: Belfast City Airport (BHD), lat: 54.6181, lon: -5.8725 }

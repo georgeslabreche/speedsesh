@@ -1,0 +1,20 @@
+name: Bristol
+region: Europe
+timezone: Europe/London
+center: { lat: 51.4545, lon: -2.5879 }
+radiusKm: 17
+zoom: 12
+partial: true
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: center, name: City center, lat: 51.4545, lon: -2.5879 }
+  - { id: temple-meads, name: Temple Meads, lat: 51.4490, lon: -2.5810 }
+  - { id: clifton, name: Clifton, lat: 51.4560, lon: -2.6190 }
+  - { id: redland, name: Redland, lat: 51.4690, lon: -2.6000 }
+  - { id: easton, name: Easton, lat: 51.4650, lon: -2.5620 }
+  - { id: bedminster, name: Bedminster, lat: 51.4400, lon: -2.5980 }
+  - { id: fishponds, name: Fishponds, lat: 51.4800, lon: -2.5270 }
+  - { id: westbury-on-trym, name: Westbury-on-Trym, lat: 51.4940, lon: -2.6170 }
+  - { id: filton, name: Filton, lat: 51.5080, lon: -2.5760 }
+  - { id: yate, name: Yate, lat: 51.5400, lon: -2.4180 }
+  - { id: brs, name: Bristol Airport (BRS), lat: 51.3827, lon: -2.7190 }

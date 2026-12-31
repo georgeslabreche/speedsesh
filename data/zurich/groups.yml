@@ -1,0 +1,39 @@
+# Track run groups. See docs/DATA-GUIDE.md before you edit this file.
+groups:
+  - id: irc-zurich
+    name: International Running Club Zurich
+    website: https://irczrh.com/
+    social:
+      instagram: https://www.instagram.com/irczrh/
+      strava: https://www.strava.com/clubs/1166912
+    logo: { file: irc-zurich.png, source: "https://irczrh.com/" }
+    visitors: welcome
+    visitorNote: New runners can do a trial session on a Tuesday or a Saturday. Send the form on the website first.
+    source: https://irczrh.com/training
+    lastChecked: 2026-12-30
+    sessions:
+      - day: saturday
+        time: "08:00"
+        tracks: [sihlhoelzli]
+        workout: Track session
+        starts: "2027-03-06"
+        note: There is no track session in winter. The club says that it starts again in early March 2027, so confirm the first date. The club has the track until 9:15 AM.
+
+  - id: lac-tv-unterstrass
+    name: LAC TV Unterstrass
+    website: https://lactvu.ch/
+    social:
+      instagram: https://www.instagram.com/lactvu/
+      facebook: https://www.facebook.com/lactvu
+    logo: { file: lac-tv-unterstrass.png, source: "https://lactvu.ch/" }
+    visitors: welcome
+    visitorNote: New runners can do a trial session. Send the form on the website first.
+    source: https://lactvu.ch/running/trainingsangebote-running/
+    lastChecked: 2026-12-30
+    sessions:
+      - day: monday
+        time: "18:30"
+        tracks: [sihlhoelzli]
+        workout: Intervals for runners with a 10K time of less than about 45 minutes
+        season: { from: "04-01", to: "09-30" }
+        note: The group is on the track in summer. The dates are approximate. In winter it is in the indoor hall at the same place. The session ends at 8:15 PM.

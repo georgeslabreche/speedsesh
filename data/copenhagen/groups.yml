@@ -1,0 +1,53 @@
+# Track run groups. See docs/DATA-GUIDE.md before you edit this file.
+groups:
+  - id: amager-runners
+    name: Amager Runners
+    website: https://www.amagerrunners.dk/
+    social:
+      instagram: https://www.instagram.com/amagerrunnersdk/
+    logo: { file: amager-runners.png, source: "https://www.amagerrunners.dk/" }
+    visitors: welcome
+    visitorNote: The club says that everyone can join. Book your first session on the club website and come at 4:30 PM.
+    cost: The first session is free. To join costs 600 kr., and then 300 kr. for each half year.
+    source: https://www.amagerrunners.dk/traeninger
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "16:40"
+        tracks: [sundby-idraetspark]
+        workout: Track Tuesday, intervals
+        note: Newcomers meet at 4:30 PM.
+
+  - id: amager-atletik-club
+    name: Amager Atletik Club
+    website: https://holdsport.net/klub/amager-atletik-club
+    logo: { file: amager-atletik-club.png, source: "https://holdsport.net/klub/amager-atletik-club" }
+    visitors: unknown
+    visitorNote: The website does not say if visitors can join. Contact the club before you come.
+    cost: Membership of the group is 1,325 kr. for each half year.
+    source: https://holdsport.net/klub/amager-atletik-club/hold/mellem-og-langdistance
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "17:30"
+        tracks: [tarnby-stadion]
+        workout: Middle and long distance, intervals of 600 m to 1,200 m
+        season: { from: "04-01", to: "09-30" }
+        note: The group is on the track in the summer half of the year. The dates are approximate. In winter it starts at the stadium and does its intervals on roads. The session ends at 7 PM.
+
+  - id: amager-triatlon-klub
+    name: Amager Triatlon Klub
+    website: https://amagertriatlonklub.dk/
+    social:
+      facebook: https://www.facebook.com/AmagerTriatlonKlub
+    logo: { file: amager-triatlon-klub.png, source: "https://amagertriatlonklub.dk/" }
+    visitors: unknown
+    visitorNote: The running page does not say if visitors can join. Contact the club before you come.
+    source: https://amagertriatlonklub.dk/traeningsinfo/loeb/
+    lastChecked: 2026-12-30
+    sessions:
+      - day: thursday
+        time: "18:00"
+        tracks: [sundby-idraetspark]
+        workout: Technique, strength and intervals
+        note: The session ends at 7:30 PM. It is mostly at this track, so confirm the place with the club. The entrance to the track is on Englandsvej.

@@ -1,0 +1,21 @@
+# Tracks that the clubs use. See docs/DATA-GUIDE.md before you edit this file.
+facilities:
+  - id: longford-park
+    name: Longford Park (Trafford Athletic Stadium)
+    lat: 53.44637
+    lon: -2.28945
+    size: full
+    setting: outdoor
+    access: unknown
+    length: 400 m
+    address: "Longford Park, Stretford, Manchester"
+    source: https://www.chorltonrunners.co.uk/runs
+  - id: manchester-regional-arena
+    name: Manchester Regional Arena
+    lat: 53.48385
+    lon: -2.20393
+    size: full
+    setting: outdoor
+    access: unknown
+    address: "Rowsley Street, Etihad Campus, Manchester M11 3FF"
+    source: https://www.manchesterfrontrunners.org/our-runs-in-manchester/tuesday-run

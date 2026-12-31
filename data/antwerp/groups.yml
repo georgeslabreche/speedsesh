@@ -1,0 +1,40 @@
+# Track run groups. See docs/DATA-GUIDE.md before you edit this file.
+groups:
+  - id: beerschot-atletiek
+    name: Beerschot Atletiek
+    website: https://www.beerschot-atletiek.be/
+    social:
+      instagram: https://www.instagram.com/beerschotatletiek/
+      facebook: https://www.facebook.com/1BVAC
+    logo: { file: beerschot-atletiek.png, source: "https://www.beerschot-atletiek.be/" }
+    visitors: welcome
+    visitorNote: New runners can do three free trial sessions with the recreational group (Wednesday). Contact the club first, also for the competition groups.
+    cost: The recreational group costs €160 a season.
+    source: https://www.beerschot-atletiek.be/trainingen-2/train_winter/
+    lastChecked: 2026-12-30
+    sessions:
+      - day: wednesday
+        time: "19:00"
+        tracks: [t-rooi]
+        workout: "Keep Running, intervals and tempo for recreational runners"
+        note: The session ends at 8 PM.
+      - { day: tuesday, time: "18:30", tracks: [kielpark], workout: Long distance competition group, season: { from: "11-01", to: "03-31" }, note: "Winter schedule, November 1 to March 31. The session ends at 8 PM." }
+      - { day: thursday, time: "18:30", tracks: [kielpark], workout: Long distance competition group, season: { from: "11-01", to: "03-31" }, note: "Winter schedule, November 1 to March 31. The session ends at 8 PM." }
+      - { day: tuesday, time: "20:00", tracks: [ruggeveld], workout: Long distance competition group, season: { from: "11-01", to: "03-31" }, note: "Winter schedule, November 1 to March 31. The session ends at 9:30 PM." }
+      - { day: thursday, time: "19:00", tracks: [ruggeveld], workout: Long distance competition group, season: { from: "11-01", to: "03-31" }, note: "Winter schedule, November 1 to March 31. The session ends at 9 PM." }
+
+  - id: antwerp-athletics
+    name: Antwerp Athletics
+    website: https://antwerpathletics.be/
+    social:
+      facebook: https://www.facebook.com/antwerpathletics
+    visitors: welcome
+    visitorNote: The club welcomes beginners and competitive runners. Contact the club before a first session.
+    source: https://antwerpathletics.be/club/
+    lastChecked: 2026-12-30
+    sessions:
+      - day: thursday
+        time: "18:30"
+        tracks: [ruggeveld]
+        workout: Intervals on the track or a long run
+        note: The session ends at 8 PM.

@@ -1,0 +1,29 @@
+# Tracks that the clubs use. See docs/DATA-GUIDE.md before you edit this file.
+facilities:
+  - id: t-rooi
+    name: ’t Rooi
+    lat: 51.18718
+    lon: 4.43806
+    size: full
+    setting: outdoor
+    access: unknown
+    address: "Berchemstadionstraat 73, 2600 Berchem"
+    source: https://www.beerschot-atletiek.be/info/loc2/
+  - id: kielpark
+    name: Kielpark
+    lat: 51.19068
+    lon: 4.38362
+    size: small
+    setting: outdoor
+    access: unknown
+    address: "Sint-Bernardsesteenweg 101, 2020 Antwerpen"
+    source: https://www.beerschot-atletiek.be/info/loc2/
+  - id: ruggeveld
+    name: Ruggeveld (Park Groot Schijn)
+    lat: 51.21505
+    lon: 4.4837
+    size: full
+    setting: outdoor
+    access: unknown
+    address: "Ruggeveldlaan 480, 2100 Deurne"
+    source: https://antwerpathletics.be/club/

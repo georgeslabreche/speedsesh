@@ -1,0 +1,20 @@
+name: Copenhagen
+region: Europe
+timezone: Europe/Copenhagen
+center: { lat: 55.6761, lon: 12.5683 }
+radiusKm: 12
+zoom: 12
+partial: true
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: center, name: City center (Rådhuspladsen), lat: 55.6761, lon: 12.5683 }
+  - { id: nyhavn, name: Nyhavn, lat: 55.6798, lon: 12.5910 }
+  - { id: norrebro, name: Nørrebro, lat: 55.6940, lon: 12.5490 }
+  - { id: osterbro, name: Østerbro, lat: 55.7060, lon: 12.5770 }
+  - { id: vesterbro, name: Vesterbro, lat: 55.6680, lon: 12.5480 }
+  - { id: frederiksberg, name: Frederiksberg, lat: 55.6790, lon: 12.5330 }
+  - { id: christianshavn, name: Christianshavn, lat: 55.6730, lon: 12.5920 }
+  - { id: amagerbro, name: Amagerbro, lat: 55.6630, lon: 12.6030 }
+  - { id: orestad, name: Ørestad, lat: 55.6290, lon: 12.5790 }
+  - { id: valby, name: Valby, lat: 55.6620, lon: 12.5170 }
+  - { id: cph, name: Copenhagen Airport (CPH), lat: 55.6295, lon: 12.6490 }

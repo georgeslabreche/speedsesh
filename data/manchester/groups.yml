@@ -1,0 +1,79 @@
+# Track run groups. See docs/DATA-GUIDE.md before you edit this file.
+groups:
+  - id: manchester-road-runners
+    name: Manchester Road Runners
+    website: https://manchesterroadrunners.co.uk/
+    social:
+      instagram: https://www.instagram.com/mancroadrunners/
+      facebook: https://www.facebook.com/manchesterroadrunners
+      strava: https://www.strava.com/clubs/ManchesterRoadRunners
+    visitors: unknown
+    visitorNote: The website does not say if visitors can join. Ask the club before you come.
+    cost: £4 at the door, cash or card
+    source: https://manchesterroadrunners.co.uk/
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "19:10"
+        tracks: [longford-park]
+        workout: Track session
+        starts: "2027-01-05"
+
+  - id: chorlton-runners
+    name: Chorlton Runners
+    website: https://www.chorltonrunners.co.uk/
+    social:
+      instagram: https://www.instagram.com/chorltonrunners/
+      facebook: https://www.facebook.com/chorltonrunners
+    logo: { file: chorlton-runners.png, source: "https://www.chorltonrunners.co.uk/" }
+    visitors: welcome
+    visitorNote: New runners can try a few sessions before they join. Send an email to membership@chorltonrunners.co.uk first.
+    cost: £4 for the track on Fridays
+    source: https://www.chorltonrunners.co.uk/runs
+    lastChecked: 2026-12-30
+    sessions:
+      - day: friday
+        time: "18:30"
+        tracks: [longford-park]
+        workout: Coached intervals for all abilities
+      - day: tuesday
+        time: "18:30"
+        tracks: [longford-park]
+        workout: Coached session
+        season: { from: "10-01", to: "03-31" }
+        note: Drills start at 6:20 PM. The group is at Turn Moss from April to September. The dates of the change can move.
+
+  - id: manchester-frontrunners
+    name: Manchester Frontrunners
+    website: https://www.manchesterfrontrunners.org/
+    social:
+      instagram: https://www.instagram.com/manchesterfrontrunners/
+      facebook: https://www.facebook.com/ManchesterFrontrunners
+    logo: { file: manchester-frontrunners.png, source: "https://www.manchesterfrontrunners.org/" }
+    visitors: members
+    visitorNote: The session is for members. Runners who think about joining can ask, if they have track experience and did a Thursday or Saturday run with the club first.
+    cost: Pay the track entry in the Better UK app. It is £3.50 for residents of the City of Manchester with MCR Active, and other prices vary.
+    source: https://www.manchesterfrontrunners.org/our-runs-in-manchester/tuesday-run
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "18:45"
+        tracks: [manchester-regional-arena]
+        workout: Intervals, drills and core
+        starts: "2027-01-05"
+        note: Arrive at 6:30 PM. The session can move to Longford Park when Manchester City play at home.
+
+  - id: trafford-ac
+    name: Trafford Athletic Club
+    website: https://www.traffordac.co.uk/
+    social:
+      facebook: https://www.facebook.com/Trafford.athletic.club
+      x: https://x.com/Traff_AC
+    logo: { file: trafford-ac.png, source: "https://www.traffordac.co.uk/" }
+    visitors: welcome
+    visitorNote: The club tells new runners to come to the track and speak to a coach.
+    source: https://www.traffordac.co.uk/php/index.php?script=faq&menu_id=50
+    lastChecked: 2026-12-30
+    sessions:
+      - { day: monday, time: "19:00", tracks: [longford-park], workout: Senior middle and long distance, note: The page has no date. Confirm the time with the club. }
+      - { day: thursday, time: "19:00", tracks: [longford-park], workout: Senior middle and long distance, note: The page has no date. Confirm the time with the club. }
