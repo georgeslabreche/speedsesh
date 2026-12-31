@@ -1,0 +1,18 @@
+name: Dubai
+region: Asia
+timezone: Asia/Dubai
+center: { lat: 25.15, lon: 55.24 }
+radiusKm: 20
+zoom: 11
+partial: true
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: downtown, name: "Downtown Dubai", lat: 25.195, lon: 55.274 }
+  - { id: dubai-marina, name: "Dubai Marina", lat: 25.08, lon: 55.14 }
+  - { id: jumeirah, name: "Jumeirah", lat: 25.205, lon: 55.24 }
+  - { id: al-barsha, name: "Al Barsha", lat: 25.107, lon: 55.2 }
+  - { id: business-bay, name: "Business Bay", lat: 25.185, lon: 55.265 }
+  - { id: deira, name: "Deira", lat: 25.27, lon: 55.32 }
+  - { id: jumeirah-village-circle, name: "Jumeirah Village Circle", lat: 25.06, lon: 55.209 }
+  - { id: sports-city, name: "Dubai Sports City", lat: 25.039, lon: 55.22 }
+  - { id: airport, name: "Dubai International Airport", lat: 25.2532, lon: 55.3657 }

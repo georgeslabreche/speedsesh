@@ -1,0 +1,20 @@
+name: Sydney
+region: Oceania
+timezone: Australia/Sydney
+center: { lat: -33.8688, lon: 151.2093 }
+radiusKm: 20
+zoom: 11
+partial: true
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: center, name: "City center (CBD)", lat: -33.8688, lon: 151.2093 }
+  - { id: surry-hills, name: "Surry Hills", lat: -33.8861, lon: 151.2111 }
+  - { id: kings-cross, name: "Kings Cross", lat: -33.8747, lon: 151.223 }
+  - { id: newtown, name: "Newtown", lat: -33.897, lon: 151.1793 }
+  - { id: bondi, name: "Bondi Beach", lat: -33.8908, lon: 151.2743 }
+  - { id: coogee, name: "Coogee", lat: -33.92, lon: 151.255 }
+  - { id: manly, name: "Manly", lat: -33.797, lon: 151.288 }
+  - { id: north-sydney, name: "North Sydney", lat: -33.839, lon: 151.207 }
+  - { id: parramatta, name: "Parramatta", lat: -33.815, lon: 151.001 }
+  - { id: cronulla, name: "Cronulla", lat: -34.055, lon: 151.152 }
+  - { id: airport, name: "Sydney Airport", lat: -33.9399, lon: 151.1753 }

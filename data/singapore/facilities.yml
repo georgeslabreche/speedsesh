@@ -1,0 +1,23 @@
+# Tracks that the clubs use. See docs/DATA-GUIDE.md before you edit this file.
+facilities:
+  - id: "bukit-gombak-stadium"
+    name: "Bukit Gombak Stadium"
+    lat: 1.3578
+    lon: 103.7532
+    size: "full"
+    setting: "outdoor"
+    access: "public"
+    source: "https://activesgcircle.gov.sg/facilities/bukit-gombak-stadium"
+    website: "https://activesgcircle.gov.sg/facilities/bukit-gombak-stadium"
+    accessNote: "An ActiveSG stadium. The stadium can close in bad weather or for events."
+
+  - id: "bedok-stadium"
+    name: "Bedok Stadium"
+    lat: 1.3261
+    lon: 103.9388
+    size: "full"
+    setting: "outdoor"
+    access: "public"
+    source: "https://activesgcircle.gov.sg/facilities/bedok-stadium"
+    website: "https://activesgcircle.gov.sg/facilities/bedok-stadium"
+    accessNote: "An ActiveSG stadium. The stadium can close in bad weather or for events."

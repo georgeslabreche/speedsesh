@@ -1,0 +1,39 @@
+# Track run groups. See docs/DATA-GUIDE.md before you edit this file.
+groups:
+  - id: macritchie-runners-25
+    name: "MacRitchie Runners 25"
+    website: https://mr25.org.sg/
+    social:
+      facebook: https://www.facebook.com/MR25Runners/
+    logo: { file: macritchie-runners-25.png, source: "https://mr25.org.sg/" }
+    visitors: welcome
+    visitorNote: "The club says \"All are welcome\" for these sessions."
+    source: https://mr25.org.sg/running-sessions/weekday-sessions/gombak/
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "19:00"
+        tracks: [bukit-gombak-stadium]
+        workout: "Intervals"
+        note: "The warm-up starts at 6:30 PM."
+      - day: thursday
+        time: "19:00"
+        tracks: [bukit-gombak-stadium]
+        workout: "Tempo run"
+        note: "The warm-up starts at 6:30 PM."
+
+  - id: elevate-performance-coaching
+    name: "Elevate Performance Coaching"
+    website: https://www.elevateperformancecoaching.com/
+    logo: { file: elevate-performance-coaching.png, source: "https://www.elevateperformancecoaching.com/" }
+    visitors: unknown
+    visitorNote: "Runners of all levels book the session on the website."
+    cost: "S$30 a session"
+    source: https://www.elevateperformancecoaching.com/tracksquad
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "19:00"
+        tracks: [bedok-stadium]
+        workout: "Tempo and threshold session of the Track Squad"
+        note: "The session ends at 8:30 PM. The website also lists a Thursday session at the MOE Evans Road stadium."
