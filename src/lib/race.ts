@@ -55,14 +55,15 @@ const LEAD_BEFORE_INJURY = 120;
 
 /** Times in one cycle, in seconds. The runners crouch, run, react to the result and then line up again. */
 export const READY = 2.4;
-/** The runners go down on their marks, lift their hips, and rise during the first strides. */
+/** The runners go down on their marks, lift their hips, push off, and rise during the first strides. */
 const MARKS = [0.1, 0.8] as const;
 const SET = [1.5, 1.8] as const;
-const RISE_TIME = 0.9;
+const PUSH_TIME = 0.28;
+const RISE_TIME = 1.7;
 const SPRINT_TIME = 13;
-const SPEED_UP = 0.8;
+const SPEED_UP = 0.25;
 /** The group starts at this part of its final speed and becomes faster until this time. */
-const FIRST_SPEED = 0.72;
+const FIRST_SPEED = 0.86;
 const FULL_SPEED_AT = 11;
 const LINE_UP_TIME = 4;
 /** Time to go from the stop to the final pose. */
@@ -80,8 +81,11 @@ function build(t: number): number {
   const span = FULL_SPEED_AT - SPEED_UP;
   return FIRST_SPEED * (SPEED_UP / 2 + u) + ((1 - FIRST_SPEED) * u * u) / (2 * span) + Math.max(0, t - FULL_SPEED_AT);
 }
+/** More distance from the push out of the crouch. Most of it comes in the first half second. */
+const PUSH = 18;
+const push = (t: number) => PUSH * (1 - Math.exp(-t / 0.4));
 /** Final speed of the group. */
-const PACE = (FINISH - slotDistance(0)) / build(SPRINT_TIME);
+const PACE = (FINISH - slotDistance(0) - PUSH) / build(SPRINT_TIME);
 
 /** An injury to the runner in the lead occurs before the finish line. After it, the runner limps and crosses the finish line at a fixed time. */
 const INJURY_TIME = 10.1;
@@ -222,6 +226,8 @@ export type Runner = {
   crouch: number;
   /** 0 is on the marks, with a knee on the ground. 1 is the set position, with the hips up. */
   set: number;
+  /** How much the runner leans forward after the push from the crouch, from 0 to 1. */
+  drive: number;
   injured: boolean;
   finale: FinaleName;
   /** How much the runner limps, from 0 to 1. */
@@ -250,7 +256,7 @@ function racing(race: Race, slot: number, t: number) {
   const position = lineAfter(race.passes).indexOf(slot);
   // After the start, the runners move to lane 1 and make one line.
   const merge = smooth(0.8, 2.9, t);
-  let distance = start + PACE * build(t) + (inLine - start) * merge;
+  let distance = start + push(t) + PACE * build(t) + (inLine - start) * merge;
   let out = 0;
 
   // A runner who passes uses an outer lane and then goes back to lane 1.
@@ -325,12 +331,12 @@ export function runnersAt(race: Race, next: Race, time: number): Runner[] {
     const injured = slot === race.injuredSlot;
     const sinceInjury = injured ? t - INJURY_TIME : -1;
     const finish = finishOf(race, slot);
-    const state = { place, injured, finale: race.finales[place], sinceInjury, heading: 1 as 1 | -1, reaction: 0, sinceStop: -1, celebrates: false, limp: 0, blast: 0, crouch: 0, set: 0 };
+    const state = { place, injured, finale: race.finales[place], sinceInjury, heading: 1 as 1 | -1, reaction: 0, sinceStop: -1, celebrates: false, limp: 0, blast: 0, crouch: 0, set: 0, drive: 0 };
 
     if (t < finish.time) {
       if (sinceInjury <= 0) {
         const { from } = breakOf(race);
-        return { ...state, ...racing(race, slot, t), speed: Math.min(1, t / SPEED_UP), blast: slot === race.breakSlot ? smooth(from + 0.3, from + 1.5, t) : 0, crouch: smooth(...MARKS, time) * (1 - smooth(0, RISE_TIME, t)), set: smooth(...SET, time) };
+        return { ...state, ...racing(race, slot, t), speed: Math.min(1, t / SPEED_UP), blast: slot === race.breakSlot ? smooth(from + 0.3, from + 1.5, t) : 0, crouch: smooth(...MARKS, time) * (1 - smooth(0, PUSH_TIME, t)), set: smooth(...SET, time), drive: smooth(0, 0.2, t) * (1 - smooth(0.3, RISE_TIME, t)) };
       }
       const at = racing(race, slot, INJURY_TIME);
       const speed = speedAt(race, slot, INJURY_TIME);

@@ -8,7 +8,7 @@ const along = ([x, y]: Point, angle: number, length: number): Point => [x + Math
 
 function running(r: Runner, id: number): Pose {
   // A longer stride and a lean show the higher speed.
-  const swing = Math.sin(r.distance / (5.5 + 3 * r.blast) + id * 1.3) * r.speed * (1 + 0.35 * r.blast);
+  const swing = Math.sin(r.distance / (5.5 + 3 * r.blast) + id * 1.3) * r.speed * (1 + 0.35 * Math.max(r.blast, r.drive));
   const hip: Point = [-1, -13];
   const neck: Point = [1.5, -25];
   const leg = (s: number): [Point, Point] => {
@@ -16,15 +16,17 @@ function running(r: Runner, id: number): Pose {
     return [knee, along(knee, s * 0.9 - (0.45 + Math.max(0, -s) * 0.7) * r.speed, 6.8)];
   };
   const arm = (s: number): [Point, Point] => {
-    const elbow = along([1 + 2.5 * r.blast, -23], s * 0.9, 5);
+    const elbow = along([1 + 2.5 * r.blast + 7 * r.drive, -23 + 4 * r.drive], s * 0.9, 5);
     return [elbow, along(elbow, s * 0.9 + 0.2 + 1.1 * r.speed, 5)];
   };
   const [kneeA, footA] = leg(swing);
   const [kneeB, footB] = leg(-swing);
   const [elbowA, handA] = arm(-swing);
   const [elbowB, handB] = arm(swing);
-  neck[0] += 3 * r.blast;
-  return { head: [2 + 4 * r.blast, -29.5 + r.blast], neck, hip, kneeA, footA, kneeB, footB, elbowA, handA, elbowB, handB };
+  // After the push the body is low and far forward, and then it rises.
+  neck[0] += 3 * r.blast + 7.5 * r.drive;
+  neck[1] += 4 * r.drive;
+  return { head: [2 + 4 * r.blast + 10.5 * r.drive, -29.5 + r.blast + 6 * r.drive], neck, hip, kneeA, footA, kneeB, footB, elbowA, handA, elbowB, handB };
 }
 
 /** The injured runner hops on one leg and holds the back of the other thigh. */
@@ -83,10 +85,11 @@ export function dropsOf(r: Runner, pose: Pose, time: number): Drop[] {
       return { kind: 'burst', x: Math.cos(angle) * reach, y: -10 + Math.sin(angle) * reach, r: 2.6 * (1 - burst / 2), opacity: 1 };
     });
   }
-  if (r.blast > 0 && r.sinceInjury < 0) {
+  const effort = Math.max(r.blast, r.drive);
+  if (effort > 0 && r.sinceInjury < 0) {
     return Array.from({ length: DROPS }, (_, i) => {
       const age = (time * 3 + i / DROPS) % 1;
-      return { kind: 'dust', x: -6 - age * 24, y: -1 - age * 7 * ((i % 2) + 0.4), r: 1.5 + age * 3, opacity: 0.85 * r.blast * (1 - age) };
+      return { kind: 'dust', x: -6 - age * 24, y: -1 - age * 7 * ((i % 2) + 0.4), r: 1.5 + age * 3, opacity: 0.85 * effort * (1 - age) };
     });
   }
   const { effect } = finaleOf(r.finale);
