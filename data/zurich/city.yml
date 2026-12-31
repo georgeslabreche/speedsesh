@@ -1,0 +1,19 @@
+name: Zurich
+region: Europe
+timezone: Europe/Zurich
+center: { lat: 47.3769, lon: 8.5417 }
+radiusKm: 11
+zoom: 12
+partial: true
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: center, name: Zurich main station, lat: 47.3779, lon: 8.5403 }
+  - { id: old-town, name: Old Town, lat: 47.3717, lon: 8.5423 }
+  - { id: enge, name: Enge, lat: 47.3640, lon: 8.5310 }
+  - { id: wiedikon, name: Wiedikon, lat: 47.3690, lon: 8.5170 }
+  - { id: zurich-west, name: Zurich West, lat: 47.3890, lon: 8.5180 }
+  - { id: seefeld, name: Seefeld, lat: 47.3590, lon: 8.5540 }
+  - { id: oerlikon, name: Oerlikon, lat: 47.4110, lon: 8.5440 }
+  - { id: altstetten, name: Altstetten, lat: 47.3910, lon: 8.4890 }
+  - { id: wollishofen, name: Wollishofen, lat: 47.3440, lon: 8.5320 }
+  - { id: zrh, name: Zurich Airport (ZRH), lat: 47.4502, lon: 8.5618 }

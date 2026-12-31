@@ -1,0 +1,19 @@
+name: Antwerp
+region: Europe
+timezone: Europe/Brussels
+center: { lat: 51.2194, lon: 4.4025 }
+radiusKm: 10
+zoom: 12
+partial: true
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: center, name: City center (Grote Markt), lat: 51.2213, lon: 4.3997 }
+  - { id: antwerp-central, name: Antwerp Central station, lat: 51.2172, lon: 4.4211 }
+  - { id: eilandje, name: Eilandje, lat: 51.2310, lon: 4.4070 }
+  - { id: zuid, name: Zuid, lat: 51.2090, lon: 4.3920 }
+  - { id: kiel, name: Kiel, lat: 51.1920, lon: 4.3860 }
+  - { id: berchem, name: Berchem, lat: 51.1990, lon: 4.4320 }
+  - { id: borgerhout, name: Borgerhout, lat: 51.2140, lon: 4.4360 }
+  - { id: deurne, name: Deurne, lat: 51.2210, lon: 4.4660 }
+  - { id: linkeroever, name: Linkeroever, lat: 51.2210, lon: 4.3820 }
+  - { id: anr, name: Antwerp Airport (ANR), lat: 51.1894, lon: 4.4603 }

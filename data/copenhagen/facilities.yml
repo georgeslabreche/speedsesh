@@ -1,0 +1,23 @@
+# Tracks that the clubs use. See docs/DATA-GUIDE.md before you edit this file.
+facilities:
+  - id: sundby-idraetspark
+    name: Sundby Idrætspark
+    lat: 55.65006
+    lon: 12.6021
+    size: full
+    setting: outdoor
+    access: public
+    length: 400 m
+    accessNote: You can run here when the track is free. Clubs have priority from about 4 PM on weekdays, and all day on weekends and holidays.
+    address: "Englandsvej 61, København S"
+    website: https://kulturogfritids.kk.dk/huse/sundby-idraetspark/baner-og-lokaler/loebebanen
+    source: https://kulturogfritids.kk.dk/huse/sundby-idraetspark/baner-og-lokaler/loebebanen
+  - id: tarnby-stadion
+    name: Tårnby Stadion
+    lat: 55.6286
+    lon: 12.6107
+    size: full
+    setting: outdoor
+    access: unknown
+    address: "Gemmas Allé 41, 2770 Kastrup"
+    source: https://holdsport.net/klub/amager-atletik-club/hold/mellem-og-langdistance

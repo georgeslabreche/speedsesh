@@ -1,0 +1,45 @@
+# Track run groups. See docs/DATA-GUIDE.md before you edit this file.
+groups:
+  - id: kuristo
+    name: Kuristo
+    website: https://www.kuristo.net/
+    social:
+      instagram: https://www.instagram.com/kuristo_running_club/
+      facebook: https://www.facebook.com/KuristoRunningClub
+      strava: https://www.strava.com/clubs/kuristo
+    logo: { file: kuristo.png, source: "https://www.kuristo.net/" }
+    visitors: welcome
+    visitorNote: The club offers a free trial.
+    cost: Membership is €35 a year (2026).
+    source: https://www.kuristo.net/en/entrainements
+    lastChecked: 2026-12-30
+    sessions:
+      - { day: thursday, time: "18:30", tracks: [stade-fallon], workout: Interval training, note: Meet at the gate of the track. }
+
+  - id: enjambee
+    name: L'Enjambée
+    website: https://enjambee.be/
+    social:
+      strava: https://www.strava.com/clubs/enjambee
+    logo: { file: enjambee.png, source: "https://enjambee.be/" }
+    visitors: welcome
+    visitorNote: The club offers a free trial session. You do not have to join after it.
+    cost: Membership is €60 a year. It is €50 for residents of Woluwe-Saint-Pierre and pensioners, and €30 for runners younger than 25.
+    source: https://enjambee.be/
+    lastChecked: 2026-12-30
+    sessions:
+      - { day: thursday, time: "18:15", tracks: [stade-fallon], workout: Track session with a coach }
+
+  - id: brussels-gay-sports
+    name: Brussels Gay Sports (triathlon group)
+    website: https://www.bgs.org/
+    social:
+      instagram: https://www.instagram.com/bgs_brusselsgaysports/
+      facebook: https://www.facebook.com/BrusselsGaySports
+    logo: { file: brussels-gay-sports.png, source: "https://www.bgs.org/" }
+    visitors: welcome
+    visitorNote: A club for LGBTQIA+ people. Beginners and experienced runners can join, but you must send an email to triathlon@bgs.org first.
+    source: https://www.bgs.org/en/activities/triathlon/
+    lastChecked: 2026-12-30
+    sessions:
+      - { day: tuesday, time: "19:30", tracks: [terdelt], workout: Speed session with a coach, note: The session ends at 9 PM. }

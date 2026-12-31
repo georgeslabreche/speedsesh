@@ -1,0 +1,27 @@
+# Tracks that the clubs use. See docs/DATA-GUIDE.md before you edit this file.
+facilities:
+  - id: whitehall
+    name: Whitehall Athletics Track
+    lat: 51.46522
+    lon: -2.55371
+    size: full
+    setting: outdoor
+    access: private
+    length: 400 m
+    surface: Synthetic
+    accessNote: Bristol & West AC says that the track is not open for general public use.
+    address: "Johnsons Lane, Bristol BS5 9AZ"
+    source: https://www.bristolandwestac.org/training
+  - id: yate-outdoor-sports-complex
+    name: Yate Outdoor Sports Complex
+    lat: 51.55607
+    lon: -2.42528
+    size: full
+    setting: outdoor
+    access: unknown
+    length: 400 m
+    surface: Synthetic
+    lanes: 8
+    lit: true
+    address: "Broad Lane, Yate BS37 7LB"
+    source: https://westburyharriers.co.uk/training/seniors/

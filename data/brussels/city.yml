@@ -1,0 +1,20 @@
+name: Brussels
+region: Europe
+timezone: Europe/Brussels
+center: { lat: 50.8467, lon: 4.3525 }
+radiusKm: 12
+zoom: 12
+partial: true
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: center, name: City center (Grand-Place), lat: 50.8467, lon: 4.3525 }
+  - { id: brussels-midi, name: Brussels-Midi station, lat: 50.8357, lon: 4.3365 }
+  - { id: european-quarter, name: European Quarter, lat: 50.8430, lon: 4.3820 }
+  - { id: ixelles, name: Ixelles, lat: 50.8280, lon: 4.3720 }
+  - { id: saint-gilles, name: Saint-Gilles, lat: 50.8270, lon: 4.3460 }
+  - { id: uccle, name: Uccle, lat: 50.8020, lon: 4.3380 }
+  - { id: schaerbeek, name: Schaerbeek, lat: 50.8670, lon: 4.3770 }
+  - { id: etterbeek, name: Etterbeek, lat: 50.8330, lon: 4.3890 }
+  - { id: woluwe-saint-lambert, name: Woluwe-Saint-Lambert, lat: 50.8430, lon: 4.4290 }
+  - { id: laeken, name: Laeken, lat: 50.8790, lon: 4.3560 }
+  - { id: bru, name: Brussels Airport (BRU), lat: 50.9010, lon: 4.4844 }

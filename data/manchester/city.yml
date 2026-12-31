@@ -1,0 +1,20 @@
+name: Manchester
+region: Europe
+timezone: Europe/London
+center: { lat: 53.4808, lon: -2.2426 }
+radiusKm: 13
+zoom: 12
+partial: true
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: center, name: City center, lat: 53.4808, lon: -2.2426 }
+  - { id: northern-quarter, name: Northern Quarter, lat: 53.4840, lon: -2.2350 }
+  - { id: ancoats, name: Ancoats, lat: 53.4845, lon: -2.2260 }
+  - { id: salford-quays, name: Salford Quays, lat: 53.4720, lon: -2.2970 }
+  - { id: hulme, name: Hulme, lat: 53.4640, lon: -2.2510 }
+  - { id: fallowfield, name: Fallowfield, lat: 53.4420, lon: -2.2190 }
+  - { id: didsbury, name: Didsbury, lat: 53.4170, lon: -2.2310 }
+  - { id: chorlton, name: Chorlton, lat: 53.4420, lon: -2.2770 }
+  - { id: stretford, name: Stretford, lat: 53.4460, lon: -2.3090 }
+  - { id: sale, name: Sale, lat: 53.4240, lon: -2.3190 }
+  - { id: man, name: Manchester Airport (MAN), lat: 53.3650, lon: -2.2720 }

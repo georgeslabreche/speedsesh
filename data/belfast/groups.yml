@@ -1,0 +1,36 @@
+# Track run groups. See docs/DATA-GUIDE.md before you edit this file.
+groups:
+  - id: wednesday-night-runners
+    name: Wednesday Night Runners
+    website: https://wednesdaynightrunners.org/
+    social:
+      instagram: https://www.instagram.com/wnr_belfast_2022/
+      facebook: https://www.facebook.com/WednesdayNightRunnersNI
+      x: https://x.com/WNR_BELFAST
+      strava: https://www.strava.com/clubs/WNR_Belfast
+    logo: { file: wednesday-night-runners.png, source: "https://wednesdaynightrunners.org/" }
+    visitors: unknown
+    visitorNote: The website does not say if visitors can join. Ask the club before you come.
+    source: https://wednesdaynightrunners.org/
+    lastChecked: 2026-12-30
+    sessions:
+      - day: wednesday
+        time: "19:00"
+        tracks: [mary-peters-track]
+        workout: Track session
+        note: Meet at 6:45 PM. The club is usually at this track and confirms each session on social media.
+
+  - id: olympian-triathlon-club
+    name: Olympian Triathlon Club
+    website: https://olympiantriathlon.com/
+    social:
+      instagram: https://www.instagram.com/olympiantriclub/
+      facebook: https://www.facebook.com/OlympianTriathlonClub
+    logo: { file: olympian-triathlon-club.png, source: "https://olympiantriathlon.com/", background: "#1b1b1f" }
+    visitors: welcome
+    visitorNote: New athletes can do up to three taster sessions. Contact the club first.
+    cost: Membership is £75 a year without swimming and £230 a year with swimming.
+    source: https://olympiantriathlon.com/
+    lastChecked: 2026-12-30
+    sessions:
+      - { day: wednesday, time: "18:30", tracks: [mary-peters-track], workout: Coached track session, note: The session ends at 7:30 PM. }
