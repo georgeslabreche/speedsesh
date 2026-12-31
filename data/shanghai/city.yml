@@ -1,0 +1,18 @@
+name: Shanghai
+region: Asia
+timezone: Asia/Shanghai
+center: { lat: 31.21, lon: 121.47 }
+radiusKm: 18
+zoom: 11
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: the-bund, name: The Bund, lat: 31.2397, lon: 121.49 }
+  - { id: peoples-square, name: People’s Square, lat: 31.2304, lon: 121.4737 }
+  - { id: jingan-temple, name: Jing’an Temple, lat: 31.2236, lon: 121.4454 }
+  - { id: xintiandi, name: Xintiandi, lat: 31.2193, lon: 121.4753 }
+  - { id: former-french-concession, name: Former French Concession, lat: 31.21, lon: 121.448 }
+  - { id: xujiahui, name: Xujiahui, lat: 31.1954, lon: 121.4365 }
+  - { id: west-bund, name: West Bund, lat: 31.17, lon: 121.46 }
+  - { id: lujiazui, name: Lujiazui, lat: 31.2397, lon: 121.4998 }
+  - { id: hongqiao, name: Hongqiao, lat: 31.1979, lon: 121.3363 }
+  - { id: wujiaochang, name: Wujiaochang, lat: 31.3006, lon: 121.5142 }

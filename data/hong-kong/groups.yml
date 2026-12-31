@@ -1,0 +1,32 @@
+# Track run groups. See docs/DATA-GUIDE.md before you edit this file.
+groups:
+  - id: buffalo-running-company
+    name: Buffalo Running Company
+    website: https://www.buffco.hk/
+    social: { instagram: https://www.instagram.com/buffco.hk/, facebook: https://www.facebook.com/buffco.hk/ }
+    logo: { file: buffalo-running-company.png, source: "https://www.buffco.hk/" }
+    visitors: welcome
+    visitorNote: New runners can book a free trial session on the website. You can also pay for one session.
+    cost: HK$100 a session, HK$300 a month or HK$1,800 a year
+    source: https://www.buffco.hk/adult-team/adult-free-trial
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "19:15"
+        tracks: [osm-relation-17569599]
+        workout: Coached session for adults
+        note: The free trial page of the club gives the Aberdeen track. A different page of the club gives Tamar Park. Confirm the place before you go. There is no session on public holidays.
+
+  - id: hong-kong-dragons
+    name: Hong Kong Dragons Triathlon Club
+    website: https://www.hktriclub.com/
+    logo: { file: hong-kong-dragons.png, source: "https://www.hktriclub.com/", background: "#262723" }
+    visitors: unknown
+    source: https://www.hktriclub.com/training
+    lastChecked: 2026-12-30
+    sessions:
+      - day: wednesday
+        time: "07:00"
+        tracks: [osm-relation-17569599]
+        workout: Intervals of 300 m to 1,350 m and work at 5K to 10K pace
+        note: The session is in the morning. The place alternates between Aberdeen Sports Ground and the Happy Valley Racecourse. Ask the club which one is in use.

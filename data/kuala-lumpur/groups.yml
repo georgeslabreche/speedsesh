@@ -1,0 +1,33 @@
+# Track run groups. See docs/DATA-GUIDE.md before you edit this file.
+groups:
+  - id: garmin-run-club-malaysia
+    name: Garmin Run Club Malaysia
+    website: https://www.instagram.com/garminrunclubmy/
+    social: { instagram: https://www.instagram.com/garminrunclubmy/ }
+    logo: { file: garmin-run-club-malaysia.png, source: "https://www.eventbrite.sg/e/garmin-run-club-7-july-2026-tickets-1992976358939", background: "#ffffff" }
+    visitors: welcome
+    visitorNote: Register for each session. The club used Eventbrite in 2026.
+    cost: Free
+    source: https://www.eventbrite.sg/e/garmin-run-club-7-july-2026-tickets-1992976358939
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "20:30"
+        tracks: [tar-umt-arena]
+        workout: Fartlek, intervals, tempo or time trial with coaches
+        note: The session ends at 10 PM. Check the latest post of the club for the date.
+
+  - id: rthl
+    name: RTHL (Rabu Tanpa Had Laju)
+    website: https://www.instagram.com/rthl.run/
+    social: { instagram: https://www.instagram.com/rthl.run/ }
+    logo: { file: rthl.png, source: "https://absolutego.my/community-clubs/rabu-tanpa-had-laju" }
+    visitors: welcome
+    visitorNote: The club is open to runners of all levels.
+    source: https://absolutego.my/community-clubs/rabu-tanpa-had-laju
+    lastChecked: 2026-12-30
+    sessions:
+      - day: wednesday
+        time: "21:00"
+        tracks: [arena-sukan-kuala-lumpur]
+        workout: Speed session

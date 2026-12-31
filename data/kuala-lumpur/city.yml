@@ -1,0 +1,17 @@
+name: Kuala Lumpur
+region: Asia
+timezone: Asia/Kuala_Lumpur
+center: { lat: 3.14, lon: 101.69 }
+radiusKm: 17
+zoom: 11
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: klcc, name: KLCC, lat: 3.1579, lon: 101.7119 }
+  - { id: bukit-bintang, name: Bukit Bintang, lat: 3.1466, lon: 101.711 }
+  - { id: kl-sentral, name: KL Sentral, lat: 3.134, lon: 101.6864 }
+  - { id: bangsar, name: Bangsar, lat: 3.1296, lon: 101.679 }
+  - { id: mont-kiara, name: Mont Kiara, lat: 3.1711, lon: 101.651 }
+  - { id: setapak, name: Setapak, lat: 3.2, lon: 101.72 }
+  - { id: bukit-jalil, name: Bukit Jalil, lat: 3.058, lon: 101.691 }
+  - { id: petaling-jaya, name: Petaling Jaya, lat: 3.1073, lon: 101.6067 }
+  - { id: bandar-sunway, name: Bandar Sunway, lat: 3.0733, lon: 101.6072 }

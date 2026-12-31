@@ -1,0 +1,18 @@
+name: Taipei
+region: Asia
+timezone: Asia/Taipei
+center: { lat: 25.06, lon: 121.54 }
+radiusKm: 13
+zoom: 12
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: taipei-main-station, name: Taipei Main Station, lat: 25.0478, lon: 121.517 }
+  - { id: ximending, name: Ximending, lat: 25.0421, lon: 121.5081 }
+  - { id: xinyi, name: Xinyi, lat: 25.033, lon: 121.5654 }
+  - { id: daan, name: Da’an, lat: 25.0263, lon: 121.5435 }
+  - { id: zhongshan, name: Zhongshan, lat: 25.0527, lon: 121.5204 }
+  - { id: songshan, name: Songshan, lat: 25.05, lon: 121.5776 }
+  - { id: gongguan, name: Gongguan, lat: 25.0148, lon: 121.5343 }
+  - { id: shilin, name: Shilin, lat: 25.0934, lon: 121.5262 }
+  - { id: tianmu, name: Tianmu, lat: 25.118, lon: 121.53 }
+  - { id: taipei-songshan-airport, name: Taipei Songshan Airport, lat: 25.0631, lon: 121.552 }

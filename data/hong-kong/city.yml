@@ -1,0 +1,18 @@
+name: Hong Kong
+region: Asia
+timezone: Asia/Hong_Kong
+center: { lat: 22.32, lon: 114.17 }
+radiusKm: 17
+zoom: 11
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: central, name: Central, lat: 22.2819, lon: 114.158 }
+  - { id: wan-chai, name: Wan Chai, lat: 22.2776, lon: 114.173 }
+  - { id: causeway-bay, name: Causeway Bay, lat: 22.2803, lon: 114.185 }
+  - { id: sheung-wan, name: Sheung Wan, lat: 22.2866, lon: 114.15 }
+  - { id: tsim-sha-tsui, name: Tsim Sha Tsui, lat: 22.2976, lon: 114.1722 }
+  - { id: mong-kok, name: Mong Kok, lat: 22.3193, lon: 114.1694 }
+  - { id: kowloon-tong, name: Kowloon Tong, lat: 22.337, lon: 114.176 }
+  - { id: quarry-bay, name: Quarry Bay, lat: 22.288, lon: 114.2095 }
+  - { id: sha-tin, name: Sha Tin, lat: 22.3817, lon: 114.188 }
+  - { id: aberdeen, name: Aberdeen, lat: 22.248, lon: 114.155 }

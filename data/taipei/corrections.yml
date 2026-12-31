@@ -1,0 +1,5 @@
+# Corrections to tracks.json. The key is the track id. These values replace the imported values.
+corrections:
+  osm-relation-4547786:
+    name: NTNU Gongguan Campus (師大分部操場)
+    school: true

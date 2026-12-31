@@ -1,0 +1,11 @@
+# Tracks in YMCAs, private clubs and other facilities. See docs/DATA-GUIDE.md before you edit this file.
+facilities:
+  - id: yuanshen-stadium
+    name: Yuanshen Stadium (源深体育场)
+    lat: 31.23336
+    lon: 121.53192
+    size: unknown
+    setting: outdoor
+    access: unknown
+    address: 892 Taolin Road, Pudong, Shanghai
+    source: https://www.openstreetmap.org/way/47322967
