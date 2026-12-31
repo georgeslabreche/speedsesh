@@ -1,21 +1,15 @@
-# Tracks that the clubs use. See docs/DATA-GUIDE.md before you edit this file.
-facilities:
-  - id: university-of-birmingham
+# Corrections to tracks.json. The key is the track id. These values replace the imported values.
+corrections:
+  osm-relation-9370925:
     name: University of Birmingham Athletics Track
-    lat: 52.45582
-    lon: -1.92427
     size: full
     setting: outdoor
-    access: unknown
     address: "Edgbaston Park Road, Birmingham B15 2RA"
     source: https://bratclub.co.uk/training-with-the-brat-club/athletics-with-brat/
-  - id: alexander-stadium
+  osm-relation-2366034:
     name: Alexander Stadium
-    lat: 52.53119
-    lon: -1.90517
     size: full
     setting: outdoor
-    access: unknown
     accessNote: There is a warm-up track next to the main track.
     address: "Walsall Road, Birmingham B42 2LR"
     source: https://rocup.com/products/run-club-birmingham-track-sessions

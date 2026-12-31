@@ -1,0 +1,21 @@
+# Corrections to tracks.json. The key is the track id. These values replace the imported values.
+corrections:
+  osm-relation-2553020:
+    name: "Central Tech Stadium"
+    size: full
+    setting: outdoor
+    address: "725 Bathurst Street, Toronto"
+    source: "https://www.openstreetmap.org/relation/2553020"
+  osm-relation-3173952:
+    name: "Varsity Stadium"
+    size: full
+    setting: outdoor
+    accessNote: "The stadium belongs to the University of Toronto."
+    address: "299 Bloor Street West, Toronto"
+    source: "https://www.openstreetmap.org/relation/3173952"
+  osm-way-931804341:
+    name: "Monarch Park Stadium"
+    setting: outdoor
+    accessNote: "A dome covers the stadium in winter."
+    address: "1 Parkmount Road, Toronto"
+    source: "https://www.openstreetmap.org/way/931804341"

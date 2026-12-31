@@ -1,38 +1,5 @@
 # Tracks that the clubs use. See docs/DATA-GUIDE.md before you edit this file.
 facilities:
-  - id: "george-knott-athletics-track"
-    name: "George Knott Athletics Track"
-    lat: -37.78454
-    lon: 145.0019
-    size: "full"
-    setting: "outdoor"
-    access: "unknown"
-    source: "https://www.lovetherun.com.au/training-info"
-    address: "George Knott Reserve, Heidelberg Road, Clifton Hill"
-    accessNote: "Ask the club or the operator about access outside club sessions."
-
-  - id: "doncaster-athletics-track"
-    name: "Doncaster Athletics Track"
-    lat: -37.77931
-    lon: 145.14807
-    size: "unknown"
-    setting: "outdoor"
-    access: "unknown"
-    source: "https://madrabbitcrew.org.au"
-    address: "Muriel Green Drive, Doncaster East"
-    accessNote: "Ask the club or the operator about access outside club sessions."
-
-  - id: "sandringham-athletics-track"
-    name: "Sandringham Athletics Track"
-    lat: -37.93922
-    lon: 145.01676
-    size: "unknown"
-    setting: "outdoor"
-    access: "unknown"
-    source: "https://www.therunnershub.com.au/run-groups"
-    address: "Thomas Street, Hampton"
-    accessNote: "Ask the club or the operator about access outside club sessions."
-
   - id: "mentone-athletics-track"
     name: "Mentone Athletics Track"
     lat: -37.98473
@@ -44,13 +11,3 @@ facilities:
     address: "Dolamore Reserve, Parkdale"
     accessNote: "Ask the club or the operator about access outside club sessions."
 
-  - id: "central-reserve-athletics-track"
-    name: "Central Reserve Athletics Track"
-    lat: -37.89222
-    lon: 145.16025
-    size: "unknown"
-    setting: "outdoor"
-    access: "unknown"
-    source: "https://runningintheburbs.org.au/training-information/"
-    address: "Central Reserve, Springvale Road, Glen Waverley"
-    accessNote: "Ask the club or the operator about access outside club sessions."

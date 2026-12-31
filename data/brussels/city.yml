@@ -4,7 +4,6 @@ timezone: Europe/Brussels
 center: { lat: 50.8467, lon: 4.3525 }
 radiusKm: 12
 zoom: 12
-partial: true
 # Start points for a visitor who does not share a location. Coordinates are approximate.
 areas:
   - { id: center, name: City center (Grand-Place), lat: 50.8467, lon: 4.3525 }

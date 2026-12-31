@@ -1,1 +1,347 @@
-{"tracks": []}
+{
+ "tracks": [
+  {
+   "id": "osm-relation-10240890",
+   "name": "Titan Stadium",
+   "lat": 40.37886,
+   "lon": -79.8698,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/10240890"
+  },
+  {
+   "id": "osm-relation-10240891",
+   "name": "Unnamed track",
+   "lat": 40.37843,
+   "lon": -79.87243,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/10240891"
+  },
+  {
+   "id": "osm-relation-10810332",
+   "name": "Unnamed track",
+   "lat": 40.52522,
+   "lon": -79.99967,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/10810332",
+   "lanes": 6
+  },
+  {
+   "id": "osm-relation-10813575",
+   "name": "Mount Lebanon Stadium",
+   "lat": 40.37512,
+   "lon": -80.05294,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/10813575",
+   "lanes": 6
+  },
+  {
+   "id": "osm-relation-11074846",
+   "name": "Schenley Oval Track",
+   "lat": 40.43245,
+   "lon": -79.94341,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/11074846",
+   "surface": "rubber",
+   "lanes": 8
+  },
+  {
+   "id": "osm-relation-11187567",
+   "name": "Brentwood Park",
+   "lat": 40.37488,
+   "lon": -79.97225,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/11187567",
+   "lit": true
+  },
+  {
+   "id": "osm-relation-11197781",
+   "name": "Track near Carlynton High School",
+   "lat": 40.42509,
+   "lon": -80.09837,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/11197781",
+   "school": true
+  },
+  {
+   "id": "osm-relation-11940538",
+   "name": "Gesling Stadium",
+   "lat": 40.44319,
+   "lon": -79.94024,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/11940538",
+   "surface": "tartan",
+   "lanes": 8
+  },
+  {
+   "id": "osm-relation-12086194",
+   "name": "University Prep Running Track",
+   "lat": 40.44997,
+   "lon": -79.95943,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/12086194",
+   "school": true,
+   "surface": "fine_gravel",
+   "lit": false
+  },
+  {
+   "id": "osm-relation-12567042",
+   "name": "Track near Curry Gymnasium",
+   "lat": 40.52233,
+   "lon": -79.88826,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/12567042",
+   "lanes": 8
+  },
+  {
+   "id": "osm-relation-15744921",
+   "name": "Martorelli Stadium",
+   "lat": 40.51132,
+   "lon": -80.02874,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/15744921",
+   "lanes": 6
+  },
+  {
+   "id": "osm-relation-17331070",
+   "name": "George K. Cupples Stadium",
+   "lat": 40.4281,
+   "lon": -79.99081,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/17331070",
+   "lanes": 4
+  },
+  {
+   "id": "osm-relation-17782913",
+   "name": "William V. Campbell Athletic Field",
+   "lat": 40.39253,
+   "lon": -79.90493,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/17782913"
+  },
+  {
+   "id": "osm-relation-17875197",
+   "name": "Woodland Hills High School",
+   "lat": 40.43663,
+   "lon": -79.85785,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/17875197",
+   "school": true
+  },
+  {
+   "id": "osm-relation-18185146",
+   "name": "Unnamed track",
+   "lat": 40.53975,
+   "lon": -79.98074,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/18185146"
+  },
+  {
+   "id": "osm-relation-3419204",
+   "name": "Western Pennsylvania School for the Deaf",
+   "lat": 40.43317,
+   "lon": -79.8808,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/3419204",
+   "school": true
+  },
+  {
+   "id": "osm-relation-3928461",
+   "name": "Chartiers Valley Elementary School",
+   "lat": 40.39783,
+   "lon": -80.07834,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/3928461",
+   "school": true
+  },
+  {
+   "id": "osm-relation-5294198",
+   "name": "Unnamed track",
+   "lat": 40.3886,
+   "lon": -80.03222,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/5294198"
+  },
+  {
+   "id": "osm-relation-5296827",
+   "name": "Track near Baldwin High School",
+   "lat": 40.35579,
+   "lon": -79.97531,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/5296827",
+   "school": true
+  },
+  {
+   "id": "osm-relation-5317821",
+   "name": "Unnamed track",
+   "lat": 40.38364,
+   "lon": -80.06243,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/5317821"
+  },
+  {
+   "id": "osm-relation-8530045",
+   "name": "Duquesne University",
+   "lat": 40.43665,
+   "lon": -79.98782,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/8530045",
+   "school": true,
+   "lanes": 3
+  },
+  {
+   "id": "osm-relation-8531094",
+   "name": "Unnamed track",
+   "lat": 40.46375,
+   "lon": -80.02639,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/8531094",
+   "lanes": 6
+  },
+  {
+   "id": "osm-way-1173056849",
+   "name": "Track near Trinity Christian School",
+   "lat": 40.42771,
+   "lon": -79.85532,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1173056849",
+   "school": true,
+   "surface": "gravel"
+  },
+  {
+   "id": "osm-way-1176485111",
+   "name": "Millennium Park",
+   "lat": 40.34826,
+   "lon": -80.02024,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1176485111",
+   "surface": "fine_gravel"
+  },
+  {
+   "id": "osm-way-1176485112",
+   "name": "Millennium Park",
+   "lat": 40.34885,
+   "lon": -80.01922,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1176485112",
+   "surface": "fine_gravel"
+  },
+  {
+   "id": "osm-way-1535276696",
+   "name": "Track near Shaler Area High School",
+   "lat": 40.514,
+   "lon": -79.9747,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1535276696",
+   "school": true
+  },
+  {
+   "id": "osm-way-255349163",
+   "name": "Koenig Field",
+   "lat": 40.43255,
+   "lon": -79.88812,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/255349163",
+   "surface": "gravel",
+   "lit": false
+  },
+  {
+   "id": "osm-way-527678918",
+   "name": "Unnamed track",
+   "lat": 40.35184,
+   "lon": -79.99939,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "public",
+   "source": "https://www.openstreetmap.org/way/527678918",
+   "surface": "fine_gravel"
+  },
+  {
+   "id": "osm-way-562260302",
+   "name": "Whitehall Elementary School",
+   "lat": 40.35373,
+   "lon": -79.9938,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/562260302",
+   "school": true
+  },
+  {
+   "id": "osm-way-800192286",
+   "name": "Alton Park",
+   "lat": 40.41474,
+   "lon": -80.0218,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/800192286",
+   "surface": "fine_gravel"
+  },
+  {
+   "id": "osm-way-825239759",
+   "name": "Pittsburgh Classical Academy",
+   "lat": 40.45018,
+   "lon": -80.04941,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/825239759",
+   "school": true,
+   "surface": "gravel"
+  }
+ ]
+}

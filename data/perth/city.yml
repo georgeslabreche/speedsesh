@@ -4,7 +4,6 @@ timezone: Australia/Perth
 center: { lat: -31.9523, lon: 115.8613 }
 radiusKm: 15
 zoom: 12
-partial: true
 # Start points for a visitor who does not share a location. Coordinates are approximate.
 areas:
   - { id: center, name: "City center (CBD)", lat: -31.9523, lon: 115.8613 }

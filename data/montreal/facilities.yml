@@ -10,12 +10,3 @@ facilities:
     address: "1000 avenue Émile-Journault, Montréal"
     source: "https://www.borealclub.net/fr/calendrier/"
 
-  - id: dalbe-viau
-    name: "Piste Dalbé-Viau"
-    lat: 45.44505
-    lon: -73.67872
-    size: unknown
-    setting: outdoor
-    access: unknown
-    address: "740 rue Esther-Blondin, Lachine"
-    source: "https://www.openstreetmap.org/way/499060505"

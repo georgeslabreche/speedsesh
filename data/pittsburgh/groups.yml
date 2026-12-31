@@ -13,7 +13,7 @@ groups:
     sessions:
       - day: monday
         time: "18:30"
-        tracks: [schenley-oval]
+        tracks: [osm-relation-11074846]
         workout: "Coached track workout"
         season: { from: "03-01", to: "12-21" }
         note: "The dates are approximate. In the winter months, Monday road runs of 3 and 5 miles replace the track workout. Check the club calendar before you go."
@@ -29,7 +29,7 @@ groups:
     sessions:
       - day: tuesday
         time: "18:30"
-        tracks: [schenley-oval]
+        tracks: [osm-relation-11074846]
         workout: "Workouts and easy runs in groups"
         note: "The informal warm-up is from 6:00 to 6:30 PM. At 6:30 PM the group meets at the oval restrooms."
 
@@ -44,6 +44,6 @@ groups:
     sessions:
       - day: wednesday
         time: "18:30"
-        tracks: [schenley-oval]
+        tracks: [osm-relation-11074846]
         workout: "Interval speed workout"
         note: "Meet at the 100 m start area of the track."

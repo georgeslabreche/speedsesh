@@ -14,7 +14,7 @@ groups:
     source: https://www.kuristo.net/en/entrainements
     lastChecked: 2026-12-30
     sessions:
-      - { day: thursday, time: "18:30", tracks: [stade-fallon], workout: Interval training, note: Meet at the gate of the track. }
+      - { day: thursday, time: "18:30", tracks: [osm-relation-9060810], workout: Interval training, note: Meet at the gate of the track. }
 
   - id: enjambee
     name: L'Enjambée
@@ -28,7 +28,7 @@ groups:
     source: https://enjambee.be/
     lastChecked: 2026-12-30
     sessions:
-      - { day: thursday, time: "18:15", tracks: [stade-fallon], workout: Track session with a coach }
+      - { day: thursday, time: "18:15", tracks: [osm-relation-9060810], workout: Track session with a coach }
 
   - id: brussels-gay-sports
     name: Brussels Gay Sports (triathlon group)
@@ -42,4 +42,4 @@ groups:
     source: https://www.bgs.org/en/activities/triathlon/
     lastChecked: 2026-12-30
     sessions:
-      - { day: tuesday, time: "19:30", tracks: [terdelt], workout: Speed session with a coach, note: The session ends at 9 PM. }
+      - { day: tuesday, time: "19:30", tracks: [osm-relation-5595083], workout: Speed session with a coach, note: The session ends at 9 PM. }

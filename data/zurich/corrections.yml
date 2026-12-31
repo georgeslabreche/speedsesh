@@ -1,0 +1,8 @@
+# Corrections to tracks.json. The key is the track id. These values replace the imported values.
+corrections:
+  osm-relation-1656672:
+    name: Sportanlage Sihlhölzli
+    size: full
+    setting: outdoor
+    address: "Sportanlage Sihlhölzli, Zürich"
+    source: https://irczrh.com/training

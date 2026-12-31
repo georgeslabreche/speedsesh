@@ -1,20 +1,13 @@
-# Tracks that the clubs use. See docs/DATA-GUIDE.md before you edit this file.
-facilities:
-  - id: stade-fallon
+# Corrections to tracks.json. The key is the track id. These values replace the imported values.
+corrections:
+  osm-relation-9060810:
     name: Stade Fallon
-    lat: 50.84246
-    lon: 4.44517
     size: full
     setting: outdoor
-    access: unknown
     address: "Chemin du Struykbeken 1, 1200 Woluwe-Saint-Lambert"
     source: https://www.kuristo.net/en/entrainements
-  - id: terdelt
+  osm-relation-5595083:
     name: Terdelt athletics track
-    lat: 50.86705
-    lon: 4.39208
-    size: unknown
     setting: outdoor
-    access: unknown
     address: "Place Terdelt 1, 1030 Schaerbeek"
     source: https://www.bgs.org/en/activities/triathlon/

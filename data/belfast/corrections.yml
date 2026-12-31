@@ -1,12 +1,9 @@
-# Tracks that the clubs use. See docs/DATA-GUIDE.md before you edit this file.
-facilities:
-  - id: mary-peters-track
+# Corrections to tracks.json. The key is the track id. These values replace the imported values.
+corrections:
+  osm-way-466760855:
     name: Mary Peters Track
-    lat: 54.54874
-    lon: -5.96721
     size: full
     setting: outdoor
-    access: unknown
     length: 400 m
     surface: Synthetic
     lanes: 6

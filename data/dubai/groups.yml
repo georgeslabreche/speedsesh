@@ -33,6 +33,6 @@ groups:
     sessions:
       - day: tuesday
         time: "05:59"
-        tracks: [dubai-sports-city-sports-park]
+        tracks: [osm-relation-9195851]
         workout: "Speed, threshold and VO2 max intervals"
         note: "The session is one hour. The club publishes the workout each week on its blog."

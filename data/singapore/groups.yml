@@ -13,12 +13,12 @@ groups:
     sessions:
       - day: tuesday
         time: "19:00"
-        tracks: [bukit-gombak-stadium]
+        tracks: [osm-relation-1685638]
         workout: "Intervals"
         note: "The warm-up starts at 6:30 PM."
       - day: thursday
         time: "19:00"
-        tracks: [bukit-gombak-stadium]
+        tracks: [osm-relation-1685638]
         workout: "Tempo run"
         note: "The warm-up starts at 6:30 PM."
 
@@ -34,6 +34,6 @@ groups:
     sessions:
       - day: tuesday
         time: "19:00"
-        tracks: [bedok-stadium]
+        tracks: [osm-relation-9403692]
         workout: "Tempo and threshold session of the Track Squad"
         note: "The session ends at 8:30 PM. The website also lists a Thursday session at the MOE Evans Road stadium."

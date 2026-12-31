@@ -17,12 +17,12 @@ groups:
         workout: "Coached group training"
       - day: tuesday
         time: "19:30"
-        tracks: [pista-benito-juarez, plan-sexenal]
+        tracks: [pista-benito-juarez, osm-relation-21253750]
         workout: "Coached group training"
         note: "The club has a group at each of the two tracks. Ask which one to go to."
       - day: thursday
         time: "19:30"
-        tracks: [pista-benito-juarez, plan-sexenal]
+        tracks: [pista-benito-juarez, osm-relation-21253750]
         workout: "Coached group training"
         note: "The club has a group at each of the two tracks. Ask which one to go to."
 

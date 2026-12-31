@@ -15,7 +15,7 @@ groups:
     sessions:
       - day: tuesday
         time: "19:10"
-        tracks: [longford-park]
+        tracks: [osm-relation-12824011]
         workout: Track session
         starts: "2027-01-05"
 
@@ -34,11 +34,11 @@ groups:
     sessions:
       - day: friday
         time: "18:30"
-        tracks: [longford-park]
+        tracks: [osm-relation-12824011]
         workout: Coached intervals for all abilities
       - day: tuesday
         time: "18:30"
-        tracks: [longford-park]
+        tracks: [osm-relation-12824011]
         workout: Coached session
         season: { from: "10-01", to: "03-31" }
         note: Drills start at 6:20 PM. The group is at Turn Moss from April to September. The dates of the change can move.
@@ -58,7 +58,7 @@ groups:
     sessions:
       - day: tuesday
         time: "18:45"
-        tracks: [manchester-regional-arena]
+        tracks: [osm-relation-1833789]
         workout: Intervals, drills and core
         starts: "2027-01-05"
         note: Arrive at 6:30 PM. The session can move to Longford Park when Manchester City play at home.
@@ -75,5 +75,5 @@ groups:
     source: https://www.traffordac.co.uk/php/index.php?script=faq&menu_id=50
     lastChecked: 2026-12-30
     sessions:
-      - { day: monday, time: "19:00", tracks: [longford-park], workout: Senior middle and long distance, note: The page has no date. Confirm the time with the club. }
-      - { day: thursday, time: "19:00", tracks: [longford-park], workout: Senior middle and long distance, note: The page has no date. Confirm the time with the club. }
+      - { day: monday, time: "19:00", tracks: [osm-relation-12824011], workout: Senior middle and long distance, note: The page has no date. Confirm the time with the club. }
+      - { day: thursday, time: "19:00", tracks: [osm-relation-12824011], workout: Senior middle and long distance, note: The page has no date. Confirm the time with the club. }

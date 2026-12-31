@@ -1,0 +1,14 @@
+# Corrections to tracks.json. The key is the track id. These values replace the imported values.
+corrections:
+  osm-relation-9446397:
+    name: ’t Rooi
+    size: full
+    setting: outdoor
+    address: "Berchemstadionstraat 73, 2600 Berchem"
+    source: https://www.beerschot-atletiek.be/info/loc2/
+  osm-relation-10405639:
+    name: Ruggeveld (Park Groot Schijn)
+    size: full
+    setting: outdoor
+    address: "Ruggeveldlaan 480, 2100 Deurne"
+    source: https://antwerpathletics.be/club/

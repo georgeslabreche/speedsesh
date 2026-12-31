@@ -14,7 +14,7 @@ groups:
     sessions:
       - day: tuesday
         time: "16:40"
-        tracks: [sundby-idraetspark]
+        tracks: [osm-relation-3930926]
         workout: Track Tuesday, intervals
         note: Newcomers meet at 4:30 PM.
 
@@ -30,7 +30,7 @@ groups:
     sessions:
       - day: tuesday
         time: "17:30"
-        tracks: [tarnby-stadion]
+        tracks: [osm-relation-3930927]
         workout: Middle and long distance, intervals of 600 m to 1,200 m
         season: { from: "04-01", to: "09-30" }
         note: The group is on the track in the summer half of the year. The dates are approximate. In winter it starts at the stadium and does its intervals on roads. The session ends at 7 PM.
@@ -48,6 +48,6 @@ groups:
     sessions:
       - day: thursday
         time: "18:00"
-        tracks: [sundby-idraetspark]
+        tracks: [osm-relation-3930926]
         workout: Technique, strength and intervals
         note: The session ends at 7:30 PM. It is mostly at this track, so confirm the place with the club. The entrance to the track is on Englandsvej.

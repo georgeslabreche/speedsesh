@@ -4,7 +4,6 @@ timezone: America/Chicago
 center: { lat: 36.1627, lon: -86.7816 }
 radiusKm: 14
 zoom: 12
-partial: true
 # Start points for a visitor who does not share a location. Coordinates are approximate.
 areas:
   - { id: downtown, name: "Downtown", lat: 36.1627, lon: -86.778 }

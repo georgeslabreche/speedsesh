@@ -4,7 +4,6 @@ timezone: America/New_York
 center: { lat: 40.4406, lon: -79.9759 }
 radiusKm: 12
 zoom: 12
-partial: true
 # Start points for a visitor who does not share a location. Coordinates are approximate.
 areas:
   - { id: downtown, name: "Downtown", lat: 40.4417, lon: -79.999 }

@@ -1,0 +1,8 @@
+# Corrections to tracks.json. The key is the track id. These values replace the imported values.
+corrections:
+  osm-relation-21253750:
+    name: "Deportivo Plan Sexenal"
+    size: full
+    setting: outdoor
+    address: "Mar del Coral, Nextitla, Mexico City"
+    source: "https://www.openstreetmap.org/relation/21253750"

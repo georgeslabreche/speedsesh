@@ -11,12 +11,3 @@ facilities:
     address: "Next to the Alcaldía Benito Juárez offices, Mexico City"
     source: "https://runtipsmx.com/"
 
-  - id: plan-sexenal
-    name: "Deportivo Plan Sexenal"
-    lat: 19.45599
-    lon: -99.17183
-    size: full
-    setting: outdoor
-    access: unknown
-    address: "Mar del Coral, Nextitla, Mexico City"
-    source: "https://www.openstreetmap.org/relation/21253750"
