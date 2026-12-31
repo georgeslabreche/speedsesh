@@ -4,7 +4,7 @@ export type Point = [number, number];
 export type Pose = Record<(typeof JOINTS)[number], Point>;
 
 /** Small shapes around a figure. */
-export type Effect = 'tear' | 'breath' | 'vomit';
+export type Effect = 'tear' | 'vomit';
 type Finale = { pose: (t: number) => Pose; effect?: Effect };
 
 const each = (pose: Pose, change: (p: Point) => Point) => Object.fromEntries(JOINTS.map((j) => [j, change(pose[j])])) as Pose;
@@ -171,7 +171,6 @@ export const FINALES = {
 
   // The runners behind them recover, or react to the others.
   gasp: {
-    effect: 'breath',
     pose: (t) => {
       const heave = Math.sin(t * 7) * 1.5;
       return {
@@ -200,7 +199,6 @@ export const FINALES = {
     },
   },
   flatOnBack: {
-    effect: 'breath',
     pose: (t) => {
       const breath = Math.sin(t * 6) * 1.2;
       return {
@@ -211,7 +209,6 @@ export const FINALES = {
     },
   },
   handsOnHips: {
-    effect: 'breath',
     pose: (t) => {
       const heave = Math.sin(t * 6) * 0.9;
       return { ...STAND, head: [0, -29.5 + heave], neck: [0, -25 + heave / 2], elbowA: [-7, -18], handA: [-1.5, -14], elbowB: [7, -18], handB: [1.5, -14] };
@@ -224,7 +221,6 @@ export const FINALES = {
     },
   },
   sit: {
-    effect: 'breath',
     pose: (t) => {
       const heave = Math.sin(t * 6) * 0.9;
       return { ...SIT, head: [-6, -16.5 + heave], neck: [-5, -12.5 + heave / 2] };
