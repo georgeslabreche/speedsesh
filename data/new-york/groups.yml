@@ -168,3 +168,42 @@ groups:
     lastChecked: 2026-12-30
     sessions:
       - { day: monday, time: "19:00", tracks: [osm-relation-4102021], workout: Group speed workout }
+
+  - id: team-wepa
+    name: Team WEPA
+    website: https://teamwepanyc.wixsite.com/teamwepa
+    social: { instagram: https://www.instagram.com/team_wepa_nyc/, facebook: https://www.facebook.com/TEAMWEPANYC }
+    logo: { file: team-wepa.png, source: "https://teamwepanyc.wixsite.com/teamwepa/training", background: "#1b1b1f" }
+    visitors: welcome
+    visitorNote: The club website says "Just pull up". Las Weponas, the women's group of the club, comes to the same session.
+    source: https://teamwepanyc.wixsite.com/teamwepa/training
+    lastChecked: 2026-12-31
+    sessions:
+      - day: tuesday
+        time: "19:00"
+        tracks: [osm-relation-1635623]
+        workout: Drills and a track workout
+        note: The warm-up mile starts at 6:50 PM. The club posts the details each week on Instagram.
+
+  - id: forest-park-runners
+    name: Forest Park Runners
+    website: https://forestparkrunners.org/
+    social: { instagram: https://www.instagram.com/forestparkrunners/, strava: https://www.strava.com/clubs/1196442 }
+    logo: { file: forest-park-runners.png, source: "https://www.instagram.com/forestparkrunners/" }
+    visitors: unknown
+    visitorNote: The club trains together across all paces.
+    source: https://forestparkrunners.org/cs/forestparkrunners/site.weekly_event
+    lastChecked: 2026-12-31
+    sessions:
+      - day: tuesday
+        time: "06:30"
+        tracks: [osm-relation-16694022]
+        workout: One-hour coached speed workout
+        season: { from: "04-01", to: "09-30" }
+        note: The club schedule lists April to September. Ask the club about winter sessions.
+      - day: wednesday
+        time: "19:00"
+        tracks: [osm-relation-16694022]
+        workout: One-hour coached speed workout of about 4 miles
+        season: { from: "04-01", to: "09-30" }
+        note: The club schedule lists April to September. Ask the club about winter sessions.
