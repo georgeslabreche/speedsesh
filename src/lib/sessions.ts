@@ -42,6 +42,23 @@ export function occurrences(groups: Group[], from: string, to: string, now?: Mom
     .sort((a, b) => (a.date + a.session.time).localeCompare(b.date + b.session.time));
 }
 
+/** Days from today to the same day next week. A session that is over today is then in the list again. */
+export const WEEK = 7;
+
+/** The next session of each club that has no session between two dates, in time order. */
+export function laterSessions(groups: Group[], from: string, to: string, now?: Moment): Occurrence[] {
+  return groups
+    .filter((group) => !occurrences([group], from, to, now).length)
+    .flatMap((group) => {
+      for (let n = 1; n <= 366; n += 31) {
+        const [next] = occurrences([group], addDays(to, n), addDays(to, n + 30), now);
+        if (next) return [next];
+      }
+      return [];
+    })
+    .sort((a, b) => (a.date + a.session.time).localeCompare(b.date + b.session.time));
+}
+
 export function formatTime(time: string, use24Hours = false): string {
   if (use24Hours) return time;
   const [h, m] = time.split(':').map(Number);
