@@ -76,6 +76,7 @@ groups:
   - id: central-park-track-club
     name: Central Park Track Club
     website: https://centralparktc.org/
+    logo: { file: central-park-track-club.png, source: "https://centralparktc.org/" }
     visitors: unknown
     source: https://centralparktc.org/
     lastChecked: 2026-12-30
@@ -123,6 +124,7 @@ groups:
     name: Lone Wolf Track Club
     website: https://www.instagram.com/lonewolftc/
     social: { instagram: https://www.instagram.com/lonewolftc/ }
+    logo: { file: lone-wolf-track-club.png, source: "https://www.instagram.com/lonewolftc/" }
     visitors: welcome
     visitorNote: Competitive club. Listings say that runners who are not members can try a workout.
     source: https://www.runclubs.nyc/lonewolftc/tuesday-630pm-run
