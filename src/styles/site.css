@@ -50,6 +50,10 @@ main.home { max-width: 70rem; }
 .figure .tear { fill: #bfe9ff; stroke: #18211e; stroke-width: 0.5; }
 .hero h1 { font-size: clamp(2.25rem, 6vw, 3.75rem); }
 .hero p { font-size: 1.15rem; max-width: 30rem; }
+.search { font-size: 1.1rem; max-width: 30rem; scroll-margin-top: 0.75rem; }
+/* Keeps the search field in the same place when the list becomes short. */
+#results { display: grid; gap: inherit; align-content: start; }
+#results.searching { min-height: 100vh; }
 .region { display: grid; gap: 0.75rem; margin-top: 0.5rem; }
 .cities { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr)); gap: 0.6rem; }
 .city { display: flex; justify-content: center; flex-wrap: wrap; flex-direction: column; gap: 0.15rem; padding: 0.8rem 1rem; height: 100%; background: var(--card); border: 2px solid var(--track); border-radius: 0.5rem; text-decoration: none; color: var(--ink); }

@@ -5,6 +5,6 @@ export const REQUESTS = { city: 'Request a city', correction: 'Correct a track, 
 export type Request = keyof typeof REQUESTS;
 
 /** Link to the contact form with some fields filled in. */
-export function contactLink(base: string, request: Request, fields: { city?: string; name?: string; id?: string } = {}): string {
+export function contactLink(base: string, request: Request, fields: { city?: string; name?: string; id?: string; new_city?: string } = {}): string {
   return `${base}/contact/?${new URLSearchParams({ request, ...fields })}`;
 }
