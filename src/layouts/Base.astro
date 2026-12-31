@@ -8,7 +8,8 @@ import { contactLink } from '../lib/contact';
 interface Props { title: string; description: string; wide?: boolean; home?: boolean; card?: string }
 const { title, description, wide, home, card = 'home' } = Astro.props;
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
-const image = new URL(`${base}/og/${card}.png`, Astro.site);
+// Social networks keep an image for a long time. A new address for each day of publication makes them get the new one.
+const image = new URL(`${base}/og/${card}.png?v=${new Date().toISOString().slice(0, 10)}`, Astro.site);
 const address = new URL(Astro.url.pathname, Astro.site);
 ---
 <!doctype html>

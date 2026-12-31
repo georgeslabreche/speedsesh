@@ -3,12 +3,14 @@ import type { APIRoute } from 'astro';
 import { cardSvg } from '../../lib/card';
 import { loadCities } from '../../lib/cities';
 
-const count = (n: number, word: string) => `${n} ${word}${n === 1 ? '' : 's'}`;
+const count = (n: number, word: string) => `${n.toLocaleString('en-US')} ${word}${n === 1 ? '' : 's'}`;
 
 export async function getStaticPaths() {
   const cities = await loadCities();
+  const clubs = cities.reduce((sum, { groups }) => sum + groups.length, 0);
+  const tracks = cities.reduce((sum, { tracks }) => sum + tracks.length, 0);
   return [
-    { params: { card: 'home' }, props: { title: ['Find a track', 'session in', 'a new city'], facts: `${cities.length} cities` } },
+    { params: { card: 'home' }, props: { title: ['Find a track', 'session in', 'a new city'], facts: [`${cities.length} cities`, count(clubs, 'club'), count(tracks, 'track')].join('  ·  ') } },
     ...cities.map(({ id, city, groups, tracks }) => ({
       params: { card: id },
       props: { title: ['Run on a', 'track in', ...lines(city.name)], facts: [groups.length && count(groups.length, 'club'), count(tracks.length, 'track')].filter(Boolean).join('  ·  ') },
