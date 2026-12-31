@@ -27,3 +27,55 @@ facilities:
     address: 10201 South Cottage Grove Avenue, Chicago
     website: https://www.chicagoparkdistrict.com/parks-facilities/gately-james-park
     source: https://www.chicagoparkdistrict.com/parks-facilities/gately-james-park
+
+  - id: lindblom-park
+    name: "Lindblom Park"
+    lat: 41.78575
+    lon: -87.6745
+    size: unknown
+    setting: outdoor
+    access: public
+    accessNote: Chicago Park District track. The city data does not give the length.
+    address: 6054 South Damen Avenue, Chicago
+    source: "https://data.cityofchicago.org/resource/eix4-gf83.json?$where=facility_n=%27TRACK%27"
+
+  - id: norwood-park
+    name: "Norwood Park"
+    lat: 41.98649
+    lon: -87.79218
+    size: unknown
+    setting: outdoor
+    access: public
+    accessNote: Chicago Park District track. The city data does not give the length.
+    source: "https://data.cityofchicago.org/resource/eix4-gf83.json?$where=facility_n=%27TRACK%27"
+
+  - id: wrightwood-park
+    name: "Wrightwood Park"
+    lat: 41.92823
+    lon: -87.66686
+    size: unknown
+    setting: outdoor
+    access: public
+    accessNote: Chicago Park District track. The city data does not give the length.
+    address: 2534 North Greenview Avenue, Chicago
+    source: "https://data.cityofchicago.org/resource/eix4-gf83.json?$where=facility_n=%27TRACK%27"
+
+  - id: park-no-534
+    name: "Park No. 534"
+    lat: 41.86378
+    lon: -87.71329
+    size: unknown
+    setting: outdoor
+    access: public
+    accessNote: Chicago Park District track. The city data does not give the length.
+    source: "https://data.cityofchicago.org/resource/eix4-gf83.json?$where=facility_n=%27TRACK%27"
+
+  - id: amundsen-park
+    name: "Amundsen Park"
+    lat: 41.91386
+    lon: -87.77829
+    size: unknown
+    setting: outdoor
+    access: public
+    accessNote: Chicago Park District track. The city data does not give the length.
+    source: "https://data.cityofchicago.org/resource/eix4-gf83.json?$where=facility_n=%27TRACK%27"

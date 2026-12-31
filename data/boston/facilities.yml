@@ -39,3 +39,45 @@ facilities:
     address: 91 Guest Street, Boston
     website: https://www.thetrackatnewbalance.com/
     source: https://www.thetrackatnewbalance.com/
+
+  - id: bu-track-tennis-center
+    school: true
+    name: Boston University Track and Tennis Center
+    lat: 42.35459
+    lon: -71.12348
+    size: full
+    setting: indoor
+    access: private
+    length: 200 m
+    lanes: 6
+    accessNote: You need a FitRec membership, or a day pass as the guest of a member. University teams have priority.
+    address: 100 Ashford Street, Boston
+    website: https://www.bu.edu/fitrec/what-we-offer/sports/track-tennis-center/
+    source: https://www.bu.edu/fitrec/what-we-offer/sports/track-tennis-center/
+
+  - id: harvard-gordon-indoor-track
+    school: true
+    name: Harvard Gordon Indoor Track
+    lat: 42.36787
+    lon: -71.12781
+    size: full
+    setting: indoor
+    access: private
+    length: 220 yards
+    accessNote: The recreation hours are for the Harvard community. Ask Harvard Recreation for the current hours.
+    address: 65 North Harvard Street, Boston
+    website: https://recreation.gocrimson.com/sports/2020/5/5/recreation-facilities-overview.aspx
+    source: https://recreation.gocrimson.com/sports/2020/5/5/recreation-facilities-overview.aspx
+
+  - id: east-boston-memorial-stadium
+    name: East Boston Memorial Stadium
+    lat: 42.37151
+    lon: -71.02925
+    size: full
+    setting: outdoor
+    access: unknown
+    length: 400 m
+    lanes: 6
+    accessNote: City stadium that school teams use. Ask Boston Parks and Recreation when runners can use the track.
+    address: East Boston Memorial Park, 143 Porter Street, Boston
+    source: https://huntressassociates.com/east-boston-stadium/

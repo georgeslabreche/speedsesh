@@ -1,0 +1,10 @@
+# Corrections to tracks.json. The key is the track id. These values replace the imported values.
+corrections:
+  osm-relation-3061931:
+    name: Marquette Park
+    access: public
+    source: "https://data.cityofchicago.org/resource/eix4-gf83.json?$where=facility_n=%27TRACK%27"
+  osm-relation-2085959:
+    name: Douglass Park
+    access: public
+    source: "https://data.cityofchicago.org/resource/eix4-gf83.json?$where=facility_n=%27TRACK%27"
