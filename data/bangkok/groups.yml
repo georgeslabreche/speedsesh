@@ -1,0 +1,50 @@
+# Track run groups. See docs/DATA-GUIDE.md before you edit this file.
+groups:
+  - id: seuxphen-running-team
+    name: Seuxphen Running Team (ทีมเสือเผ่น)
+    website: https://www.facebook.com/seuxphen/
+    social: { instagram: https://www.instagram.com/seuxphen/, facebook: https://www.facebook.com/seuxphen/ }
+    visitors: unknown
+    visitorNote: The groups run from 4:30 to 8:00 minutes per kilometer.
+    cost: Free
+    source: https://www.runclubbangkok.com/en/clubs/seuxphen-running-team
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "18:00"
+        tracks: [thephasadin-stadium]
+        workout: Track training in pace groups
+        note: The time comes from a run club directory. Holidays and the rainy season can change it. Check the latest post of the club.
+
+  - id: adidas-runners-bangkok
+    name: adidas Runners Bangkok
+    website: https://luma.com/ARBKK
+    social: { instagram: https://www.instagram.com/runnersbangkok/ }
+    logo: { file: adidas-runners-bangkok.png, source: "https://luma.com/ARBKK" }
+    visitors: welcome
+    visitorNote: Book a place on Luma. The number of places is limited.
+    cost: Free
+    source: https://luma.com/2x1hy2b0
+    lastChecked: 2026-12-30
+    sessions:
+      - day: wednesday
+        time: "18:00"
+        tracks: [osm-relation-16534400]
+        workout: Coached speed or threshold training
+        note: Check-in opens at 5:30 PM. There is a session in most weeks but not in all of them. Look for the date on Luma before you go.
+
+  - id: gluteus-maxbread
+    name: Gluteus Maxbread
+    website: https://www.instagram.com/gluteusmaxbread/
+    social: { instagram: https://www.instagram.com/gluteusmaxbread/ }
+    visitors: welcome
+    visitorNote: Beginners can join. Each runner does the workout at their own pace.
+    cost: Free
+    source: https://www.ava-fit.com/experience/078ebc91-8500-44b0-8424-05171b712cfb
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "06:30"
+        tracks: [osm-relation-16534400]
+        workout: Intervals, then coffee
+        note: The session is in the morning. One event in April 2026 started at 7 AM. Check the latest post of the club.

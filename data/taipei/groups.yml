@@ -1,0 +1,49 @@
+# Track run groups. See docs/DATA-GUIDE.md before you edit this file.
+groups:
+  - id: heyrunning-taipei
+    name: HeyRunning Taipei
+    website: https://www.heyrunning.org/
+    social: { facebook: https://www.facebook.com/HeyRunningTaipei, strava: https://www.strava.com/clubs/1036343 }
+    visitors: welcome
+    visitorNote: The group is open to runners of all levels and nationalities.
+    cost: Free
+    source: https://www.heyrunning.org/2025/11/where.html
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "19:25"
+        tracks: [osm-relation-7932250]
+        workout: Group track session
+        note: The club calls the place the Taipei Arena track. It announces each session on Facebook and Strava.
+
+  - id: mac-run-club
+    name: MAC RUN CLUB
+    website: https://www.heylo.com/event/556f0e29-a6f4-474c-a7e1-f07b0a06547e
+    visitors: unknown
+    visitorNote: The session has groups for beginner, intermediate and advanced runners. Register on Heylo.
+    source: https://www.heylo.com/event/556f0e29-a6f4-474c-a7e1-f07b0a06547e
+    lastChecked: 2026-12-30
+    sessions:
+      - day: wednesday
+        time: "20:00"
+        tracks: [osm-relation-4547786]
+        workout: MAC Fast Track, a coached workout with pace groups
+        note: The track can change. The schedule comes from an event page of February 2026. Confirm it with the club.
+
+  - id: blackwater-rc
+    name: Blackwater RC
+    website: https://www.blackwaterrc.com/
+    social: { instagram: https://www.instagram.com/blackwater.rc/, strava: https://www.strava.com/clubs/blackwater }
+    logo: { file: blackwater-rc.png, source: "https://www.strava.com/clubs/blackwater" }
+    visitors: welcome
+    visitorNote: Runners who visit Taipei can join each run that is open to the community.
+    cost: Most regular runs are free
+    source: https://www.blackwaterrc.com/events
+    lastChecked: 2026-12-30
+    sessions:
+      - day: wednesday
+        time: "19:45"
+        tracks: [osm-relation-7932250]
+        workout: Intervals
+        starts: "2027-01-20"
+        note: The calendar changes each month and does not have a track session each week. The next one in the calendar is January 20, 2027. Check the events page before you go.

@@ -1,0 +1,11 @@
+# Tracks in YMCAs, private clubs and other facilities. See docs/DATA-GUIDE.md before you edit this file.
+facilities:
+  - id: thephasadin-stadium
+    name: Thephasadin Stadium (สนามเทพหัสดิน)
+    lat: 13.74561
+    lon: 100.5276
+    size: unknown
+    setting: outdoor
+    access: unknown
+    address: National Stadium, Pathum Wan, Bangkok
+    source: https://www.openstreetmap.org/way/25701357

@@ -1,0 +1,17 @@
+name: Bangkok
+region: Asia
+timezone: Asia/Bangkok
+center: { lat: 13.75, lon: 100.54 }
+radiusKm: 18
+zoom: 11
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: siam, name: Siam, lat: 13.7456, lon: 100.534 }
+  - { id: silom, name: Silom, lat: 13.7287, lon: 100.5341 }
+  - { id: sathon, name: Sathon, lat: 13.7208, lon: 100.529 }
+  - { id: sukhumvit-and-asok, name: Sukhumvit and Asok, lat: 13.7373, lon: 100.5604 }
+  - { id: thong-lo, name: Thong Lo, lat: 13.7242, lon: 100.5785 }
+  - { id: ari, name: Ari, lat: 13.7797, lon: 100.5446 }
+  - { id: khao-san-and-old-town, name: Khao San and Old Town, lat: 13.7589, lon: 100.4974 }
+  - { id: riverside, name: Riverside, lat: 13.7222, lon: 100.5143 }
+  - { id: chatuchak, name: Chatuchak, lat: 13.8028, lon: 100.5535 }

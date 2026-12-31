@@ -1,0 +1,22 @@
+# Tracks in YMCAs, private clubs and other facilities. See docs/DATA-GUIDE.md before you edit this file.
+facilities:
+  - id: tar-umt-arena
+    school: true
+    name: TAR UMT Arena (Arena Skyfield)
+    lat: 3.21608
+    lon: 101.72865
+    size: unknown
+    setting: outdoor
+    access: unknown
+    address: Tunku Abdul Rahman University of Management and Technology, Setapak, Kuala Lumpur
+    source: https://www.openstreetmap.org/way/544117997
+
+  - id: arena-sukan-kuala-lumpur
+    name: Arena Sukan Kuala Lumpur
+    lat: 3.19267
+    lon: 101.71694
+    size: unknown
+    setting: outdoor
+    access: unknown
+    address: Jalan Ayer Jerneh, Setapak, Kuala Lumpur
+    source: https://www.openstreetmap.org/way/947059674
