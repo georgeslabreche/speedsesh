@@ -12,7 +12,7 @@ const use24Hours = city.region !== 'United States';
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const payload = JSON.stringify({ id, city, groups, tracks, base }).replace(/</g, '\\u003c');
 ---
-<Base wide title={`Track sessions and running tracks in ${city.name}`} description={`Find a track workout to join in ${city.name}, and the closest running track to your starting point.`}>
+<Base wide card={id} title={`Track sessions and running tracks in ${city.name}`} description={`Find a track workout to join in ${city.name}, and the closest running track to your starting point.`}>
   <h1>Run on a track in {city.name}</h1>
   <form id="trip" class="trip">
     <label>First day <input type="date" name="from" required /></label>

@@ -85,3 +85,14 @@ export function dropsOf(r: Runner, pose: Pose, time: number): Drop[] {
     return { kind: effect, x: x + dx, y: y + dy, r: 1 + age * 2.4, opacity: 0.9 * (1 - age) };
   });
 }
+
+/** Scale of the figures in the track drawing. */
+export const SIZE = 1.2;
+/** Hair or hat of each runner, around the center of the head. */
+export const LOOKS = [
+  { color: '#ffd23f', hair: '<path class="hair" d="M-3.4 -1.2L3.4 -1.2"/>' },
+  { color: '#5cc8ff', hair: '<path class="hair" d="M-3 -1.5Q-8 -2 -8 3"/>' },
+  { color: '#ff9bdc', hair: '<circle class="bun" r="2" cx="-2.5" cy="-4.2"/>' },
+  { color: '#a6e34d', hair: '<path class="hair" d="M-3 -2L6.5 -2"/>' },
+  { color: '#fff', hair: '<path class="hair" d="M-2.6 -3L-3 -6M0 -3.8L0 -7M2.6 -3L3 -6"/>' },
+];

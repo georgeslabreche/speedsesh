@@ -32,17 +32,8 @@ const start = (n: number, cx: number, from: number) => {
 </div>
 <script>
   import { cycleOf, newRace, pointOnTrack, runnersAt, settledAt } from '../lib/race';
-  import { DROPS, bodyPath, dropsOf, poseOf } from '../lib/poses';
+  import { DROPS, LOOKS, SIZE, bodyPath, dropsOf, poseOf } from '../lib/poses';
 
-  const SIZE = 1.2;
-  /** Hair or hat of each runner, around the center of the head. */
-  const LOOKS = [
-    { color: '#ffd23f', hair: '<path class="hair" d="M-3.4 -1.2L3.4 -1.2"/>' },
-    { color: '#5cc8ff', hair: '<path class="hair" d="M-3 -1.5Q-8 -2 -8 3"/>' },
-    { color: '#ff9bdc', hair: '<circle class="bun" r="2" cx="-2.5" cy="-4.2"/>' },
-    { color: '#a6e34d', hair: '<path class="hair" d="M-3 -2L6.5 -2"/>' },
-    { color: '#fff', hair: '<path class="hair" d="M-2.6 -3L-3 -6M0 -3.8L0 -7M2.6 -3L3 -6"/>' },
-  ];
 
   const layer = document.getElementById('runners')!;
   const figures = LOOKS.map(({ color, hair }) => {
