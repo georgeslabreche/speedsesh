@@ -1,7 +1,7 @@
 /** Formspree sends the form to our email, so no address is public and the site stays static. */
 export const FORM_ACTION = 'https://formspree.io/f/mrgodzqw';
 
-export const REQUESTS = { city: 'Request a city', correction: 'Correct a track, club or session', club: 'Add or change a club', other: 'Something else' } as const;
+export const REQUESTS = { city: 'Request a city', correction: 'Correct a track, club or session', club: 'Add a club or update its information', other: 'Something else' } as const;
 export type Request = keyof typeof REQUESTS;
 
 /** Link to the contact form with some fields filled in. */
