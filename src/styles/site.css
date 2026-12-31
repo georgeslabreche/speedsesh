@@ -74,6 +74,16 @@ button { min-height: 2.75rem; padding: 0.55rem 1rem; border: 1px solid var(--ink
 .contact fieldset { display: grid; gap: 1rem; min-width: 0; margin: 0; padding: 0; border: 0; }
 .contact [hidden] { display: none; }
 .contact button { justify-self: start; background: var(--ink); color: #fff; }
+.contact button:disabled { opacity: 0.6; cursor: wait; }
+.contact .problem { margin: 0; color: #a3271a; font-weight: 600; }
+#title:focus { outline: none; }
+#ask, .thanks > div { display: grid; gap: 1rem; }
+#ask p, .thanks p { margin: 0; }
+#ask[hidden], .thanks[hidden] { display: none; }
+.thanks { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 2rem; font-size: 1.1rem; }
+.thanks svg { width: 11rem; }
+.thanks > div { flex: 1 1 18rem; max-width: 34rem; overflow-wrap: anywhere; }
+.thanks .next { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1.25rem; }
 .contact .trap { position: absolute; left: -999rem; }
 .missing { margin-top: 1.5rem; font-size: 1.1rem; }
 .trip { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; align-items: end; }

@@ -5,9 +5,11 @@ import { FORM_ACTION, REQUESTS } from '../lib/contact';
 import { capital } from '../lib/labels';
 import { DAYS, REGIONS } from '../lib/schema';
 const cities = await loadCities();
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---
 <Base measure={false} title="Contact Speed Sesh" description="Request a city, correct a track or a session, or add a running club.">
-  <h1>Contact us</h1>
+  <h1 id="title" tabindex="-1">Contact us</h1>
+  <div id="ask">
   <p>Request a city, tell us what is not correct, or add your club.</p>
   <form id="contact" class="contact" action={FORM_ACTION} method="POST">
     <input type="hidden" name="_subject" value="Speed Sesh" />
@@ -49,12 +51,26 @@ const cities = await loadCities();
     </fieldset>
     <label>Your email <input type="email" name="email" autocomplete="email" required /></label>
     <label>Your message <textarea name="message" rows="5" maxlength="3000" required></textarea></label>
+    <p id="problem" class="problem" role="alert" hidden></p>
     <button type="submit">Send</button>
     <p class="hint">We use your email only to reply. Formspree sends us the form.</p>
   </form>
   <p>If you represent a club, you can also ask us to update its information.</p>
+  </div>
+  <section id="thanks" class="thanks" hidden>
+    <svg viewBox="-24 -48 48 52" aria-hidden="true">
+      <ellipse cx="0" cy="0.5" rx="17" ry="3" fill="#b93f26" />
+      <g id="winner" class="figure"></g>
+    </svg>
+    <div>
+      <p>Your message is on its way to us. If it needs an answer, we will reply to <strong id="reply"></strong>.</p>
+      <p class="next"><a href={`${base}/`}>Find a track session</a> <a href={`${base}/contact/`}>Send another message</a></p>
+    </div>
+  </section>
   <script>
     import { REQUESTS, type Request } from '../lib/contact';
+    import { FINALES, VICTORY } from '../lib/finales';
+    import { LOOKS, bodyPath } from '../lib/poses';
     const form = document.getElementById('contact') as HTMLFormElement;
     const field = (name: string) => form.elements.namedItem(name) as HTMLInputElement | HTMLSelectElement;
     const query = new URLSearchParams(location.search);
@@ -75,5 +91,57 @@ const cities = await loadCities();
     };
     form.addEventListener('change', show);
     show();
+
+    const get = (id: string) => document.getElementById(id)!;
+    /** A random runner celebrates. */
+    const celebrate = () => {
+      const pick = <T,>(list: readonly T[]) => list[Math.floor(Math.random() * list.length)];
+      const { color, hair } = pick(LOOKS);
+      const { pose } = FINALES[pick(VICTORY)];
+      const winner = get('winner');
+      winner.style.setProperty('--kit', color);
+      winner.innerHTML = `<path class="outline"/><path class="body"/><g><circle r="3.6"/>${hair}</g>`;
+      const draw = (time: number) => {
+        const now = pose(time);
+        winner.querySelectorAll('.outline, .body').forEach((path) => path.setAttribute('d', bodyPath(now)));
+        winner.querySelector('g')!.setAttribute('transform', `translate(${now.head.join(' ')})`);
+      };
+      if (matchMedia('(prefers-reduced-motion: reduce)').matches) return draw(0.3);
+      const step = (ms: number) => { draw(ms / 1000); requestAnimationFrame(step); };
+      requestAnimationFrame(step);
+    };
+
+    const button = form.querySelector('button')!;
+    const problem = get('problem');
+    form.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      if (button.disabled) return;
+      button.disabled = true;
+      button.textContent = 'Sending…';
+      problem.hidden = true;
+      const response = await fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } }).catch(() => null);
+      if (response?.ok) {
+        get('reply').textContent = field('email').value;
+        get('ask').hidden = true;
+        get('thanks').hidden = false;
+        celebrate();
+        get('title').textContent = 'Thank you!';
+        get('title').focus();
+        scrollTo(0, 0);
+        return;
+      }
+      button.disabled = false;
+      button.textContent = 'Send';
+      if (response?.status === 422) {
+        const { errors = [] } = await response.json().catch(() => ({}));
+        const email = errors.some((e: { field?: string }) => e.field === 'email');
+        problem.textContent = email ? 'We cannot use this email address. Please correct it and send again.' : 'We cannot send this message. Please check the fields and send again.';
+        problem.hidden = false;
+        if (email) field('email').focus();
+        return;
+      }
+      // The normal form goes to a page of Formspree, but the message is not lost.
+      form.submit();
+    });
   </script>
 </Base>
