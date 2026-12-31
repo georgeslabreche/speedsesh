@@ -1,0 +1,168 @@
+# Corrections to tracks.json. The key is the track id. These values replace the imported values.
+# The lengths and access come from the City of Paris: https://www.paris.fr/lieux/pistes-d-athletismes/tous-les-horaires
+corrections:
+  osm-relation-3136150:
+    access: public
+    length: 400 m
+    lanes: 6
+    accessNote: Public city track. See the hours on the website.
+    website: https://www.paris.fr/lieux/piste-d-athletisme-alain-mimoun-20680
+    source: https://www.paris.fr/lieux/piste-d-athletisme-alain-mimoun-20680
+  osm-relation-3135029:
+    access: public
+    length: 333 m
+    lanes: 5
+    accessNote: Public city track. See the hours on the website.
+    website: https://www.paris.fr/lieux/piste-d-athletisme-bertrand-dauvin-20695
+    source: https://www.paris.fr/lieux/piste-d-athletisme-bertrand-dauvin-20695
+  osm-relation-3164826:
+    access: public
+    accessNote: Public city track. See the hours on the website.
+    website: https://www.paris.fr/lieux/piste-d-athletisme-charles-moureu-20682
+    source: https://www.paris.fr/lieux/piste-d-athletisme-charles-moureu-20682
+  osm-relation-3184489:
+    name: "Piste Michel Provost (Hippodrome d'Auteuil)"
+    access: public
+    length: 400 m
+    lanes: 7
+    accessNote: Public city track. See the hours on the website.
+    website: https://www.paris.fr/lieux/piste-d-athletisme-de-l-hippodrome-d-auteuil-20691
+    source: https://www.paris.fr/lieux/piste-d-athletisme-de-l-hippodrome-d-auteuil-20691
+  osm-relation-3135956:
+    access: public
+    length: 333 m
+    lanes: 5
+    accessNote: Public city track. See the hours on the website.
+    website: https://www.paris.fr/lieux/piste-d-athletisme-elisabeth-20713
+    source: https://www.paris.fr/lieux/piste-d-athletisme-elisabeth-20713
+  osm-relation-3164649:
+    access: public
+    length: 300 m
+    lanes: 6
+    accessNote: The track is next to the Eiffel Tower. Public city track. See the hours on the website.
+    website: https://www.paris.fr/lieux/piste-d-athletisme-emile-anthoine-20717
+    source: https://www.paris.fr/lieux/piste-d-athletisme-emile-anthoine-20717
+  osm-relation-3134903:
+    access: public
+    length: 300 m
+    lanes: 4
+    accessNote: Public city track. See the hours on the website.
+    website: https://www.paris.fr/lieux/piste-d-athletisme-georges-carpentier-20683
+    source: https://www.paris.fr/lieux/piste-d-athletisme-georges-carpentier-20683
+  osm-relation-3103140:
+    access: public
+    length: 235 m
+    lanes: 4
+    accessNote: Public city track. See the hours on the website.
+    website: https://www.paris.fr/lieux/piste-d-athletisme-jean-pierre-wimille-20688
+    source: https://www.paris.fr/lieux/piste-d-athletisme-jean-pierre-wimille-20688
+  osm-relation-3165200:
+    access: public
+    length: 300 m
+    lanes: 4
+    accessNote: Public city track. See the hours on the website.
+    website: https://www.paris.fr/lieux/piste-d-athletisme-jesse-owens-20698
+    source: https://www.paris.fr/lieux/piste-d-athletisme-jesse-owens-20698
+  osm-relation-3138894:
+    access: public
+    length: 400 m
+    lanes: 6
+    accessNote: Public city track. See the hours on the website.
+    website: https://www.paris.fr/lieux/piste-d-athletisme-jules-ladoumegue-20701
+    source: https://www.paris.fr/lieux/piste-d-athletisme-jules-ladoumegue-20701
+  osm-relation-3135924:
+    access: public
+    length: 365 m
+    lanes: 5
+    accessNote: Public city track. See the hours on the website.
+    website: https://www.paris.fr/lieux/piste-d-athletisme-jules-noel-20685
+    source: https://www.paris.fr/lieux/piste-d-athletisme-jules-noel-20685
+  osm-relation-3135917:
+    name: "Centre Sportif La Plaine"
+    access: public
+    length: 365 m
+    lanes: 6
+    accessNote: Public city track. See the hours on the website.
+    website: https://www.paris.fr/lieux/piste-d-athletisme-la-plaine-20719
+    source: https://www.paris.fr/lieux/piste-d-athletisme-la-plaine-20719
+  osm-relation-3136153:
+    access: public
+    length: 300 m
+    accessNote: Public city track. See the hours on the website.
+    website: https://www.paris.fr/lieux/piste-d-athletisme-louis-lumiere-20706
+    source: https://www.paris.fr/lieux/piste-d-athletisme-louis-lumiere-20706
+  osm-relation-130816:
+    access: public
+    length: 400 m
+    lanes: 6
+    accessNote: Public city track. See the hours on the website.
+    website: https://www.paris.fr/lieux/piste-d-athletisme-maryse-hilsz-20707
+    source: https://www.paris.fr/lieux/piste-d-athletisme-maryse-hilsz-20707
+  osm-relation-3135852:
+    access: public
+    length: 333 m
+    lanes: 6
+    accessNote: Public city track. See the hours on the website.
+    website: https://www.paris.fr/lieux/piste-d-athletisme-max-rousie-20694
+    source: https://www.paris.fr/lieux/piste-d-athletisme-max-rousie-20694
+  osm-relation-3197009:
+    name: "Stade Pershing"
+    access: public
+    length: 400 m
+    accessNote: Public city track. See the hours on the website.
+    website: https://www.paris.fr/lieux/piste-d-athletisme-pershing-20681
+    source: https://www.paris.fr/lieux/piste-d-athletisme-pershing-20681
+  osm-relation-3135020:
+    access: public
+    length: 400 m
+    lanes: 7
+    accessNote: Public city track. See the hours on the website.
+    website: https://www.paris.fr/lieux/piste-d-athletisme-poissonniers-20700
+    source: https://www.paris.fr/lieux/piste-d-athletisme-poissonniers-20700
+  osm-relation-3164774:
+    name: "Centre Sportif Sablonnière"
+    access: public
+    lanes: 4
+    accessNote: Public city track. See the hours on the website.
+    website: https://www.paris.fr/lieux/piste-d-athletisme-sablonniere-20710
+    source: https://www.paris.fr/lieux/piste-d-athletisme-sablonniere-20710
+  osm-relation-3103055:
+    name: "Stade Sébastien-Charléty, second track"
+    access: public
+    lanes: 4
+    accessNote: This track can be closed during large events. Public city track. See the hours on the website.
+    website: https://www.paris.fr/lieux/piste-d-athletisme-sebastien-charlety-20718
+    source: https://www.paris.fr/lieux/piste-d-athletisme-sebastien-charlety-20718
+  osm-way-667642378:
+    access: public
+    length: 300 m
+    lanes: 2
+    accessNote: Public city track. See the hours on the website.
+    website: https://www.paris.fr/lieux/piste-d-athletisme-suchet-20693
+    source: https://www.paris.fr/lieux/piste-d-athletisme-suchet-20693
+  osm-relation-2406411:
+    access: public
+    length: 400 m
+    lanes: 6
+    accessNote: Public city track. See the hours on the website.
+    website: https://www.paris.fr/lieux/piste-d-athletisme-suzanne-lenglen-20686
+    source: https://www.paris.fr/lieux/piste-d-athletisme-suzanne-lenglen-20686
+  osm-way-1387940170:
+    access: public
+    length: 80 m
+    lanes: 5
+    accessNote: This is a straight track, not a loop. Public city track. See the hours on the website.
+    website: https://www.paris.fr/lieux/piste-d-athletisme-agnes-tirop-20716
+    source: https://www.paris.fr/lieux/piste-d-athletisme-agnes-tirop-20716
+  osm-way-233363373:
+    access: public
+    length: 100 m
+    lanes: 4
+    accessNote: This is a straight track, not a loop. Public city track. See the hours on the website.
+    website: https://www.paris.fr/lieux/piste-d-athletisme-just-fontaine-20692
+    source: https://www.paris.fr/lieux/piste-d-athletisme-just-fontaine-20692
+  osm-relation-3103046:
+    name: Stade Sébastien-Charléty, main stadium
+    access: private
+    accessNote: The public can use only the second track of this stadium.
+    source: https://www.paris.fr/lieux/piste-d-athletisme-sebastien-charlety-20718

@@ -29,6 +29,8 @@ Put the logo in `public/logos/` as a PNG file. Take the logo from the website of
 
 Add the track id and the new values to `corrections.yml`. Do not edit `tracks.json`, because the next import replaces it.
 
+The track list of a city starts with all tracks. Set `publicFirst: true` in `city.yml` to start with the public tracks only.
+
 ## Add a city
 
 1. Create `data/<city>/city.yml`. Set the center, the radius in kilometers, the region and the time zone.

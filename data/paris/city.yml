@@ -3,7 +3,7 @@ region: Europe
 timezone: Europe/Paris
 center: { lat: 48.8566, lon: 2.3522 }
 radiusKm: 9
-zoom: 13
+zoom: 12
 # Start points for a visitor who does not share a location. Coordinates are approximate.
 areas:
   - { id: center, name: City center, lat: 48.8566, lon: 2.3522 }

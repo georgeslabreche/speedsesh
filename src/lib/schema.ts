@@ -65,6 +65,8 @@ export const citySchema = z.strictObject({
   center: z.strictObject(place),
   radiusKm: z.number().positive(),
   zoom: z.number(),
+  /** The track list starts with the public tracks only. */
+  publicFirst: z.boolean().optional(),
   areas: z.array(z.strictObject({ id: z.string(), name: z.string(), ...place })),
 });
 export const groupsSchema = z.strictObject({ groups: z.array(groupSchema) });

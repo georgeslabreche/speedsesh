@@ -187,7 +187,8 @@ function filteredTracks() {
 
 function drawMarkers(visible: SiteTrack[]) {
   markers.clearLayers();
-  for (const t of visible) {
+  // The tracks with a club are on top.
+  for (const t of [...visible].sort((a, b) => Number(groupsAt.has(a.id)) - Number(groupsAt.has(b.id)))) {
     const club = groupsAt.has(t.id);
     L.circleMarker([t.lat, t.lon], {
       radius: 8, color: '#fff', weight: 2, fillColor: club ? '#b93f26' : '#4a5a55', fillOpacity: 0.95, bubblingMouseEvents: false,
@@ -239,7 +240,7 @@ function render() {
             ? 'The last day is before the first day. Change one of the dates.'
             : 'No known club meets on a track on these days. Add a day to your visit, or find a track to run on your own.')]),
     );
-    drawMarkers(tracks.filter((t) => groupsAt.has(t.id)));
+    drawMarkers(tracks);
   } else {
     const found = filteredTracks();
     const more = el('button', { type: 'button', class: 'more' }, 'Show more tracks');
