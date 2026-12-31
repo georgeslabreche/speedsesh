@@ -8,6 +8,7 @@ import { distanceMeters, type Point } from '../lib/geo';
 import type { City, Group, SiteTrack } from '../lib/schema';
 import { WEEK, addDays, formatDate, formatTime, laterSessions, nowIn, occurrences, type Occurrence } from '../lib/sessions';
 import { contactLink } from '../lib/contact';
+import { ACCESS, SETTING, SIZE, VISITORS, costText, directionsUrl, initials } from '../lib/labels';
 import { NETWORKS } from '../lib/social';
 import { RUNNER_SVG } from '../lib/runner';
 import { el } from './dom';
@@ -65,11 +66,10 @@ const distanceText = (p: Point) => {
   const d = distanceMeters(start, p) / (metric ? 1000 : 1609.344);
   return `${d < 10 ? d.toFixed(1) : Math.round(d)} ${metric ? 'km' : 'miles'} away`;
 };
-const directions = (t: SiteTrack) => `https://www.google.com/maps/dir/?api=1&destination=${t.lat},${t.lon}`;
 const link = (href: string, text: string, className = '') =>
   el('a', { href, class: className, target: '_blank', rel: 'noopener' }, text);
 const directionsButton = (t: SiteTrack) => {
-  const button = link(directions(t), 'Get directions', 'directions');
+  const button = link(directionsUrl(t), 'Get directions', 'directions');
   button.setAttribute('aria-label', `Get directions to ${t.name}`);
   return button;
 };
@@ -96,8 +96,11 @@ function logo(g: Group) {
       style: g.logo.background ? `background:${g.logo.background}` : '',
     });
   }
-  return el('span', { class: 'logo initials', 'aria-hidden': 'true' }, g.name.split(' ').map((w) => w[0]).join('').slice(0, 4));
+  return el('span', { class: 'logo initials', 'aria-hidden': 'true' }, initials(g.name));
 }
+
+/** Link to our page about the club. */
+const clubLink = (g: Group) => el('a', { href: `${base}/${cityId}/${g.id}/` }, g.name);
 
 /** One icon for each social profile of the club, or nothing. */
 function socialIcons(g: Group) {
@@ -112,8 +115,6 @@ function socialIcons(g: Group) {
   }));
 }
 
-const VISITORS = { welcome: 'Visitors welcome', members: 'Members only', unknown: 'Ask if visitors can join' };
-
 function sessionCard({ group, session, date }: Occurrence, showDate = false) {
   const venues = session.tracks.map((id) => trackById.get(id)!);
   const one = venues.length === 1;
@@ -122,7 +123,7 @@ function sessionCard({ group, session, date }: Occurrence, showDate = false) {
     el('div', { class: 'body' },
       showDate && el('p', { class: 'next' }, `Next session: ${formatDate(date)}`),
       el('div', { class: 'club' }, logo(group), el('div', {},
-        el('h3', {}, group.name),
+        el('h3', {}, clubLink(group)),
         el('p', {}, session.workout),
       ), socialIcons(group)),
       el('ul', { class: 'venues' }, ...venues.map((t) => el('li', {},
@@ -134,7 +135,7 @@ function sessionCard({ group, session, date }: Occurrence, showDate = false) {
       el('p', { class: `badge ${group.visitors}` }, VISITORS[group.visitors]),
       group.visitorNote && el('p', {}, group.visitorNote),
       session.note && el('p', {}, session.note),
-      el('p', {}, group.cost ? `Cost: ${group.cost}.`.replace('..', '.') : 'Cost: not stated by the club.'),
+      el('p', {}, costText(group.cost)),
       el('p', { class: 'check' },
         'Schedules change. Please check the ', link(group.website, `${group.name} website`),
         ' before you go.',
@@ -146,10 +147,6 @@ function sessionCard({ group, session, date }: Occurrence, showDate = false) {
     ),
   );
 }
-
-const ACCESS = { public: 'Public', private: 'Private', unknown: 'Access not confirmed' };
-const SETTING = { outdoor: 'Outdoor', indoor: 'Indoor', unknown: 'Indoor or outdoor not confirmed' };
-const SIZE = { full: 'Full size', small: 'Small', unknown: 'Size not confirmed' };
 
 function trackCard(t: SiteTrack) {
   const here = groupsAt.get(t.id) ?? [];
@@ -164,7 +161,7 @@ function trackCard(t: SiteTrack) {
     t.access === 'unknown' && el('p', {}, t.school ? 'Many school tracks are closed to the public. Check before you go.' : 'Public access is not confirmed. Check before you go.'),
     t.notice && el('p', { class: 'notice' }, t.notice),
     here.length
-      ? el('div', { class: 'here' }, el('strong', {}, 'Clubs that run here'), ...here.map((g) => el('p', {}, logo(g), link(g.website, g.name), socialIcons(g))))
+      ? el('div', { class: 'here' }, el('strong', {}, 'Clubs that run here'), ...here.map((g) => el('p', {}, logo(g), clubLink(g), socialIcons(g))))
       : !t.notice && el('div', { class: 'start' },
           el('strong', {}, 'No known club runs here.'),
           el('p', {}, 'Be the first. Pick a day, invite a few runners and start a weekly track meetup.'),
@@ -199,7 +196,7 @@ function drawMarkers(visible: SiteTrack[]) {
         el('span', {}, `${ACCESS[t.access]}. ${SETTING[t.setting]}. ${SIZE[t.size]}.`),
         club && el('div', { class: 'here' },
           el('strong', {}, 'Clubs that run here'),
-          ...groupsAt.get(t.id)!.map((g) => el('p', {}, logo(g), link(g.website, g.name))),
+          ...groupsAt.get(t.id)!.map((g) => el('p', {}, logo(g), clubLink(g))),
         ),
         directionsButton(t),
       ))

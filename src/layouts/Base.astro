@@ -29,6 +29,7 @@ const address = new URL(Astro.url.pathname, Astro.site);
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content={`${title}. A drawing of five runners on a track.`} />
     <meta name="twitter:card" content="summary_large_image" />
+    <link rel="sitemap" type="application/xml" href={`${base}/sitemap.xml`} />
     <link rel="icon" type="image/svg+xml" href={`${base}/favicon.svg`} />
   </head>
   <body>
