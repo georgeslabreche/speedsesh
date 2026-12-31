@@ -1,4 +1,4 @@
-import { JOINTS, finaleOf, type Effect, type Point, type Pose } from './finales';
+import { JOINTS, finaleOf, retch, type Effect, type Point, type Pose } from './finales';
 import type { Runner } from './race';
 
 const mix = (a: Pose, b: Pose, amount: number) =>
@@ -52,9 +52,9 @@ const line = (...points: Point[]) => 'M' + points.map(([x, y]) => `${n(x)} ${n(y
 export const bodyPath = (p: Pose) =>
   line(p.neck, p.hip) + line(p.hip, p.kneeA, p.footA) + line(p.hip, p.kneeB, p.footB) + line(p.neck, p.elbowA, p.handA) + line(p.neck, p.elbowB, p.handB);
 
-/** Tears, breath, dust, and the burst at the moment of the injury. */
+/** Tears, breath, vomit, dust, and the burst at the moment of the injury. */
 export type Drop = { kind: Effect | 'burst' | 'dust'; x: number; y: number; r: number; opacity: number };
-export const DROPS = 4;
+export const DROPS = 7;
 export function dropsOf(r: Runner, pose: Pose, time: number): Drop[] {
   const burst = r.sinceInjury / 0.7;
   if (burst > 0 && burst < 1) {
@@ -73,10 +73,18 @@ export function dropsOf(r: Runner, pose: Pose, time: number): Drop[] {
   const { effect } = finaleOf(r.finale);
   if (r.reaction < 1 || !effect) return [];
   const [x, y] = pose.head;
+  if (effect === 'vomit') {
+    return Array.from({ length: DROPS }, (_, i) => {
+      const age = (time * 1.8 + i / DROPS) % 1;
+      // A drop that left the mouth during the pause is not visible.
+      const strength = retch(time - age / 1.8);
+      return { kind: effect, x: x + 4 + age * (7 + (i % 3)), y: y + 2 - age * 3 + age * age * (2 - y), r: 1.5 + age * 0.9, opacity: strength > 0.3 ? 1 : 0 };
+    });
+  }
   // A runner with the head up breathes up. A runner who bends over breathes forward.
   const bent = r.finale === 'gasp';
   return Array.from({ length: DROPS }, (_, i) => {
-    const age = (time * { tear: 1.4, breath: 1.1 }[effect] + i / DROPS) % 1;
+    const age = (time * (effect === 'tear' ? 1.4 : 1.1) + i / DROPS) % 1;
     if (effect === 'tear') {
       const side = i % 2 ? 1 : -1;
       return { kind: effect, x: x + side * (3 + age * 9), y: y - 1 - age * 9 + age * age * (9 - y), r: 1.5, opacity: 1 };

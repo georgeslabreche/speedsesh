@@ -4,7 +4,7 @@ export type Point = [number, number];
 export type Pose = Record<(typeof JOINTS)[number], Point>;
 
 /** Small shapes around a figure. */
-export type Effect = 'tear' | 'breath';
+export type Effect = 'tear' | 'breath' | 'vomit';
 type Finale = { pose: (t: number) => Pose; effect?: Effect };
 
 const each = (pose: Pose, change: (p: Point) => Point) => Object.fromEntries(JOINTS.map((j) => [j, change(pose[j])])) as Pose;
@@ -19,6 +19,9 @@ const between = (a: Pose, b: Pose, amount: number) =>
   Object.fromEntries(JOINTS.map((j) => [j, [0, 1].map((k) => a[j][k] + (b[j][k] - a[j][k]) * amount)])) as Pose;
 /** Goes from 0 to 1, stays there, and goes back. */
 const pulse = (t: number, seconds: number) => limit(1.4 * Math.sin((t * 2 * Math.PI) / seconds) + 0.5);
+
+/** How hard the runner throws up, from 0 to 1. There is a pause between two times. */
+export const retch = (t: number) => limit(Math.sin(t * 2.6) * 3 - 0.6);
 
 const STAND: Pose = {
   head: [1, -29.5], neck: [0, -25], hip: [0, -13],
@@ -178,6 +181,18 @@ export const FINALES = {
       };
     },
   },
+  throwUp: {
+    effect: 'vomit',
+    pose: (t) => {
+      const heave = retch(t);
+      const shake = Math.sin(t * 16) * 0.5 * heave;
+      return {
+        head: [11 + heave * 2, -19 + heave * 3 + shake], neck: [7 + heave, -20.5 + heave * 1.5], hip: [-5, -14 - heave],
+        kneeA: [0, -7.5], footA: [-4, 0], kneeB: [2.5, -7.5], footB: [2, 0],
+        elbowA: [5, -13.5], handA: [0.5, -8.5], elbowB: [2, -16 + heave], handB: [3, -12 + heave],
+      };
+    },
+  },
   clap: {
     pose: (t) => {
       const clap = Math.abs(Math.sin(t * 8)) * 3.5;
@@ -290,8 +305,8 @@ export const finaleOf = (name: FinaleName): Finale => FINALES[name];
 /** The reactions that agree with each result. */
 export const VICTORY: FinaleName[] = ['jump', 'backflip', 'archer', 'flex', 'airplane', 'dance', 'bow', 'toTheSky', 'fistPump'];
 const SECOND: FinaleName[] = ['sob', 'poundGround', 'handsOnHead', 'squat', 'kickGround'];
-const MIDDLE: FinaleName[] = ['gasp', 'clap', 'flatOnBack', 'handsOnHips', 'stretch', 'sit', 'wave', 'dizzy'];
-const LAST: FinaleName[] = ['flatOnBack', 'shrug', 'faceDown', 'gasp', 'sit', 'dizzy'];
+const MIDDLE: FinaleName[] = ['gasp', 'throwUp', 'clap', 'flatOnBack', 'handsOnHips', 'stretch', 'sit', 'wave', 'dizzy'];
+const LAST: FinaleName[] = ['flatOnBack', 'throwUp', 'shrug', 'faceDown', 'gasp', 'sit', 'dizzy'];
 export const INJURED: FinaleName[] = ['holdLeg', 'sitAndCry', 'cryFaceDown', 'wail', 'curlUp'];
 
 /** A random reaction for each place. No two runners have the same one. */

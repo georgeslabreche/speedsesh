@@ -45,6 +45,7 @@ main.home { max-width: 70rem; }
 .figure .drop { stroke: none; fill: #fff; }
 .figure .dust { fill: #f0d3b8; }
 .figure .burst { fill: #ffd23f; stroke: #18211e; stroke-width: 0.7; }
+.figure .vomit { fill: #c9d94a; stroke: #18211e; stroke-width: 0.4; }
 .figure .tear { fill: #bfe9ff; stroke: #18211e; stroke-width: 0.5; }
 .hero h1 { font-size: clamp(2.25rem, 6vw, 3.75rem); }
 .hero p { font-size: 1.15rem; max-width: 30rem; }
