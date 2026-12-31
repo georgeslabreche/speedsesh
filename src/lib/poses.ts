@@ -52,9 +52,9 @@ const line = (...points: Point[]) => 'M' + points.map(([x, y]) => `${n(x)} ${n(y
 export const bodyPath = (p: Pose) =>
   line(p.neck, p.hip) + line(p.hip, p.kneeA, p.footA) + line(p.hip, p.kneeB, p.footB) + line(p.neck, p.elbowA, p.handA) + line(p.neck, p.elbowB, p.handB);
 
-/** Tears, breath, confetti, dust, and the burst at the moment of the injury. */
+/** Tears, breath, dust, and the burst at the moment of the injury. */
 export type Drop = { kind: Effect | 'burst' | 'dust'; x: number; y: number; r: number; opacity: number };
-export const DROPS = 6;
+export const DROPS = 4;
 export function dropsOf(r: Runner, pose: Pose, time: number): Drop[] {
   const burst = r.sinceInjury / 0.7;
   if (burst > 0 && burst < 1) {
@@ -76,14 +76,10 @@ export function dropsOf(r: Runner, pose: Pose, time: number): Drop[] {
   // A runner with the head up breathes up. A runner who bends over breathes forward.
   const bent = r.finale === 'gasp';
   return Array.from({ length: DROPS }, (_, i) => {
-    const age = (time * { tear: 1.4, breath: 1.1, confetti: 0.6 }[effect] + i / DROPS) % 1;
+    const age = (time * { tear: 1.4, breath: 1.1 }[effect] + i / DROPS) % 1;
     if (effect === 'tear') {
       const side = i % 2 ? 1 : -1;
       return { kind: effect, x: x + side * (3 + age * 9), y: y - 1 - age * 9 + age * age * (9 - y), r: 1.5, opacity: 1 };
-    }
-    if (effect === 'confetti') {
-      const side = ((i * 7) % DROPS) - (DROPS - 1) / 2;
-      return { kind: effect, x: side * 6 + Math.sin(age * 9 + i) * 2, y: -48 + age * 46, r: 1.4, opacity: Math.min(1, 4 * (1 - age)) };
     }
     const [dx, dy] = bent ? [6 + age * 12, 2 - age * 2] : [age * 3, -5 - age * 12];
     return { kind: effect, x: x + dx, y: y + dy, r: 1 + age * 2.4, opacity: 0.9 * (1 - age) };
