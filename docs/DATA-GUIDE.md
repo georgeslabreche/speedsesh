@@ -23,7 +23,7 @@ The site has no database. Each city has a folder in `data/`. The build reads the
 8. Set `starts` to the first date after a break, for example `starts: "2027-01-05"`.
 9. Set `source` to the page that states the schedule. Set `lastChecked` to the date of the check.
 
-Put the logo in `public/logos/` as a PNG file. Take the logo from the website of the club and record that page in `logo.source`. Remove the logo if the club requests it.
+Put the logo in `public/logos/` as a PNG file. Take the logo from the website of the club, or from its Instagram profile when the website has none. Do not use a photo of people. Record that page in `logo.source`. Remove the logo if the club requests it.
 
 ## Correct a track
 

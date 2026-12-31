@@ -4,6 +4,7 @@ groups:
     name: 2SDAY
     website: https://www.instagram.com/2sday.545/
     social: { instagram: https://www.instagram.com/2sday.545/ }
+    logo: { file: 2sday.png, source: "https://www.instagram.com/2sday.545/" }
     visitors: unknown
     visitorNote: The group describes itself as friends who run on the track. It gives a WhatsApp link on Instagram.
     source: https://www.instagram.com/2sday.545/

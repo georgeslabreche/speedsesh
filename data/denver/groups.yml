@@ -24,6 +24,7 @@ groups:
     name: Citius RC
     website: https://www.citiusrc.run/
     social: { instagram: https://www.instagram.com/citiusrc/ }
+    logo: { file: citius-rc.png, source: "https://www.instagram.com/citiusrc/" }
     visitors: welcome
     visitorNote: The club has no dues and no time standards, and it invites people to come and run.
     cost: Free
@@ -43,6 +44,7 @@ groups:
       instagram: https://www.instagram.com/rockymountainroadrunners/
       facebook: https://www.facebook.com/RockyMountainRoadRunners
       strava: https://www.strava.com/clubs/124192
+    logo: { file: rocky-mountain-road-runners.png, source: "https://www.instagram.com/rockymountainroadrunners/" }
     visitors: welcome
     visitorNote: Guests can come. The workout is open to all paces.
     cost: Free for members and guests
@@ -82,6 +84,7 @@ groups:
     social:
       instagram: https://www.instagram.com/runnersedgeco/
       facebook: https://www.facebook.com/runnersedgeoftherockies
+    logo: { file: runners-edge-of-the-rockies.png, source: "https://www.instagram.com/runnersedgeco/" }
     visitors: unknown
     visitorNote: This is a paid training group. Visitors can join their first Saturday run free of charge. Ask the club about the Tuesday workout.
     source: https://www.runnersedgeoftherockies.com/events/

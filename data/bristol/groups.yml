@@ -5,6 +5,7 @@ groups:
     website: https://www.bristoltrackclub.com/
     social:
       instagram: https://www.instagram.com/bristoltrackclub/
+    logo: { file: bristol-track-club.png, source: "https://www.instagram.com/bristoltrackclub/" }
     visitors: welcome
     visitorNote: You do not have to be a member. The session is for competitive endurance runners, so contact the club if you are not sure.
     source: https://www.bristoltrackclub.com/training-competition

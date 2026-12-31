@@ -7,6 +7,7 @@ groups:
       instagram: https://www.instagram.com/portlandrunningco/
       facebook: https://www.facebook.com/portlandrunningcompany
       x: https://x.com/PortlandRunning
+    logo: { file: portland-running-company.png, source: "https://www.instagram.com/portlandrunningco/" }
     visitors: welcome
     visitorNote: All group runs are free and open to all. You sign a waiver the first time. No dogs.
     cost: Free
@@ -66,6 +67,7 @@ groups:
       instagram: https://www.instagram.com/therecoverygym/
       facebook: https://www.facebook.com/The-Recovery-Gym-1071073399747455/
       x: https://x.com/TheRecoveryGym
+    logo: { file: run-trg.png, source: "https://www.instagram.com/therecoverygym/" }
     visitors: welcome
     visitorNote: The run club of The Recovery Gym, for people in recovery and their community. All skill and experience levels are welcome.
     source: https://www.portlandalano.org/events

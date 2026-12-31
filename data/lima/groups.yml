@@ -4,6 +4,7 @@ groups:
     name: Crema Runners
     website: https://docs.google.com/forms/d/e/1FAIpQLSeBcbMw1fkJVT6GKAQBGhbERrDPaGNG-RvYfFsT252Uwq7ZfA/viewform
     social: { instagram: https://www.instagram.com/cremarunnersoficial/ }
+    logo: { file: crema-runners.png, source: "https://www.instagram.com/cremarunnersoficial/" }
     visitors: welcome
     visitorNote: Basic, intermediate and advanced runners can come. Sign up with the form of the club.
     source: https://docs.google.com/forms/d/e/1FAIpQLSeBcbMw1fkJVT6GKAQBGhbERrDPaGNG-RvYfFsT252Uwq7ZfA/viewform
@@ -18,6 +19,7 @@ groups:
     social:
       instagram: https://www.instagram.com/pentarunperu/
       facebook: https://www.facebook.com/pentarunperu
+    logo: { file: penta-run.png, source: "https://www.instagram.com/pentarunperu/" }
     visitors: unknown
     visitorNote: Training is free. The page gives WhatsApp numbers for questions but does not state a rule for visitors.
     cost: Free

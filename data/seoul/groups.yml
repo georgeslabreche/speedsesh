@@ -6,6 +6,7 @@ groups:
     social:
       instagram: https://www.instagram.com/seoulflyers/
       facebook: https://www.facebook.com/seoulflyersrunningclub
+    logo: { file: seoul-flyers.png, source: "https://www.instagram.com/seoulflyers/" }
     visitors: welcome
     visitorNote: Group runs are open to runners of all levels, Korean and expat. Short-term visitors to Korea do not need a membership.
     cost: Free

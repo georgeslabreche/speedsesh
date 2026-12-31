@@ -3,6 +3,8 @@ groups:
   - id: serpentine
     name: Serpentine Running and Triathlon Club
     website: https://www.serpentine.org.uk/
+    social: { instagram: https://www.instagram.com/serpentinertc/ }
+    logo: { file: serpentine.png, source: "https://www.instagram.com/serpentinertc/" }
     visitors: welcome
     visitorNote: Runners with track experience can sign up for a small number of free trial sessions before they join. The club asks people with no track experience to start with a social run.
     cost: No track fee

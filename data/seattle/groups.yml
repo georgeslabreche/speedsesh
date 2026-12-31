@@ -8,6 +8,7 @@ groups:
       facebook: https://www.facebook.com/groups/SGLRG/
       x: https://x.com/sglrg
       strava: https://www.strava.com/clubs/30185
+    logo: { file: seattle-green-lake-running-group.png, source: "https://www.instagram.com/gosglrg/" }
     visitors: welcome
     visitorNote: The Monday evening session is for runners of all speeds, levels and abilities. Sign up on Meetup.
     source: https://www.meetup.com/seattle-greenlake-running-group/

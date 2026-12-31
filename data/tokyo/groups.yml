@@ -58,6 +58,7 @@ groups:
     name: Tokyo DoM Runners (東京ドMランナーズ)
     website: https://tokyommmrunners.jimdofree.com/
     social: { instagram: https://www.instagram.com/tokyo_tdmr_runners/ }
+    logo: { file: tokyo-dom-runners.png, source: "https://www.instagram.com/tokyo_tdmr_runners/" }
     visitors: welcome
     visitorNote: First-time runners can join. Contact the club on LINE first. The club prefers runners who can do 5 km in less than 40 minutes or 10 km in 70 minutes.
     cost: Free

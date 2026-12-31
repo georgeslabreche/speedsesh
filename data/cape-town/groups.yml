@@ -27,7 +27,7 @@ groups:
   - id: atc-multisport
     name: ATC Multisport
     website: https://www.atcmultisport.club/
-    social: { facebook: https://www.facebook.com/ATCMultisport }
+    social: { instagram: https://www.instagram.com/atcmultisport/, facebook: https://www.facebook.com/ATCMultisport }
     visitors: members
     visitorNote: You must be a member of ATC Running and book each week. Each session has a limit of 50 runners.
     cost: Track levy of R50 a month for existing members and R100 a month for new members. Scholars, students and pensioners do not pay the levy.
