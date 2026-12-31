@@ -184,6 +184,13 @@ function trackCard(t: SiteTrack) {
   );
 }
 
+/** For a city without a known club. */
+const askForClub = () => el('p', { class: 'empty' },
+  `We do not know a club with a track session in ${city.name} yet. Do you know one? `,
+  el('a', { href: contactLink(base, 'club', { city: cityId }) }, 'Tell us about it'),
+  ' so that we can add it.',
+);
+
 const byDistance = (a: SiteTrack, b: SiteTrack) => (start ? distanceMeters(start, a) - distanceMeters(start, b) : a.name.localeCompare(b.name));
 
 function filteredTracks() {
@@ -244,9 +251,9 @@ function render() {
     list.replaceChildren(
       ...(found.length
         ? [...days].map(([date, items]) => el('section', { class: 'day' }, el('h2', {}, formatDate(date)), ...items.map((o) => sessionCard(o))))
-        : [el('p', { class: 'empty' }, !groups.length
-            ? `We do not know a club with a track session in ${city.name} yet. Find a track to run on your own.`
-            : last < first
+        : !groups.length
+        ? [askForClub()]
+        : [el('p', { class: 'empty' }, last < first
             ? 'The last day is before the first day. Change one of the dates.'
             : 'No known club meets on a track on these days. Add a day to your visit, or find a track to run on your own.')]),
       ...(later.length
@@ -259,6 +266,7 @@ function render() {
     const more = el('button', { type: 'button', class: 'more' }, 'Show more tracks');
     more.onclick = () => { shown += PAGE; render(); };
     list.replaceChildren(
+      ...(groups.length ? [] : [askForClub()]),
       el('p', { class: 'count' }, `${found.length} ${found.length === 1 ? 'track' : 'tracks'}${start ? ', closest first' : ''}. Distances are in a straight line.`),
       ...(city.partial ? [el('p', { class: 'notice' }, `This list is not complete. It has only the tracks that clubs use. More tracks in ${city.name} come later.`)] : []),
       ...found.slice(0, shown).map(trackCard),
