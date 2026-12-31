@@ -1,0 +1,15 @@
+name: Rabat
+region: Africa
+timezone: Africa/Casablanca
+center: { lat: 33.99, lon: -6.84 }
+radiusKm: 14
+zoom: 11
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: medina, name: Medina, lat: 34.026, lon: -6.836 }
+  - { id: hassan, name: Hassan, lat: 34.02, lon: -6.825 }
+  - { id: agdal, name: Agdal, lat: 34.0, lon: -6.85 }
+  - { id: hay-riad, name: Hay Riad, lat: 33.96, lon: -6.87 }
+  - { id: souissi, name: Souissi, lat: 33.975, lon: -6.83 }
+  - { id: locean, name: L’Océan, lat: 34.025, lon: -6.85 }
+  - { id: sale, name: Salé, lat: 34.038, lon: -6.8 }

@@ -1,0 +1,10 @@
+# Tracks in YMCAs, private clubs and other facilities. See docs/DATA-GUIDE.md before you edit this file.
+facilities:
+  - id: stade-leopold-sedar-senghor
+    name: Stade Léopold Sédar Senghor
+    lat: 14.74678
+    lon: -17.45192
+    size: full
+    setting: outdoor
+    access: unknown
+    source: https://www.openstreetmap.org/way/9490322

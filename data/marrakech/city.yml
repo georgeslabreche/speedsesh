@@ -1,0 +1,15 @@
+name: Marrakech
+region: Africa
+timezone: Africa/Casablanca
+center: { lat: 31.63, lon: -8.0 }
+radiusKm: 13
+zoom: 12
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: medina, name: Medina, lat: 31.629, lon: -7.986 }
+  - { id: gueliz, name: Guéliz, lat: 31.635, lon: -8.01 }
+  - { id: hivernage, name: Hivernage, lat: 31.622, lon: -8.008 }
+  - { id: agdal, name: Agdal, lat: 31.6, lon: -7.985 }
+  - { id: palmeraie, name: Palmeraie, lat: 31.67, lon: -7.96 }
+  - { id: sidi-youssef-ben-ali, name: Sidi Youssef Ben Ali, lat: 31.609, lon: -7.97 }
+  - { id: menara-airport, name: Menara Airport, lat: 31.6069, lon: -8.0363 }

@@ -1,0 +1,6 @@
+# Corrections to tracks.json. The key is the track id. These values replace the imported values.
+corrections:
+  osm-relation-6464193:
+    name: RKS Skra (Stara Skra)
+  osm-way-24924840:
+    name: OSiR Targówek (Polonez)
