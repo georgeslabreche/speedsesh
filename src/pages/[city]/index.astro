@@ -42,7 +42,7 @@ const payload = JSON.stringify({ id, city, groups, tracks, base }).replace(/</g,
       <div id="list"></div>
       <noscript>
         <p>Turn on JavaScript for the map and distances. These are the weekly sessions:</p>
-        <ul>{groups.map((g) => g.sessions.map((s) => <li><a href={g.website}>{g.name}</a>: {s.day}, {formatTime(s.time)}, {tracks.find((t) => t.id === s.tracks[0])?.name}</li>))}</ul>
+        <ul>{groups.map((g) => g.sessions.map((s) => <li><a href={`${base}/${id}/${g.id}/`}>{g.name}</a>: {s.day}, {formatTime(s.time)}, {tracks.find((t) => t.id === s.tracks[0])?.name}</li>))}</ul>
       </noscript>
     </section>
     <div class="map-wrap">

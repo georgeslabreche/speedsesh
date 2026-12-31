@@ -2,9 +2,9 @@
 import Base from '../layouts/Base.astro';
 import { loadCities } from '../lib/cities';
 import { FORM_ACTION, REQUESTS } from '../lib/contact';
+import { capital } from '../lib/labels';
 import { DAYS, REGIONS } from '../lib/schema';
 const cities = await loadCities();
-const capital = (word: string) => word[0].toUpperCase() + word.slice(1);
 ---
 <Base title="Contact Track Finder" description="Request a city, correct a track or a session, or add a running club.">
   <h1>Contact us</h1>

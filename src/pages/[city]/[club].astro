@@ -1,0 +1,84 @@
+---
+import Base from '../../layouts/Base.astro';
+import { loadCities } from '../../lib/cities';
+import { contactLink } from '../../lib/contact';
+import { ACCESS, SETTING, SIZE, VISITORS, capital, costText, directionsUrl, initials } from '../../lib/labels';
+import { DAYS } from '../../lib/schema';
+import { formatTime } from '../../lib/sessions';
+import { NETWORKS } from '../../lib/social';
+export async function getStaticPaths() {
+  return (await loadCities()).flatMap(({ id, city, groups, tracks }) =>
+    groups.map((group) => ({ params: { city: id, club: group.id }, props: { cityId: id, city, group, tracks, others: groups.filter((g) => g !== group) } })));
+}
+const { cityId, city, group, tracks, others } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+// The week starts on Monday.
+const order = (day: (typeof DAYS)[number]) => (DAYS.indexOf(day) + 6) % 7;
+const sessions = [...group.sessions].sort((a, b) => order(a.day) - order(b.day) || a.time.localeCompare(b.time));
+const venues = tracks.filter((t) => sessions.some((s) => s.tracks.includes(t.id)));
+const nameOf = (id: string) => venues.find((t) => t.id === id)!.name;
+const times = [...new Set(sessions.map((s) => `${capital(s.day)} at ${formatTime(s.time)}`))].join(', ');
+const profiles = NETWORKS.filter(({ id }) => group.social?.[id]);
+const about = JSON.stringify({
+  '@context': 'https://schema.org', '@type': 'SportsOrganization', name: group.name, sport: 'Running', url: group.website,
+  ...(group.logo && { logo: new URL(`${base}/logos/${group.logo.file}`, Astro.site).href }),
+  ...(profiles.length && { sameAs: profiles.map(({ id }) => group.social![id]) }),
+  areaServed: city.name,
+}).replace(/</g, '\\u003c');
+---
+<Base card={cityId} title={`${group.name}: track sessions in ${city.name}`} description={`${group.name} runs on a track in ${city.name}: ${times}. See the track, the workout and if visitors can join.`}>
+  <p><a href={`${base}/${cityId}/`}>All clubs and tracks in {city.name}</a></p>
+  <div class="club profile">
+    {group.logo
+      ? <img class="logo" src={`${base}/logos/${group.logo.file}`} alt={`Logo of ${group.name}`} width="96" height="96" style={group.logo.background && `background:${group.logo.background}`} />
+      : <span class="logo initials" aria-hidden="true">{initials(group.name)}</span>}
+    <div><h1>{group.name}</h1><p>Track sessions in {city.name}</p></div>
+  </div>
+  <div class="links">
+    <a class="directions" href={group.website} target="_blank" rel="noopener">Club website</a>
+    {profiles.length > 0 && <span class="social">{profiles.map(({ id, label, path }) => (
+      <a href={group.social![id]} target="_blank" rel="noopener" title={label} aria-label={`${group.name} on ${label}`}><svg viewBox="0 0 24 24" aria-hidden="true"><path d={path} /></svg></a>
+    ))}</span>}
+  </div>
+  <section class="day">
+    <h2>When they run</h2>
+    {sessions.map((s) => (
+      <article class="card">
+        <p class="time">{capital(s.day)}, {formatTime(s.time)}</p>
+        <h3>{s.workout}</h3>
+        <p>{s.tracks.map(nameOf).join(' or ')}</p>
+        {s.tracks.length > 1 && <p class="notice">The venue changes. Ask the club before you travel.</p>}
+        {s.note && <p>{s.note}</p>}
+      </article>
+    ))}
+    <p class="check">Schedules change. Please check the <a href={group.website} target="_blank" rel="noopener">{group.name} website</a> before you go.</p>
+  </section>
+  <section class="day">
+    <h2>Can I join?</h2>
+    <p class={`badge ${group.visitors}`}>{VISITORS[group.visitors]}</p>
+    {group.visitorNote && <p>{group.visitorNote}</p>}
+    <p>{costText(group.cost)}</p>
+  </section>
+  <section class="day">
+    <h2>Where they run</h2>
+    {venues.map((t) => (
+      <article class="card">
+        <h3>{t.name}</h3>
+        <p class="tags"><span class={t.access}>{ACCESS[t.access]}</span><span>{SETTING[t.setting]}</span><span>{SIZE[t.size]}</span></p>
+        {t.address && <p>{t.address}</p>}
+        {t.accessNote && <p>{t.accessNote}</p>}
+        {t.notice && <p class="notice">{t.notice}</p>}
+        {t.website && <p><a href={t.website} target="_blank" rel="noopener">Website of the track</a></p>}
+        <a class="directions" href={directionsUrl(t)} target="_blank" rel="noopener" aria-label={`Get directions to ${t.name}`}>Get directions</a>
+      </article>
+    ))}
+  </section>
+  {others.length > 0 && (
+    <section class="day">
+      <h2>Other clubs in {city.name}</h2>
+      <ul class="others">{others.map((g) => <li><a href={`${base}/${cityId}/${g.id}/`}>{g.name}</a></li>)}</ul>
+    </section>
+  )}
+  <p class="meta">This page is by Track Finder, not by the club. We checked it on {group.lastChecked}. <a href={group.source} target="_blank" rel="noopener">Source</a>. <a href={contactLink(base, 'correction', { city: cityId, name: group.name, id: group.id })}>Send a correction</a>.</p>
+  <script type="application/ld+json" is:inline set:html={about} />
+</Base>
