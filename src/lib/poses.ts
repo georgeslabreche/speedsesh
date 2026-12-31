@@ -40,10 +40,20 @@ function limping(r: Runner): Pose {
   };
 }
 
+const ON_YOUR_MARKS: Pose = {
+  head: [7, -11], neck: [3, -10.5], hip: [-7.5, -7.5], kneeA: [-1.5, -4.5], footA: [-7, -1], kneeB: [-7, -1], footB: [-12, -1.5],
+  elbowA: [2.5, -5.5], handA: [3, 0], elbowB: [4, -5.5], handB: [4.5, 0],
+};
+const SET: Pose = {
+  head: [8.3, -9.5], neck: [4.2, -11], hip: [-6, -14], kneeA: [-2, -8], footA: [-7, -1], kneeB: [-9, -7.5], footB: [-12, -1.5],
+  elbowA: [3.2, -5.5], handA: [3, 0], elbowB: [4.5, -5.5], handB: [4.5, 0],
+};
+
 export function poseOf(r: Runner, id: number, time: number): Pose {
   let pose = running(r, id);
   if (r.celebrates) Object.assign(pose, { elbowA: [-4, -29], handA: [-6, -36], elbowB: [6, -29], handB: [8, -36] });
   if (r.limp > 0) pose = mix(pose, limping(r), r.limp);
+  if (r.crouch > 0) pose = mix(pose, mix(ON_YOUR_MARKS, SET, r.set), r.crouch);
   return r.reaction > 0 ? mix(pose, finaleOf(r.finale).pose(time), r.reaction) : pose;
 }
 
