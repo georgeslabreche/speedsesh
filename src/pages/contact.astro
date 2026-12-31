@@ -58,7 +58,7 @@ const cities = await loadCities();
     const form = document.getElementById('contact') as HTMLFormElement;
     const field = (name: string) => form.elements.namedItem(name) as HTMLInputElement | HTMLSelectElement;
     const query = new URLSearchParams(location.search);
-    for (const name of ['request', 'city', 'name', 'id']) {
+    for (const name of ['request', 'city', 'name', 'id', 'new_city']) {
       const value = query.get(name);
       const input = field(name);
       if (value && (!(input instanceof HTMLSelectElement) || [...input.options].some((o) => o.value === value))) input.value = value;

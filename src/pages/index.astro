@@ -16,15 +16,53 @@ const count = (n: number, word: string) => `${n} ${word}${n === 1 ? '' : 's'}`;
     </div>
     <Race />
   </section>
+  <label class="search" id="search" hidden>Search for a city
+    <input type="search" placeholder="City or neighborhood" autocomplete="off" autocapitalize="words" spellcheck="false" enterkeyhint="go" maxlength="100" />
+  </label>
+  <div id="results">
   {REGIONS.map((region) => ({ region, list: cities.filter((c) => c.city.region === region) })).filter(({ list }) => list.length).map(({ region, list }) => (
     <section class="region">
       <h2>{region}</h2>
       <ul class="cities">
         {list.map(({ id, city, groups, tracks }) => (
-          <li><a class="city" href={`${base}/${id}/`}><strong>{city.name}</strong><span>{groups.length > 0 && <b class="clubs">{count(groups.length, 'club')}</b>} <b class="tracks">{count(tracks.length, 'track')}</b></span></a></li>
+          <li data-id={id} data-areas={JSON.stringify(city.areas.map((a) => a.name))}><a class="city" href={`${base}/${id}/`}><strong>{city.name}</strong><span>{groups.length > 0 && <b class="clubs">{count(groups.length, 'club')}</b>} <b class="tracks">{count(tracks.length, 'track')}</b></span></a></li>
         ))}
       </ul>
     </section>
   ))}
-  <p class="missing">Is your city not here? <a href={contactLink(base, 'city')}>Request a city</a>.</p>
+  <p class="missing"><span id="missing" role="status">Is your city not here?</span> <a id="request" href={contactLink(base, 'city')}>Request a city</a></p>
+  </div>
+  <script>
+    import { contactLink } from '../lib/contact';
+    import { searchCities } from '../lib/search';
+    const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+    const search = document.getElementById('search')!;
+    const input = search.querySelector('input')!;
+    const results = document.getElementById('results')!;
+    const missing = document.getElementById('missing')!;
+    const request = document.getElementById('request') as HTMLAnchorElement;
+    const items = [...results.querySelectorAll<HTMLLIElement>('li')];
+    const cities = items.map((li) => ({ id: li.dataset.id!, name: li.querySelector('strong')!.textContent!, areas: JSON.parse(li.dataset.areas!) as string[] }));
+    const update = () => {
+      const text = input.value.trim();
+      const found = new Set(searchCities(cities, text));
+      items.forEach((li) => { li.hidden = !found.has(li.dataset.id!); });
+      results.querySelectorAll<HTMLElement>('.region').forEach((region) => { region.hidden = !region.querySelector('li:not([hidden])'); });
+      results.classList.toggle('searching', text !== '');
+      missing.textContent = found.size ? 'Is your city not here?' : `We do not have “${text}” yet.`;
+      request.textContent = found.size ? 'Request a city' : 'Request this city';
+      request.href = contactLink(base, 'city', found.size ? {} : { new_city: text });
+    };
+    input.addEventListener('input', () => {
+      update();
+      // On a phone the keyboard hides the lower half of the screen, so the field moves to the top.
+      if (input.value && matchMedia('(max-width: 40rem)').matches) search.scrollIntoView();
+    });
+    input.addEventListener('keydown', (event) => {
+      if (event.key === 'Enter' && !event.isComposing && input.value.trim()) results.querySelector<HTMLAnchorElement>('li:not([hidden]) a')?.click();
+    });
+    // The browser can put the text back when the visitor returns to this page.
+    addEventListener('pageshow', update);
+    search.hidden = false;
+  </script>
 </Base>
