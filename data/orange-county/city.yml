@@ -1,0 +1,20 @@
+name: Orange County
+region: United States
+timezone: America/Los_Angeles
+center: { lat: 33.67, lon: -117.80 }
+radiusKm: 33
+zoom: 10
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: center, name: County center, lat: 33.67, lon: -117.80 }
+  - { id: irvine, name: Irvine, lat: 33.6846, lon: -117.8265 }
+  - { id: costa-mesa, name: Costa Mesa, lat: 33.6638, lon: -117.9047 }
+  - { id: newport-beach, name: Newport Beach, lat: 33.6170, lon: -117.9290 }
+  - { id: huntington-beach, name: Huntington Beach, lat: 33.6595, lon: -117.9988 }
+  - { id: santa-ana, name: Santa Ana, lat: 33.7455, lon: -117.8677 }
+  - { id: anaheim, name: Anaheim, lat: 33.8353, lon: -117.9145 }
+  - { id: fullerton, name: Fullerton, lat: 33.8704, lon: -117.9242 }
+  - { id: laguna-beach, name: Laguna Beach, lat: 33.5427, lon: -117.7854 }
+  - { id: mission-viejo, name: Mission Viejo, lat: 33.6000, lon: -117.6720 }
+  - { id: san-clemente, name: San Clemente, lat: 33.4270, lon: -117.6120 }
+  - { id: airport, name: John Wayne Airport (SNA), lat: 33.6762, lon: -117.8675 }
