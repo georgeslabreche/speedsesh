@@ -39,12 +39,13 @@ main.home { max-width: 70rem; }
 .figure path { fill: none; stroke-linecap: round; stroke-linejoin: round; }
 .figure .outline { stroke: #18211e; stroke-width: 4.6; }
 .figure .body { stroke: var(--kit); stroke-width: 2.6; }
-.figure circle { fill: var(--kit); stroke: #18211e; stroke-width: 1; }
+.figure circle, .figure ellipse { fill: var(--kit); stroke: #18211e; stroke-width: 1; }
 .figure .hair { stroke: #18211e; stroke-width: 1.7; }
 .figure .bun { fill: #18211e; }
 .figure .drop { stroke: none; fill: #fff; }
 .figure .dust { fill: #f0d3b8; }
 .figure .burst { fill: #ffd23f; stroke: #18211e; stroke-width: 0.7; }
+.figure .splat { fill: #c9d94a; }
 .figure .vomit { fill: #c9d94a; stroke: #18211e; stroke-width: 0.4; }
 .figure .tear { fill: #bfe9ff; stroke: #18211e; stroke-width: 0.5; }
 .hero h1 { font-size: clamp(2.25rem, 6vw, 3.75rem); }

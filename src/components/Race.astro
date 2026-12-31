@@ -40,7 +40,7 @@ const start = (n: number, cx: number, from: number) => {
     const g = document.createElementNS('http://www.w3.org/2000/svg', 'g');
     g.setAttribute('class', 'figure');
     g.style.setProperty('--kit', color);
-    g.innerHTML = `<path class="outline"/><path class="body"/><g class="head"><circle r="3.6"/>${hair}</g>${'<circle class="drop"/>'.repeat(DROPS)}`;
+    g.innerHTML = `<path class="outline"/><path class="body"/><g class="head"><circle r="3.6"/>${hair}</g>${'<ellipse class="drop"/>'.repeat(DROPS)}`;
     const [outline, body] = g.querySelectorAll('path');
     return { g, outline, body, head: g.querySelector('.head')!, drops: [...g.querySelectorAll('.drop')] };
   });
@@ -62,7 +62,8 @@ const start = (n: number, cx: number, from: number) => {
       drops.forEach((el, i) => {
         const drop = visible[i];
         el.setAttribute('class', `drop ${drop?.kind ?? ''}`);
-        el.setAttribute('r', String(drop?.r ?? 0));
+        el.setAttribute('rx', String(drop?.r ?? 0));
+        el.setAttribute('ry', String((drop?.r ?? 0) * (drop?.flat ?? 1)));
         if (!drop) return;
         el.setAttribute('cx', drop.x.toFixed(1));
         el.setAttribute('cy', drop.y.toFixed(1));

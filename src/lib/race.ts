@@ -211,6 +211,8 @@ export type Runner = {
   place: number;
   /** How much the runner shows the reaction to the result, from 0 to 1. */
   reaction: number;
+  /** Seconds after the runner stops. It is negative before that. */
+  sinceStop: number;
   celebrates: boolean;
   injured: boolean;
   finale: FinaleName;
@@ -315,7 +317,7 @@ export function runnersAt(race: Race, next: Race, time: number): Runner[] {
     const injured = slot === race.injuredSlot;
     const sinceInjury = injured ? t - INJURY_TIME : -1;
     const finish = finishOf(race, slot);
-    const state = { place, injured, finale: race.finales[place], sinceInjury, heading: 1 as 1 | -1, reaction: 0, celebrates: false, limp: 0, blast: 0 };
+    const state = { place, injured, finale: race.finales[place], sinceInjury, heading: 1 as 1 | -1, reaction: 0, sinceStop: -1, celebrates: false, limp: 0, blast: 0 };
 
     if (t < finish.time) {
       if (sinceInjury <= 0) {
@@ -352,6 +354,7 @@ export function runnersAt(race: Race, next: Race, time: number): Runner[] {
       speed: walk > 0 ? (walks ? 0.45 : 0) : (injured ? 0.6 : 1) * (1 - after / brake),
       heading: walks && to < from ? -1 : after === brake && walk < 0 ? facing(race, place) : 1,
       reaction: smooth(brake, brake + POSE_TIME, t - finish.time) * (1 - smooth(0, 0.7, walk)),
+      sinceStop: t - finish.time - brake,
       celebrates: place === 0 && walk < 0,
       limp: injured ? 1 - smooth(LINE_UP_TIME - 1, LINE_UP_TIME, walk) : 0,
     };

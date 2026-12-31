@@ -53,8 +53,17 @@ export const bodyPath = (p: Pose) =>
   line(p.neck, p.hip) + line(p.hip, p.kneeA, p.footA) + line(p.hip, p.kneeB, p.footB) + line(p.neck, p.elbowA, p.handA) + line(p.neck, p.elbowB, p.handB);
 
 /** Tears, breath, vomit, dust, and the burst at the moment of the injury. */
-export type Drop = { kind: Effect | 'burst' | 'dust'; x: number; y: number; r: number; opacity: number };
-export const DROPS = 7;
+export type Drop = { kind: Effect | 'splat' | 'burst' | 'dust'; x: number; y: number; r: number; /** Height divided by width. */ flat?: number; opacity: number };
+export const DROPS = 10;
+const VOMIT = { drops: 7, speed: 1.8 };
+/** Number of drops of vomit that are on the ground. */
+export function landed(r: Runner, time: number): number {
+  const { drops, speed } = VOMIT;
+  const every = 1 / (speed * drops);
+  let count = 0;
+  for (let left = Math.ceil((time - r.sinceStop) / every) * every; left + 1 / speed <= time; left += every) if (retch(left) > 0.3) count++;
+  return count;
+}
 export function dropsOf(r: Runner, pose: Pose, time: number): Drop[] {
   const burst = r.sinceInjury / 0.7;
   if (burst > 0 && burst < 1) {
@@ -71,16 +80,23 @@ export function dropsOf(r: Runner, pose: Pose, time: number): Drop[] {
     });
   }
   const { effect } = finaleOf(r.finale);
-  if (r.reaction < 1 || !effect) return [];
   const [x, y] = pose.head;
   if (effect === 'vomit') {
-    return Array.from({ length: DROPS }, (_, i) => {
-      const age = (time * 1.8 + i / DROPS) % 1;
+    // The splat grows with each drop that lands, and fades when the runner goes back to the start.
+    const size = Math.sqrt(landed(r, time));
+    const splat = [[0, 0.8, 1.3], [-1.35, 1.4, 0.6], [1.3, 0.2, 0.7]].map(([side, y, width]): Drop => (
+      { kind: 'splat', x: 22 + side * size, y, r: size * width, flat: 0.34, opacity: r.reaction }
+    ));
+    const drops = Array.from({ length: VOMIT.drops }, (_, i): Drop => {
+      const age = (time * VOMIT.speed + i / VOMIT.drops) % 1;
+      const left = time - age / VOMIT.speed;
       // A drop that left the mouth during the pause is not visible.
-      const strength = retch(time - age / 1.8);
-      return { kind: effect, x: x + 4 + age * (7 + (i % 3)), y: y + 2 - age * 3 + age * age * (2 - y), r: 1.5 + age * 0.9, opacity: strength > 0.3 ? 1 : 0 };
+      const visible = r.reaction === 1 && left >= time - r.sinceStop && retch(left) > 0.3;
+      return { kind: effect, x: x + 4 + age * (7 + (i % 3)), y: y + 2 - age * 3 + age * age * (2 - y), r: 1.5 + age * 0.9, opacity: visible ? 1 : 0 };
     });
+    return [...splat, ...drops];
   }
+  if (r.reaction < 1 || !effect) return [];
   // A runner with the head up breathes up. A runner who bends over breathes forward.
   const bent = r.finale === 'gasp';
   return Array.from({ length: DROPS }, (_, i) => {
