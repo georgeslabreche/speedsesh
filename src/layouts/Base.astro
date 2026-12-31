@@ -39,7 +39,7 @@ const address = new URL(Astro.url.pathname, Astro.site);
     <main class:list={[{ wide, home }]}><slot /></main>
     <footer>
       <p>Track locations © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, with public track facts from <a href="https://data.cityofnewyork.us/d/9ned-hmak">NYC Parks</a>.</p>
-      <p>Club names and logos belong to the clubs. Track Finder is not affiliated with them. A club can <a href={contactLink(base, 'club')}>request a change or removal</a>.</p>
+      <p>Club names and logos belong to the clubs. Track Finder is not affiliated with them. A club can <a href={contactLink(base, 'club')}>ask us to update its information</a>.</p>
       <p><a href="https://github.com/georgeslabreche/track-finder">Source code and data</a></p>
     </footer>
   </body>
