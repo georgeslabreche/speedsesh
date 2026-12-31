@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { INJURED, VICTORY } from './finales';
+import { landed } from './poses';
 import { FINISH, HALF_TURN, RUNNERS, cycleOf, newRace, pointOnTrack, runnersAt, standings, startAngle, type Race } from './race';
 
 /** Repeatable random numbers. */
@@ -87,6 +88,15 @@ describe('race', () => {
       expect(new Set(race.finales).size).toBe(RUNNERS);
     }
     expect(new Set(races.map((race) => race.finales[0])).size).toBeGreaterThan(4);
+  });
+  it('makes the splat larger and never smaller while a runner throws up', () => {
+    const race = races.find((r) => r.finales.includes('throwUp'))!;
+    const place = race.finales.indexOf('throwUp');
+    const sizes = times(0.1, race).map((t) => ({ t, r: runnersAt(race, races[0], t)[standings(race)[place]] }))
+      .filter(({ r }) => r.reaction === 1).map(({ t, r }) => landed(r, t));
+    expect(sizes[0]).toBeLessThan(8);
+    expect(sizes.at(-1)!).toBeGreaterThan(sizes[0] + 10);
+    expect(sizes).toEqual([...sizes].sort((a, b) => a - b));
   });
   it('uses different places for the reactions, and the figures do not overlap', () => {
     const spots = races.map((race) => race.stops.map((stop) => pointOnTrack(stop.distance, stop.lane)));
