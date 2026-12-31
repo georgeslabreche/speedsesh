@@ -19,6 +19,8 @@ groups:
   - id: sports-montreal
     name: "Sports Montréal Club de course"
     website: "https://www.sportsmontreal.com/"
+    social: { instagram: https://www.instagram.com/sports_montreal/ }
+    logo: { file: sports-montreal.png, source: "https://www.instagram.com/sports_montreal/" }
     visitors: unknown
     visitorNote: "You sign up online for the full session of weeks. The minimum age is 15."
     cost: "$131 to $148 for the winter session"

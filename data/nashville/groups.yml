@@ -19,6 +19,8 @@ groups:
   - id: tardigrade-training-club
     name: "Tardigrade Training Club"
     website: "https://hardwinadventures.com/tardigrade"
+    social: { instagram: https://www.instagram.com/hardwinadventures/ }
+    logo: { file: tardigrade-training-club.png, source: "https://www.instagram.com/hardwinadventures/" }
     visitors: welcome
     visitorNote: "Anyone can join at any time. Send an email to HardWin Adventures to join."
     cost: "Free"

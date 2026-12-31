@@ -3,6 +3,8 @@ groups:
   - id: new-balance-run-club-warsaw
     name: New Balance Run Club Warsaw
     website: https://bieganie.pl/newsy/new-balance-run-club-zmienia-lokalizacje-czwartkowych-treningow/
+    social: { instagram: https://www.instagram.com/newbalancerunclub/ }
+    logo: { file: new-balance-run-club-warsaw.png, source: "https://www.instagram.com/newbalancerunclub/" }
     visitors: welcome
     visitorNote: The training is open to all and runners from other cities are welcome. The July 2026 notice asks runners to register in a form.
     cost: Free

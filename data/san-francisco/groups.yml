@@ -20,7 +20,8 @@ groups:
   - id: unseen-run-club
     name: Unseen Run Club
     website: https://www.strava.com/clubs/unseenrc
-    social: { strava: https://www.strava.com/clubs/unseenrc }
+    social: { instagram: https://www.instagram.com/unseenrunclub/, strava: https://www.strava.com/clubs/unseenrc }
+    logo: { file: unseen-run-club.png, source: "https://www.instagram.com/unseenrunclub/" }
     visitors: welcome
     visitorNote: The club says that it welcomes "all paces, all bodies, and all stories."
     source: https://www.strava.com/clubs/unseenrc

@@ -21,6 +21,7 @@ groups:
     name: Manayunk Running Club
     website: https://www.instagram.com/manayunkrunclub/
     social: { instagram: https://www.instagram.com/manayunkrunclub/ }
+    logo: { file: manayunk-running-club.png, source: "https://www.instagram.com/manayunkrunclub/" }
     visitors: welcome
     visitorNote: The club says "No sign-up, just show up."
     source: https://www.instagram.com/manayunkrunclub/

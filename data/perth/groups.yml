@@ -6,6 +6,7 @@ groups:
     social:
       instagram: https://www.instagram.com/frontrunnerperformance/
       strava: https://www.strava.com/clubs/27246
+    logo: { file: front-runner-performance-squad.png, source: "https://www.instagram.com/frontrunnerperformance/" }
     visitors: members
     visitorNote: "A coached squad for committed runners and triathletes aged 16 and over. Contact the squad before you go."
     source: https://frontrunnersports.com.au/front-runner-advanced/

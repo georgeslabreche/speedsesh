@@ -6,6 +6,7 @@ groups:
     social:
       instagram: https://www.instagram.com/phanosamsterdam/
       facebook: https://www.facebook.com/Phanos.amsterdam/
+    logo: { file: phanos.png, source: "https://www.instagram.com/phanosamsterdam/" }
     visitors: welcome
     visitorNote: New athletes can train three times for free. Fill in the form on the website to plan the first session.
     source: https://www.phanos.amsterdam/wegatletiek/

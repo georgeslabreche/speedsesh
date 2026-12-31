@@ -22,6 +22,8 @@ groups:
   - id: night-terrors-run-crew
     name: "Night Terrors Run Crew"
     website: "https://opensports.ca/ntrc"
+    social: { instagram: https://www.instagram.com/nightterrorsrun/ }
+    logo: { file: night-terrors-run-crew.png, source: "https://www.instagram.com/nightterrorsrun/" }
     visitors: unknown
     visitorNote: "The crew helps runners of all abilities. Join the group on OpenSports to see each event."
     source: "https://opensports.ca/ntrc"

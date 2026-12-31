@@ -58,6 +58,7 @@ groups:
     name: Adult Track Club
     website: https://sweatpals.com/event/adult-track-club
     social: { instagram: https://www.instagram.com/adult_track_club/ }
+    logo: { file: adult-track-club.png, source: "https://www.instagram.com/adult_track_club/" }
     visitors: welcome
     visitorNote: Adults of all levels are welcome. Book on SweatPals.
     cost: Donation

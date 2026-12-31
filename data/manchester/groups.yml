@@ -7,6 +7,7 @@ groups:
       instagram: https://www.instagram.com/mancroadrunners/
       facebook: https://www.facebook.com/manchesterroadrunners
       strava: https://www.strava.com/clubs/ManchesterRoadRunners
+    logo: { file: manchester-road-runners.png, source: "https://www.instagram.com/mancroadrunners/" }
     visitors: unknown
     visitorNote: The website does not say if visitors can join. Ask the club before you come.
     cost: £4 at the door, cash or card

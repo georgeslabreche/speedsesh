@@ -3,7 +3,8 @@ groups:
   - id: heyrunning-taipei
     name: HeyRunning Taipei
     website: https://www.heyrunning.org/
-    social: { facebook: https://www.facebook.com/HeyRunningTaipei, strava: https://www.strava.com/clubs/1036343 }
+    social: { instagram: https://www.instagram.com/heyrunning_taipei/, facebook: https://www.facebook.com/HeyRunningTaipei, strava: https://www.strava.com/clubs/1036343 }
+    logo: { file: heyrunning-taipei.png, source: "https://www.instagram.com/heyrunning_taipei/" }
     visitors: welcome
     visitorNote: The group is open to runners of all levels and nationalities.
     cost: Free
@@ -19,6 +20,8 @@ groups:
   - id: mac-run-club
     name: MAC RUN CLUB
     website: https://www.heylo.com/event/556f0e29-a6f4-474c-a7e1-f07b0a06547e
+    social: { instagram: https://www.instagram.com/montreal.athletes.club/ }
+    logo: { file: mac-run-club.png, source: "https://www.instagram.com/montreal.athletes.club/" }
     visitors: unknown
     visitorNote: The session has groups for beginner, intermediate and advanced runners. Register on Heylo.
     source: https://www.heylo.com/event/556f0e29-a6f4-474c-a7e1-f07b0a06547e

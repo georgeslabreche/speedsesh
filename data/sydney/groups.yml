@@ -43,6 +43,7 @@ groups:
   - id: southside-masters
     name: "Southside Masters"
     website: https://southsidemasters.org.au/index.html
+    social: { instagram: https://www.instagram.com/southsidemasters/ }
     visitors: unknown
     visitorNote: "For runners and walkers of all ages. The races are handicapped."
     cost: "$5 a night. Membership is $10 a year."

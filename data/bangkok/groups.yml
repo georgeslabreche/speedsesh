@@ -4,6 +4,7 @@ groups:
     name: Seuxphen Running Team (ทีมเสือเผ่น)
     website: https://www.facebook.com/seuxphen/
     social: { instagram: https://www.instagram.com/seuxphen/, facebook: https://www.facebook.com/seuxphen/ }
+    logo: { file: seuxphen-running-team.png, source: "https://www.instagram.com/seuxphen/" }
     visitors: unknown
     visitorNote: The groups run from 4:30 to 8:00 minutes per kilometer.
     cost: Free
@@ -37,6 +38,7 @@ groups:
     name: Gluteus Maxbread
     website: https://www.instagram.com/gluteusmaxbread/
     social: { instagram: https://www.instagram.com/gluteusmaxbread/ }
+    logo: { file: gluteus-maxbread.png, source: "https://www.instagram.com/gluteusmaxbread/" }
     visitors: welcome
     visitorNote: Beginners can join. Each runner does the workout at their own pace.
     cost: Free

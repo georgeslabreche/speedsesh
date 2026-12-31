@@ -18,6 +18,7 @@ groups:
     name: Podistica Solidarietà
     website: https://www.podisticasolidarieta.it/
     social: { instagram: https://www.instagram.com/podisticasolidarieta/, x: https://x.com/podisticasolid }
+    logo: { file: podistica-solidarieta.png, source: "https://www.instagram.com/podisticasolidarieta/" }
     visitors: welcome
     visitorNote: Friends and runners from other clubs can join at any level. You need a federation membership or a medical certificate for competitive sport.
     cost: "The first three lessons are free. After that, a weekly plan with one or two track lessons is €25 a month."

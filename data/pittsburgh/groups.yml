@@ -37,6 +37,7 @@ groups:
     name: "Fleet Feet Pittsburgh Track Club"
     website: "https://www.fleetfeet.com/s/pittsburgh/runwithus/trackclub"
     social: { instagram: "https://www.instagram.com/fleetfeetpitt/", facebook: "https://www.facebook.com/FleetFeetPittsburgh/", x: "https://x.com/fleetfeetpitt" }
+    logo: { file: fleet-feet-pittsburgh-track-club.png, source: "https://www.instagram.com/fleetfeetpitt/" }
     visitors: unknown
     visitorNote: "The page is an open invitation to runners who want to become faster. It does not state a rule for visitors."
     source: "https://www.fleetfeet.com/s/pittsburgh/runwithus/trackclub"

@@ -4,6 +4,7 @@ groups:
     name: Atomic Track Club
     website: https://atomicpt.com/atomic-track-club
     social: { instagram: https://www.instagram.com/atomictrackclub/ }
+    logo: { file: atomic-track-club.png, source: "https://www.instagram.com/atomictrackclub/" }
     visitors: welcome
     visitorNote: All paces can come. The club says "just show up".
     cost: Free
