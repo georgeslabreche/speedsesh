@@ -1,0 +1,51 @@
+# Track run groups. See docs/DATA-GUIDE.md before you edit this file.
+groups:
+  - id: je-cours-a-rennes
+    name: Je Cours à Rennes
+    website: https://www.jecoursarennes.org/
+    social: { instagram: https://www.instagram.com/je_cours_a_rennes/ }
+    logo: { file: je-cours-a-rennes.png, source: "https://www.instagram.com/je_cours_a_rennes/" }
+    visitors: unknown
+    visitorNote: The website does not state a rule for visitors. Contact the club before you go.
+    source: https://www.jecoursarennes.org/lassociation
+    lastChecked: 2026-12-31
+    sessions:
+      - day: wednesday
+        time: "18:45"
+        tracks: [osm-relation-3224044]
+        workout: Group track session
+        note: Meet at the entrance of the track.
+
+  - id: rennes-running
+    name: Rennes Running
+    website: https://rennes-running.bzh/
+    social: { facebook: https://www.facebook.com/pages/category/Amateur-Sports-Team/Rennes-Running-427440590767793/ }
+    logo: { file: rennes-running.png, source: "https://rennes-running.bzh/" }
+    visitors: unknown
+    visitorNote: All levels can join and you do not need a federation license. Contact the club before you go.
+    source: https://rennes-running.bzh/entrainements/
+    lastChecked: 2026-12-31
+    sessions:
+      - day: tuesday
+        time: "19:00"
+        tracks: [osm-relation-3224044]
+        workout: Intervals after a warm-up in the park
+
+  - id: asmr-course-a-pied
+    name: ASMR Course à Pied
+    website: https://asmunicipauxrennesmetropole.fr/section/course-%C3%A0-pied
+    logo: { file: asmr-course-a-pied.png, source: "https://asmunicipauxrennesmetropole.fr/" }
+    visitors: members
+    visitorNote: Sports association of the city staff. Other runners can join for an extra €10.
+    cost: From €29 a year
+    source: https://asmunicipauxrennesmetropole.fr/section/course-%C3%A0-pied
+    lastChecked: 2026-12-31
+    sessions:
+      - day: tuesday
+        time: "18:00"
+        tracks: [osm-relation-3224044]
+        workout: Group training on the track, on the road and on trails
+      - day: thursday
+        time: "18:00"
+        tracks: [osm-relation-3224044]
+        workout: Group training on the track, on the road and on trails

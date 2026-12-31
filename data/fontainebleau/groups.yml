@@ -1,0 +1,31 @@
+# Track run groups. See docs/DATA-GUIDE.md before you edit this file.
+groups:
+  - id: pays-de-fontainebleau-athlesud-77
+    name: Pays de Fontainebleau AthléSud 77
+    website: https://pfathlesud77.com/
+    logo: { file: pays-de-fontainebleau-athlesud-77.png, source: "https://pfathlesud77.com/" }
+    visitors: unknown
+    visitorNote: The running and trail group is for everyone from age 16. The website does not state a rule for visitors. Contact the club before you go.
+    source: https://pfathlesud77.com/horaires-groupes/
+    lastChecked: 2026-12-31
+    sessions:
+      - day: wednesday
+        time: "19:00"
+        tracks: [osm-relation-4426076]
+        workout: Running and trail group
+        note: The group trains from the track stadium. Part of the session can be off the track. Ask the club about school holidays, because the schedule can change.
+
+  - id: avon-athletisme-club
+    name: Avon Athlétisme Club
+    website: https://www.avonathletismeclub.fr/
+    logo: { file: avon-athletisme-club.png, source: "https://www.avonathletismeclub.fr/", background: "#1b1b1f" }
+    visitors: unknown
+    visitorNote: The website does not state a rule for visitors. Contact the club before you go.
+    source: https://www.avonathletismeclub.fr/pages/s-inscrire/entrainements.html
+    lastChecked: 2026-12-31
+    sessions:
+      - day: thursday
+        time: "19:00"
+        tracks: [osm-relation-4426076]
+        workout: Group training for leisure and competition runners
+        note: The club website shows the schedule of the 2025-2026 season. Confirm the time with the club.

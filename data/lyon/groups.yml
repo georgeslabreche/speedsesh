@@ -1,0 +1,49 @@
+# Track run groups. See docs/DATA-GUIDE.md before you edit this file.
+groups:
+  - id: courir-a-lyon
+    name: Courir à Lyon
+    website: https://www.couriralyon.fr/
+    social: { instagram: https://www.instagram.com/couriralyon/, facebook: https://www.facebook.com/groups/couriralyon }
+    logo: { file: courir-a-lyon.png, source: "https://www.instagram.com/couriralyon/" }
+    visitors: welcome
+    visitorNote: The sessions are open to everyone at all levels.
+    cost: Free
+    source: https://www.couriralyon.fr/
+    lastChecked: 2026-12-31
+    sessions:
+      - day: saturday
+        time: "10:00"
+        tracks: [osm-relation-6632544]
+        workout: Intervals
+
+  - id: aaa-lyon
+    name: AAA Lyon
+    website: https://www.aaalyon.fr/
+    social: { instagram: https://www.instagram.com/aaalyon69/ }
+    logo: { file: aaa-lyon.png, source: "https://www.aaalyon.fr/" }
+    visitors: welcome
+    visitorNote: You can do one or two trial sessions with a signed waiver.
+    source: https://www.aaalyon.fr/en-savoir-plus/informations-sur-les-entrainements-154137
+    lastChecked: 2026-12-31
+    sessions:
+      - day: wednesday
+        time: "18:30"
+        tracks: [osm-relation-18677937]
+        workout: Short, fast intervals
+        note: Meet at the gates at 405 avenue Jean Jaurès. In July and August and in school holidays the club meets at Parc de Parilly instead.
+
+  - id: club-alpin-lyon-villeurbanne
+    name: Club Alpin Lyon-Villeurbanne
+    website: https://www.clubalpinlyon.fr/
+    social: { instagram: https://www.instagram.com/clubalpinlyonvilleurbanne/ }
+    logo: { file: club-alpin-lyon-villeurbanne.png, source: "https://www.instagram.com/clubalpinlyonvilleurbanne/" }
+    visitors: unknown
+    visitorNote: The website does not state a rule for visitors. Contact the club before you go.
+    source: https://www.clubalpinlyon.fr/sortie/trail-fractionne-piste-10554.html
+    lastChecked: 2026-12-31
+    sessions:
+      - day: tuesday
+        time: "19:00"
+        tracks: [osm-relation-6632544]
+        workout: Trail runner intervals in three levels
+        note: The club lists each session on its calendar. Look at the calendar before you go.

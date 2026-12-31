@@ -1,0 +1,12 @@
+name: Fontainebleau
+region: Europe
+timezone: Europe/Paris
+center: { lat: 48.4047, lon: 2.7016 }
+radiusKm: 7
+zoom: 12
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: chateau, name: Château de Fontainebleau, lat: 48.4021, lon: 2.7003 }
+  - { id: insead, name: INSEAD, lat: 48.4056, lon: 2.6853 }
+  - { id: fontainebleau-avon-station, name: Fontainebleau-Avon station, lat: 48.4163, lon: 2.7265 }
+  - { id: avon, name: Avon, lat: 48.41, lon: 2.722 }

@@ -1,0 +1,15 @@
+name: Marseille
+region: Europe
+timezone: Europe/Paris
+center: { lat: 43.2850, lon: 5.4000 }
+radiusKm: 11
+zoom: 12
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: vieux-port, name: Vieux-Port, lat: 43.2951, lon: 5.3744 }
+  - { id: saint-charles, name: Saint-Charles station, lat: 43.3027, lon: 5.3806 }
+  - { id: le-panier, name: Le Panier, lat: 43.2984, lon: 5.3687 }
+  - { id: la-joliette, name: La Joliette, lat: 43.3046, lon: 5.3668 }
+  - { id: castellane, name: Castellane, lat: 43.2857, lon: 5.3839 }
+  - { id: prado, name: Rond-Point du Prado, lat: 43.2722, lon: 5.3927 }
+  - { id: luminy, name: Luminy, lat: 43.2322, lon: 5.4378 }
