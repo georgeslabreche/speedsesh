@@ -58,12 +58,16 @@ export const READY = 2.4;
 /** The runners go down on their marks, lift their hips, push off, and rise during the first strides. */
 const MARKS = [0.1, 0.8] as const;
 const SET = [1.5, 1.8] as const;
-const PUSH_TIME = 0.28;
+const PUSH_TIME = 0.4;
 const RISE_TIME = 1.7;
 const SPRINT_TIME = 13;
-const SPEED_UP = 0.25;
+/** The runners get most of the first speed in about twice this time. */
+const SPEED_UP = 0.5;
+/** Each runner has a different start, from fast to slow. The differences go away between these times. */
+const STARTS = [0.28, 0.39, 0.5, 0.61, 0.72];
+const EVEN = [0.8, 4] as const;
 /** The group starts at this part of its final speed and becomes faster until this time. */
-const FIRST_SPEED = 0.86;
+const FIRST_SPEED = 0.8;
 const FULL_SPEED_AT = 11;
 const LINE_UP_TIME = 4;
 /** Time to go from the stop to the final pose. */
@@ -74,18 +78,14 @@ const HOLD = 5;
 /** Slot 0 is at the front, in the outer lane. The feet are immediately behind the start line. */
 const slotLane = (slot: number) => RUNNERS - slot;
 const slotDistance = (slot: number) => (startAngle(slotLane(slot)) / Math.PI) * HALF_TURN - 4;
-/** Distance of the group after a time, when the final speed is 1. */
-function build(t: number): number {
-  if (t < SPEED_UP) return (FIRST_SPEED * t * t) / (2 * SPEED_UP);
-  const u = Math.min(t, FULL_SPEED_AT) - SPEED_UP;
-  const span = FULL_SPEED_AT - SPEED_UP;
-  return FIRST_SPEED * (SPEED_UP / 2 + u) + ((1 - FIRST_SPEED) * u * u) / (2 * span) + Math.max(0, t - FULL_SPEED_AT);
+/** Distance of the group after a time, when the final speed is 1. The speed increases quickly at first and never decreases. */
+function build(t: number, speedUp = SPEED_UP): number {
+  const start = FIRST_SPEED * (t - speedUp * (1 - Math.exp(-t / speedUp)));
+  const u = Math.min(t, FULL_SPEED_AT);
+  return start + (1 - FIRST_SPEED) * ((u * u) / (2 * FULL_SPEED_AT) + t - u);
 }
-/** More distance from the push out of the crouch. Most of it comes in the first half second. */
-const PUSH = 18;
-const push = (t: number) => PUSH * (1 - Math.exp(-t / 0.4));
 /** Final speed of the group. */
-const PACE = (FINISH - slotDistance(0) - PUSH) / build(SPRINT_TIME);
+const PACE = (FINISH - slotDistance(0)) / build(SPRINT_TIME);
 
 /** An injury to the runner in the lead occurs before the finish line. After it, the runner limps and crosses the finish line at a fixed time. */
 const INJURY_TIME = 10.1;
@@ -138,6 +138,8 @@ export type Race = {
   /** The runners from front to back at the start. */
   order: number[];
   passes: Pass[];
+  /** Time that the runner in each slot takes to gain speed. */
+  starts: number[];
   /** Slot of the runner who leaves the line and takes the lead. A slot is a position at the start. */
   breakSlot: number;
   /** Slot of the runner who gets an injury. It is always the runner in the lead, who then finishes last. */
@@ -160,11 +162,15 @@ const lineAfter = once((passes: Pass[]) => passes.reduce(move, Array.from({ leng
 
 export function newRace(random: () => number = Math.random): Race {
   const pick = (count: number) => Math.floor(random() * count);
-  const order = Array.from({ length: RUNNERS }, (_, i) => i);
-  for (let i = RUNNERS - 1; i > 0; i--) {
-    const j = pick(i + 1);
-    [order[i], order[j]] = [order[j], order[i]];
-  }
+  const shuffle = (list: number[]) => {
+    const result = [...list];
+    for (let i = result.length - 1; i > 0; i--) {
+      const j = pick(i + 1);
+      [result[i], result[j]] = [result[j], result[i]];
+    }
+    return result;
+  };
+  const order = shuffle(Array.from({ length: RUNNERS }, (_, i) => i));
   const chance = random();
   const draw = (): Race => {
     const passes = PASS_TIMES.map(() => {
@@ -175,7 +181,7 @@ export function newRace(random: () => number = Math.random): Race {
     const breakSlot = lineAfter(passes)[RUNNERS - 3 + pick(3)];
     const injuredSlot = chance < INJURY_CHANCE ? breakSlot : null;
     const kick = injuredSlot === null && random() < 0.7 ? 1 + pick(RUNNERS - 2) : null;
-    return { order, passes, breakSlot, injuredSlot, kick, stops: [], finales: [] };
+    return { order, passes, starts: shuffle(STARTS), breakSlot, injuredSlot, kick, stops: [], finales: [] };
   };
   // Two passes can overlap in time. Draw again when one runner would go through a different runner.
   let race = draw();
@@ -189,7 +195,7 @@ const CLEARANCE = 8;
 /** True when no runner goes through a different runner, from the first line to the last straight. */
 function isClear(race: Race): boolean {
   const end = race.injuredSlot === null ? SPRINT_TIME - 2 : INJURY_TIME;
-  for (let t = 3; t < end; t += 0.05) {
+  for (let t = 1; t < end; t += 0.05) {
     const at = race.order.map((_, slot) => racing(race, slot, t)).map((r) => pointOnTrack(r.distance, r.lane));
     if (at.some((p, i) => at.slice(i + 1).some((q) => Math.hypot(p.x - q.x, p.y - q.y) <= CLEARANCE))) return false;
   }
@@ -256,7 +262,8 @@ function racing(race: Race, slot: number, t: number) {
   const position = lineAfter(race.passes).indexOf(slot);
   // After the start, the runners move to lane 1 and make one line.
   const merge = smooth(0.8, 2.9, t);
-  let distance = start + push(t) + PACE * build(t) + (inLine - start) * merge;
+  const ahead = (build(t, race.starts[slot]) - build(t)) * (1 - smooth(...EVEN, t));
+  let distance = start + PACE * (build(t) + ahead) + (inLine - start) * merge;
   let out = 0;
 
   // A runner who passes uses an outer lane and then goes back to lane 1.
@@ -336,7 +343,7 @@ export function runnersAt(race: Race, next: Race, time: number): Runner[] {
     if (t < finish.time) {
       if (sinceInjury <= 0) {
         const { from } = breakOf(race);
-        return { ...state, ...racing(race, slot, t), speed: Math.min(1, t / SPEED_UP), blast: slot === race.breakSlot ? smooth(from + 0.3, from + 1.5, t) : 0, crouch: smooth(...MARKS, time) * (1 - smooth(0, PUSH_TIME, t)), set: smooth(...SET, time), drive: smooth(0, 0.2, t) * (1 - smooth(0.3, RISE_TIME, t)) };
+        return { ...state, ...racing(race, slot, t), speed: 1 - Math.exp((-2 * t) / race.starts[slot]), blast: slot === race.breakSlot ? smooth(from + 0.3, from + 1.5, t) : 0, crouch: smooth(...MARKS, time) * (1 - smooth(0, (PUSH_TIME * race.starts[slot]) / SPEED_UP, t)), set: smooth(...SET, time), drive: smooth(0, 0.2, t) * (1 - smooth(0.3, RISE_TIME, t)) };
       }
       const at = racing(race, slot, INJURY_TIME);
       const speed = speedAt(race, slot, INJURY_TIME);

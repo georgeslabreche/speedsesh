@@ -59,6 +59,20 @@ describe('race', () => {
       expect(speeds).toEqual([...speeds].sort((a, b) => a - b));
     }
   });
+  it('gives each runner a different start', () => {
+    for (const race of races) {
+      const gains = race.order.map((id) => runnersAt(race, races[0], READY + 0.5)[id].distance - runnersAt(race, races[0], READY)[id].distance).sort((a, b) => a - b);
+      gains.slice(1).forEach((gain, i) => expect(gain - gains[i]).toBeGreaterThan(1));
+    }
+  });
+  it('has the runners gain speed after the start and keep it', () => {
+    for (const race of races) {
+      const front = race.order[0];
+      const at = (t: number) => runnersAt(race, races[0], READY + t)[front].distance;
+      const speeds = [0.1, 0.3, 0.6, 1, 1.5, 2].map((t) => at(t + 0.02) - at(t - 0.02));
+      speeds.slice(1).forEach((speed, i) => expect(speed).toBeGreaterThan(0.93 * speeds[i]));
+    }
+  });
   it('changes the order of the runners before one of them breaks away', () => {
     const line = (race: Race, t: number) => {
       const states = runnersAt(race, races[0], t);
