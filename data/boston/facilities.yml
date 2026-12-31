@@ -81,3 +81,30 @@ facilities:
     accessNote: City stadium that school teams use. Ask Boston Parks and Recreation when runners can use the track.
     address: East Boston Memorial Park, 143 Porter Street, Boston
     source: https://huntressassociates.com/east-boston-stadium/
+
+  - id: macdonald-stadium
+    name: Macdonald Stadium
+    lat: 42.4254
+    lon: -71.0757
+    size: full
+    setting: outdoor
+    access: public
+    accessNote: Malden High School and youth sports use the stadium. Look at the city website for the open hours.
+    surface: Rubber
+    lit: true
+    address: Pearl Street and Centre Street, Malden
+    website: https://maldenma.myrec.com/info/facilities/details.aspx?FacilityID=14696
+    source: https://maldenma.myrec.com/info/facilities/details.aspx?FacilityID=14696
+
+  - id: west-roxbury-education-complex
+    school: true
+    name: West Roxbury Education Complex
+    lat: 42.28266
+    lon: -71.17666
+    size: full
+    setting: outdoor
+    access: unknown
+    length: 400 m
+    lanes: 6
+    accessNote: School track. Ask if runners can use it.
+    source: https://www.openstreetmap.org/relation/19259625
