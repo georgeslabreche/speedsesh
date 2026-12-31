@@ -23,13 +23,3 @@ facilities:
     school: True
     source: "https://www.openstreetmap.org/node/13140737588"
 
-  - id: stratford-high-school
-    name: "Stratford High School"
-    lat: 36.19963
-    lon: -86.71828
-    size: unknown
-    setting: outdoor
-    access: unknown
-    address: "1800 Stratford Avenue, Nashville"
-    school: True
-    source: "https://www.openstreetmap.org/relation/8099550"

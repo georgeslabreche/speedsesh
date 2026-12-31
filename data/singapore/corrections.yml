@@ -1,20 +1,15 @@
-# Tracks that the clubs use. See docs/DATA-GUIDE.md before you edit this file.
-facilities:
-  - id: "bukit-gombak-stadium"
+# Corrections to tracks.json. The key is the track id. These values replace the imported values.
+corrections:
+  osm-relation-1685638:
     name: "Bukit Gombak Stadium"
-    lat: 1.3578
-    lon: 103.7532
     size: "full"
     setting: "outdoor"
     access: "public"
     source: "https://activesgcircle.gov.sg/facilities/bukit-gombak-stadium"
     website: "https://activesgcircle.gov.sg/facilities/bukit-gombak-stadium"
     accessNote: "An ActiveSG stadium. The stadium can close in bad weather or for events."
-
-  - id: "bedok-stadium"
+  osm-relation-9403692:
     name: "Bedok Stadium"
-    lat: 1.3261
-    lon: 103.9388
     size: "full"
     setting: "outdoor"
     access: "public"

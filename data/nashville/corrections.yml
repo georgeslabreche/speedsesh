@@ -1,0 +1,8 @@
+# Corrections to tracks.json. The key is the track id. These values replace the imported values.
+corrections:
+  osm-relation-8099550:
+    name: "Stratford High School"
+    setting: outdoor
+    address: "1800 Stratford Avenue, Nashville"
+    school: True
+    source: "https://www.openstreetmap.org/relation/8099550"

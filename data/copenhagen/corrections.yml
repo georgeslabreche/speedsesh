@@ -1,9 +1,7 @@
-# Tracks that the clubs use. See docs/DATA-GUIDE.md before you edit this file.
-facilities:
-  - id: sundby-idraetspark
+# Corrections to tracks.json. The key is the track id. These values replace the imported values.
+corrections:
+  osm-relation-3930926:
     name: Sundby Idrætspark
-    lat: 55.65006
-    lon: 12.6021
     size: full
     setting: outdoor
     access: public
@@ -12,12 +10,9 @@ facilities:
     address: "Englandsvej 61, København S"
     website: https://kulturogfritids.kk.dk/huse/sundby-idraetspark/baner-og-lokaler/loebebanen
     source: https://kulturogfritids.kk.dk/huse/sundby-idraetspark/baner-og-lokaler/loebebanen
-  - id: tarnby-stadion
+  osm-relation-3930927:
     name: Tårnby Stadion
-    lat: 55.6286
-    lon: 12.6107
     size: full
     setting: outdoor
-    access: unknown
     address: "Gemmas Allé 41, 2770 Kastrup"
     source: https://holdsport.net/klub/amager-atletik-club/hold/mellem-og-langdistance

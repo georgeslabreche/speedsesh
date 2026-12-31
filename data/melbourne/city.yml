@@ -4,7 +4,6 @@ timezone: Australia/Melbourne
 center: { lat: -37.8136, lon: 144.9631 }
 radiusKm: 20
 zoom: 11
-partial: true
 # Start points for a visitor who does not share a location. Coordinates are approximate.
 areas:
   - { id: center, name: "City center (CBD)", lat: -37.8136, lon: 144.9631 }

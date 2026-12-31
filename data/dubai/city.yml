@@ -4,7 +4,6 @@ timezone: Asia/Dubai
 center: { lat: 25.15, lon: 55.24 }
 radiusKm: 20
 zoom: 11
-partial: true
 # Start points for a visitor who does not share a location. Coordinates are approximate.
 areas:
   - { id: downtown, name: "Downtown Dubai", lat: 25.195, lon: 55.274 }

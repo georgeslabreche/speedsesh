@@ -4,7 +4,6 @@ timezone: America/Toronto
 center: { lat: 45.5089, lon: -73.5617 }
 radiusKm: 18
 zoom: 11
-partial: true
 # Start points for a visitor who does not share a location. Coordinates are approximate.
 areas:
   - { id: downtown, name: "Downtown", lat: 45.5017, lon: -73.57 }

@@ -4,7 +4,6 @@ timezone: Europe/London
 center: { lat: 54.5973, lon: -5.9301 }
 radiusKm: 10
 zoom: 12
-partial: true
 # Start points for a visitor who does not share a location. Coordinates are approximate.
 areas:
   - { id: center, name: City center, lat: 54.5973, lon: -5.9301 }

@@ -43,6 +43,6 @@ groups:
     sessions:
       - day: thursday
         time: "06:00"
-        tracks: [stratford-high-school]
+        tracks: [osm-relation-8099550]
         workout: "Track intervals or a time-based session"
         note: "The warm-up starts at 6:00 AM. The group goes for coffee and breakfast after the workout."

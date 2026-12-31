@@ -1,0 +1,7 @@
+# Corrections to tracks.json. The key is the track id. These values replace the imported values.
+corrections:
+  osm-way-499060505:
+    name: "Piste Dalbé-Viau"
+    setting: outdoor
+    address: "740 rue Esther-Blondin, Lachine"
+    source: "https://www.openstreetmap.org/way/499060505"

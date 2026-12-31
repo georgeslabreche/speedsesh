@@ -1,1 +1,304 @@
-{"tracks": []}
+{
+ "tracks": [
+  {
+   "id": "osm-relation-10174018",
+   "name": "Unnamed track",
+   "lat": 50.8824,
+   "lon": 4.411,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/10174018",
+   "lanes": 4
+  },
+  {
+   "id": "osm-relation-10177615",
+   "name": "Roelandsveld",
+   "lat": 50.84544,
+   "lon": 4.25641,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/10177615",
+   "surface": "polyurethaan",
+   "lanes": 6
+  },
+  {
+   "id": "osm-relation-10212028",
+   "name": "Unnamed track",
+   "lat": 50.92951,
+   "lon": 4.34437,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/10212028"
+  },
+  {
+   "id": "osm-relation-10372835",
+   "name": "Centre sportif ADEPS La Forêt de Soignes",
+   "lat": 50.80785,
+   "lon": 4.44355,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/10372835"
+  },
+  {
+   "id": "osm-relation-12386882",
+   "name": "Stade Verdonck",
+   "lat": 50.84623,
+   "lon": 4.31392,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/12386882",
+   "lanes": 6
+  },
+  {
+   "id": "osm-relation-13065392",
+   "name": "Track near NATO Sport Centre - Centre sportif de l'OTAN",
+   "lat": 50.88271,
+   "lon": 4.42624,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/13065392"
+  },
+  {
+   "id": "osm-relation-14039215",
+   "name": "Vrije Universiteit Brussel – Campus Etterbeek",
+   "lat": 50.82335,
+   "lon": 4.3944,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/14039215",
+   "school": true,
+   "lanes": 6,
+   "lit": true
+  },
+  {
+   "id": "osm-relation-1430673",
+   "name": "Parc du Cinquantenaire - Jubelpark",
+   "lat": 50.84259,
+   "lon": 4.39176,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/1430673",
+   "surface": "tartan"
+  },
+  {
+   "id": "osm-relation-1714095",
+   "name": "RSCA Athlétisme",
+   "lat": 50.82209,
+   "lon": 4.27308,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/1714095",
+   "lanes": 8
+  },
+  {
+   "id": "osm-relation-5595083",
+   "name": "Complexe Sportif Terdelt - Sportcomplex Terdelt",
+   "lat": 50.86696,
+   "lon": 4.39202,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/5595083",
+   "surface": "clay"
+  },
+  {
+   "id": "osm-relation-5710516",
+   "name": "Unnamed track",
+   "lat": 50.90787,
+   "lon": 4.442,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/5710516"
+  },
+  {
+   "id": "osm-relation-6459800",
+   "name": "Centre sportif de Neder-Over-Heembeek - Sportcentrum van Neder-Over-Heembeek",
+   "lat": 50.89932,
+   "lon": 4.3949,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/6459800",
+   "surface": "compacted"
+  },
+  {
+   "id": "osm-relation-9060581",
+   "name": "Stadion Drie Fonteinen",
+   "lat": 50.92195,
+   "lon": 4.41708,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/9060581"
+  },
+  {
+   "id": "osm-relation-9060736",
+   "name": "Stade Roi Baudouin - Koning Boudewijnstadion",
+   "lat": 50.89568,
+   "lon": 4.334,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/9060736",
+   "surface": "tartan",
+   "lanes": 9,
+   "lit": true
+  },
+  {
+   "id": "osm-relation-9060737",
+   "name": "Stade du Sippelberg - Sippelbergstadion",
+   "lat": 50.86096,
+   "lon": 4.3256,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/9060737",
+   "lanes": 6
+  },
+  {
+   "id": "osm-relation-9060738",
+   "name": "Unnamed track",
+   "lat": 50.89235,
+   "lon": 4.33484,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/9060738"
+  },
+  {
+   "id": "osm-relation-9060810",
+   "name": "Stade Fallon - Fallonstadion",
+   "lat": 50.84248,
+   "lon": 4.44518,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/9060810"
+  },
+  {
+   "id": "osm-relation-9274379",
+   "name": "Stade Adrien Bertelson - Stadion Adrien Bertelson",
+   "lat": 50.80858,
+   "lon": 4.32732,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/relation/9274379",
+   "lanes": 7
+  },
+  {
+   "id": "osm-way-101100413",
+   "name": "Track near L3",
+   "lat": 50.82581,
+   "lon": 4.39367,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/101100413"
+  },
+  {
+   "id": "osm-way-1137036988",
+   "name": "École maternelle Léopold Ier",
+   "lat": 50.87631,
+   "lon": 4.34616,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1137036988",
+   "school": true,
+   "surface": "tartan",
+   "lanes": 3
+  },
+  {
+   "id": "osm-way-1241324834",
+   "name": "Sint-Niklaasinstituut",
+   "lat": 50.81247,
+   "lon": 4.28614,
+   "size": "small",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/1241324834",
+   "school": true
+  },
+  {
+   "id": "osm-way-30994991",
+   "name": "Stade des Trois Tilleuls",
+   "lat": 50.80617,
+   "lon": 4.41163,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/30994991",
+   "surface": "clay"
+  },
+  {
+   "id": "osm-way-435986306",
+   "name": "International School of Brussels",
+   "lat": 50.7878,
+   "lon": 4.41617,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/435986306",
+   "school": true
+  },
+  {
+   "id": "osm-way-906700542",
+   "name": "European School Brussels II",
+   "lat": 50.85896,
+   "lon": 4.44401,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/906700542",
+   "school": true,
+   "surface": "acrylic",
+   "lit": true
+  },
+  {
+   "id": "osm-way-945193480",
+   "name": "Brussels American School",
+   "lat": 50.86492,
+   "lon": 4.48384,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/945193480",
+   "school": true
+  },
+  {
+   "id": "osm-way-966852627",
+   "name": "Piste finlandaise - Finse piste",
+   "lat": 50.86858,
+   "lon": 4.34413,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/966852627",
+   "surface": "woodchips",
+   "lanes": 1,
+   "lit": false
+  },
+  {
+   "id": "osm-way-97802173",
+   "name": "Sportcity",
+   "lat": 50.83133,
+   "lon": 4.45693,
+   "size": "full",
+   "setting": "outdoor",
+   "access": "unknown",
+   "source": "https://www.openstreetmap.org/way/97802173",
+   "lit": true
+  }
+ ]
+}

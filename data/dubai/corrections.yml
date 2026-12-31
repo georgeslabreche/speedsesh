@@ -1,0 +1,10 @@
+# Corrections to tracks.json. The key is the track id. These values replace the imported values.
+corrections:
+  osm-relation-9195851:
+    name: "Dubai Sports City Sports Park"
+    size: "full"
+    setting: "outdoor"
+    access: "private"
+    source: "https://uaeinform.com/dubai/dubai-sports-city-running-track"
+    address: "Dubai Sports City"
+    accessNote: "Runners pay a day fee or a membership. Ask for the opening hours before you go."

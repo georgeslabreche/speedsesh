@@ -14,7 +14,7 @@ groups:
     sessions:
       - day: thursday
         time: "18:45"
-        tracks: [es-marks-athletics-field]
+        tracks: [osm-relation-2321455]
         workout: "Intervals, for example 10 x 400 m"
         starts: "2027-01-07"
         note: "Meet near the change rooms. Runners from different Sydney groups join this session. The track is closed to the public until January 4, 2027. Ask the club for the first date in January."
@@ -35,7 +35,7 @@ groups:
     sessions:
       - day: wednesday
         time: "18:30"
-        tracks: [es-marks-athletics-field]
+        tracks: [osm-relation-2321455]
         workout: "Coached track session"
         starts: "2027-01-06"
         note: "Meet at the finish line of the track. The track is closed to the public until January 4, 2027. Ask the club for the first date in January."
@@ -51,6 +51,6 @@ groups:
     sessions:
       - day: thursday
         time: "18:05"
-        tracks: [sylvania-waters-athletics-track]
+        tracks: [osm-relation-14292401]
         workout: "Handicap races: 400 m or 800 m, and 3 km or 5 km"
         note: "Meet from 5:45 PM. This is a weekly race night and not a coached workout. There is no session on Christmas Day or New Year's Day."

@@ -12,7 +12,7 @@ groups:
     sessions:
       - day: wednesday
         time: "18:30"
-        tracks: [claude-robillard-indoor, dalbe-viau]
+        tracks: [claude-robillard-indoor, osm-way-499060505]
         workout: "Track workout"
         note: "Claude-Robillard is the winter track and Dalbé-Viau is the summer track. Ask the club when it changes."
 

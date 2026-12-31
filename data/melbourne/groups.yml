@@ -12,19 +12,19 @@ groups:
     sessions:
       - day: tuesday
         time: "05:45"
-        tracks: [george-knott-athletics-track]
+        tracks: [osm-relation-14022979]
         workout: "Intervals, fartlek or threshold work, 8 to 12 km"
         starts: "2027-01-05"
         note: "Meet at the start and finish line from 5:40 AM."
       - day: tuesday
         time: "18:00"
-        tracks: [george-knott-athletics-track]
+        tracks: [osm-relation-14022979]
         workout: "Intervals, fartlek, hills or tempo, 8 to 12 km"
         starts: "2027-01-05"
         note: "Meet in front of the clubrooms from 5:40 PM. In winter the session is on the track. During daylight saving time it can be in a park near the track."
       - day: thursday
         time: "18:00"
-        tracks: [george-knott-athletics-track]
+        tracks: [osm-relation-14022979]
         workout: "Speed session, 8 to 12 km"
         starts: "2027-01-07"
         note: "Meet in front of the clubrooms from 5:40 PM. The main session is on the track all year."
@@ -44,7 +44,7 @@ groups:
     sessions:
       - day: tuesday
         time: "06:00"
-        tracks: [sandringham-athletics-track]
+        tracks: [osm-relation-5861688]
         workout: "Track intervals and running drills"
       - day: tuesday
         time: "06:00"
@@ -66,7 +66,7 @@ groups:
     sessions:
       - day: wednesday
         time: "06:30"
-        tracks: [doncaster-athletics-track]
+        tracks: [osm-relation-13434443]
         workout: "Quality session: fartlek, Yasso 800s, intervals or tempo"
 
   - id: running-in-the-burbs
@@ -83,7 +83,7 @@ groups:
     sessions:
       - day: wednesday
         time: "18:30"
-        tracks: [central-reserve-athletics-track]
+        tracks: [osm-relation-13532872]
         workout: "Intervals, speed play or hills"
         season: { from: "10-01", to: "03-31" }
         note: "This is the summer venue. The dates of the season are approximate, because the website does not give them. In winter the session moves to a different place. Ask the club."

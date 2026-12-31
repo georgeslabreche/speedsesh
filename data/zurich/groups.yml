@@ -14,7 +14,7 @@ groups:
     sessions:
       - day: saturday
         time: "08:00"
-        tracks: [sihlhoelzli]
+        tracks: [osm-relation-1656672]
         workout: Track session
         starts: "2027-03-06"
         note: There is no track session in winter. The club says that it starts again in early March 2027, so confirm the first date. The club has the track until 9:15 AM.
@@ -33,7 +33,7 @@ groups:
     sessions:
       - day: monday
         time: "18:30"
-        tracks: [sihlhoelzli]
+        tracks: [osm-relation-1656672]
         workout: Intervals for runners with a 10K time of less than about 45 minutes
         season: { from: "04-01", to: "09-30" }
         note: The group is on the track in summer. The dates are approximate. In winter it is in the indoor hall at the same place. The session ends at 8:15 PM.

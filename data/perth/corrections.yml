@@ -1,23 +1,15 @@
-# Tracks that the clubs use. See docs/DATA-GUIDE.md before you edit this file.
-facilities:
-  - id: "wa-athletics-stadium"
+# Corrections to tracks.json. The key is the track id. These values replace the imported values.
+corrections:
+  osm-relation-14118774:
     name: "WA Athletics Stadium"
-    lat: -31.95028
-    lon: 115.78194
     size: "full"
     setting: "outdoor"
     access: "unknown"
     source: "https://en.wikipedia.org/wiki/Western_Australian_Athletics_Stadium"
     address: "Stephenson Avenue, Mount Claremont"
     accessNote: "Ask the club or the operator about access outside club sessions."
-
-  - id: "mcgillivray-oval"
+  osm-relation-14118707:
     name: "McGillivray Oval, UWA Sports Park"
-    lat: -31.95258
-    lon: 115.78828
-    size: "unknown"
-    setting: "outdoor"
-    access: "unknown"
     source: "https://www.uwatriathlonclub.com.au/training-sessions"
     address: "McGillivray Road, Mount Claremont"
-    accessNote: "The pin on the map is for the sports park. Ask the club or the operator about access outside club sessions."
+    accessNote: "Ask the club or the operator about access outside club sessions."

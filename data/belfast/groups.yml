@@ -16,7 +16,7 @@ groups:
     sessions:
       - day: wednesday
         time: "19:00"
-        tracks: [mary-peters-track]
+        tracks: [osm-way-466760855]
         workout: Track session
         note: Meet at 6:45 PM. The club is usually at this track and confirms each session on social media.
 
@@ -33,4 +33,4 @@ groups:
     source: https://olympiantriathlon.com/
     lastChecked: 2026-12-30
     sessions:
-      - { day: wednesday, time: "18:30", tracks: [mary-peters-track], workout: Coached track session, note: The session ends at 7:30 PM. }
+      - { day: wednesday, time: "18:30", tracks: [osm-way-466760855], workout: Coached track session, note: The session ends at 7:30 PM. }

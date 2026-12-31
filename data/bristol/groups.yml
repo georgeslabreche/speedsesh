@@ -12,7 +12,7 @@ groups:
     sessions:
       - day: tuesday
         time: "18:45"
-        tracks: [whitehall]
+        tracks: [osm-relation-2144366]
         workout: Endurance session
         note: The group warm-up starts at 6 PM.
 
@@ -30,11 +30,11 @@ groups:
     source: https://www.bristolandwestac.org/training
     lastChecked: 2026-12-30
     sessions:
-      - { day: monday, time: "18:15", tracks: [whitehall], workout: "Senior endurance, mixed ability", note: There is no session on bank holidays. }
-      - { day: wednesday, time: "19:00", tracks: [whitehall], workout: Middle distance endurance, note: The session ends at 8:30 PM. }
-      - { day: thursday, time: "18:30", tracks: [whitehall], workout: Women's endurance, note: The session ends at 8 PM. }
-      - { day: thursday, time: "19:15", tracks: [whitehall], workout: "Senior endurance, mixed ability", note: The warm-up starts at 7 PM. }
-      - { day: saturday, time: "10:30", tracks: [whitehall], workout: "5K and 1,500 m session", note: Arrive at 10:15 AM. }
+      - { day: monday, time: "18:15", tracks: [osm-relation-2144366], workout: "Senior endurance, mixed ability", note: There is no session on bank holidays. }
+      - { day: wednesday, time: "19:00", tracks: [osm-relation-2144366], workout: Middle distance endurance, note: The session ends at 8:30 PM. }
+      - { day: thursday, time: "18:30", tracks: [osm-relation-2144366], workout: Women's endurance, note: The session ends at 8 PM. }
+      - { day: thursday, time: "19:15", tracks: [osm-relation-2144366], workout: "Senior endurance, mixed ability", note: The warm-up starts at 7 PM. }
+      - { day: saturday, time: "10:30", tracks: [osm-relation-2144366], workout: "5K and 1,500 m session", note: Arrive at 10:15 AM. }
 
   - id: westbury-harriers
     name: Westbury Harriers
@@ -51,6 +51,6 @@ groups:
     sessions:
       - day: tuesday
         time: "19:00"
-        tracks: [yate-outdoor-sports-complex]
+        tracks: [osm-relation-15510902]
         workout: Senior track session
         note: The session runs all year, but not on bank holidays or in Christmas week. Book with RunTogether.

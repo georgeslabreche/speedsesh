@@ -13,7 +13,7 @@ groups:
     sessions:
       - day: tuesday
         time: "17:30"
-        tracks: [wa-athletics-stadium]
+        tracks: [osm-relation-14118774]
         workout: "VO2 max intervals"
 
   - id: uwa-triathlon-club
@@ -31,6 +31,6 @@ groups:
     sessions:
       - day: tuesday
         time: "17:30"
-        tracks: [mcgillivray-oval]
+        tracks: [osm-relation-14118707]
         workout: "VO2 max track intervals"
         note: "The session ends at 7 PM. There are no coached sessions on public holidays."

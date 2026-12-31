@@ -4,7 +4,6 @@ timezone: Europe/Brussels
 center: { lat: 51.2194, lon: 4.4025 }
 radiusKm: 10
 zoom: 12
-partial: true
 # Start points for a visitor who does not share a location. Coordinates are approximate.
 areas:
   - { id: center, name: City center (Grote Markt), lat: 51.2213, lon: 4.3997 }

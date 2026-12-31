@@ -29,7 +29,7 @@ groups:
     sessions:
       - day: tuesday
         time: "19:00"
-        tracks: [central-tech-stadium]
+        tracks: [osm-relation-2553020]
         workout: "Tuesday workout"
         note: "The location can change. The crew asks runners to check the location of the event on OpenSports."
 
@@ -46,7 +46,7 @@ groups:
     sessions:
       - day: wednesday
         time: "18:30"
-        tracks: [monarch-park-stadium]
+        tracks: [osm-way-931804341]
         workout: "Drills and intervals"
         season: { from: "11-01", to: "03-31" }
         note: "Winter only, in the stadium dome. The dates are approximate. The warm-up starts at 6:00 PM. In spring, summer and fall the crew meets on Tuesday at Riverdale Park East."
