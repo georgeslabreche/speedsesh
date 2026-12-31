@@ -59,8 +59,8 @@ export function laterSessions(groups: Group[], from: string, to: string, now?: M
     .sort((a, b) => (a.date + a.session.time).localeCompare(b.date + b.session.time));
 }
 
-export function formatTime(time: string, use24Hours = false): string {
-  if (use24Hours) return time;
+/** Time with AM or PM. The data files use 24-hour times. */
+export function formatTime(time: string): string {
   const [h, m] = time.split(':').map(Number);
   return `${h % 12 || 12}:${String(m).padStart(2, '0')} ${h < 12 ? 'AM' : 'PM'}`;
 }
