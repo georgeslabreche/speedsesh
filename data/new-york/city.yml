@@ -4,6 +4,7 @@ timezone: America/New_York
 center: { lat: 40.73, lon: -73.95 }
 radiusKm: 30
 zoom: 11
+publicFirst: true
 # Start points for a visitor who does not share a location. Coordinates are approximate.
 areas:
   - { id: midtown, name: Midtown Manhattan, lat: 40.7549, lon: -73.984 }

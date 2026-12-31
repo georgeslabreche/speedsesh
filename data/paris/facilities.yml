@@ -1,0 +1,77 @@
+# Tracks that are not in the import. See docs/DATA-GUIDE.md before you edit this file.
+facilities:
+  - id: centre-sportif-porte-de-la-muette
+    name: Stade de la Porte de la Muette
+    lat: 48.86448
+    lon: 2.26876
+    size: small
+    setting: outdoor
+    access: public
+    length: 196 m
+    lanes: 4
+    accessNote: Public city track. See the hours on the website.
+    address: 60 boulevard Lannes, 75016 Paris
+    website: https://www.paris.fr/lieux/piste-d-athletisme-de-la-porte-de-la-muette-20690
+    source: https://www.paris.fr/lieux/piste-d-athletisme-de-la-porte-de-la-muette-20690
+
+  - id: stade-georges-hebert
+    name: Stade Georges Hébert
+    lat: 48.84723
+    lon: 2.25765
+    size: small
+    setting: outdoor
+    access: public
+    length: 150 m
+    lanes: 3
+    accessNote: Public city track. See the hours on the website.
+    address: 10 boulevard Murat, 75016 Paris
+    website: https://www.paris.fr/lieux/piste-d-athletisme-georges-hebert-20687
+    source: https://www.paris.fr/lieux/piste-d-athletisme-georges-hebert-20687
+
+  - id: terrain-lagny
+    name: Terrain Lagny
+    lat: 48.84954
+    lon: 2.40187
+    size: small
+    setting: outdoor
+    access: public
+    length: 150 m
+    lanes: 4
+    accessNote: Public city track. See the hours on the website.
+    address: 19 rue de Lagny, 75020 Paris
+    website: https://www.paris.fr/lieux/piste-d-athletisme-lagny-20708
+    source: https://www.paris.fr/lieux/piste-d-athletisme-lagny-20708
+
+  - id: stade-nelson-mandela
+    name: Stade Nelson Mandela
+    lat: 48.92892
+    lon: 2.40123
+    size: full
+    setting: outdoor
+    access: unknown
+    length: 400 m
+    address: 2 rue Dulcie September, 93120 La Courneuve
+    source: https://equipements.sports.gouv.fr/explore/dataset/data-es/table/?q=E002I930270006
+
+  - id: ladoumegue-pagode
+    name: Centre Sportif Jules Ladoumègue, indoor track
+    lat: 48.89328
+    lon: 2.39616
+    size: full
+    setting: indoor
+    access: unknown
+    length: 300 m
+    address: 39 route des Petits Ponts, 75019 Paris
+    source: https://equipements.sports.gouv.fr/explore/dataset/data-es/table/?q=E008I751190003
+
+  - id: insep-joseph-maigrot
+    name: INSEP, Joseph Maigrot indoor track
+    lat: 48.83148
+    lon: 2.45056
+    size: full
+    setting: indoor
+    access: private
+    length: 340 m
+    accessNote: This is the national training center for French athletes.
+    address: 11 avenue du Tremblay, 75012 Paris
+    source: https://equipements.sports.gouv.fr/explore/dataset/data-es/table/?q=E007I751120061

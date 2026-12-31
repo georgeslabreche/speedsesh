@@ -7,8 +7,7 @@ export async function getStaticPaths() {
   return (await loadCities()).map((data) => ({ params: { city: data.id }, props: data }));
 }
 const { id, city, groups, tracks } = Astro.props;
-// Most cities have no official list of public tracks, so their list starts with all tracks.
-const startPublic = tracks.filter((t) => t.access === 'public').length >= 15;
+const startPublic = city.publicFirst;
 const use24Hours = city.region !== 'United States';
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const payload = JSON.stringify({ id, city, groups, tracks, base }).replace(/</g, '\\u003c');
