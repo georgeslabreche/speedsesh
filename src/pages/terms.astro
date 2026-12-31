@@ -1,0 +1,35 @@
+---
+import Base from '../layouts/Base.astro';
+import { contactLink } from '../lib/contact';
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+<Base title="Terms of use | Track Finder" description="The rules for the use of Track Finder, its text and its data.">
+  <h1>Terms of use</h1>
+  <p>Last updated December 30, 2026. One person runs Track Finder. If you use the site, you accept these terms.</p>
+
+  <h2>What you can do</h2>
+  <p>You can use the site for free to find tracks and clubs and to plan your runs. You can share links to any page. You can quote a short part of the text if you link to the page.</p>
+
+  <h2>What you must not do without written permission</h2>
+  <ul>
+    <li>Do not scrape, harvest or systematically extract content from the site, by hand or with a bot, a crawler, a script or an AI agent.</li>
+    <li>Do not use the content to train, fine-tune, test or supply data to an artificial intelligence or machine learning system.</li>
+    <li>Do not copy the club and session listings, in full or in large part, into another website, app, database or dataset.</li>
+    <li>Do not copy or republish the code, the design or the text.</li>
+    <li>Do not sell the content or put it behind a payment.</li>
+    <li>Do not go around a technical limit on access to the site.</li>
+  </ul>
+  <p>Search engines can index the site and show links and short extracts. An AI assistant can open a page when a person asks for it, if it gives a link to that page. For any other use, <a href={contactLink(base, 'other')}>ask for permission</a>.</p>
+
+  <h2>Rights in the content</h2>
+  <p>The code, the design, the text and the selection and arrangement of the club and session listings are © 2026 Track Finder. All rights are reserved, including the right to refuse text and data mining. Club names and logos belong to the clubs.</p>
+
+  <h2>Track data</h2>
+  <p>Track locations come from <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> and are available under the Open Database License. The terms above do not limit your rights under that license. Get the data from OpenStreetMap, which is made to supply it. Some New York City tracks come from <a href="https://opendata.cityofnewyork.us/">NYC Open Data</a>.</p>
+
+  <h2>Accuracy and access</h2>
+  <p>Schedules change and tracks close. Look at the website of the club before you go. A track on this site is not permission to enter. Obey signs and locked gates. The site comes without a warranty, and you run at your own risk.</p>
+
+  <h2>Changes</h2>
+  <p>We can change these terms. The date at the top shows the latest change.</p>
+</Base>
