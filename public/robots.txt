@@ -1,4 +1,4 @@
-# Terms of use: https://georges.fyi/track-finder/terms/
+# Terms of use: https://speedsesh.com/terms/
 # Scraping and AI training are not permitted without written permission.
 
 # Crawlers that collect data for AI training.
@@ -20,3 +20,5 @@ Disallow: /
 
 User-agent: *
 Allow: /
+
+Sitemap: https://speedsesh.com/sitemap.xml
