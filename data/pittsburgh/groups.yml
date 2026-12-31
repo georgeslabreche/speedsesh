@@ -1,0 +1,49 @@
+# Track run groups. See docs/DATA-GUIDE.md before you edit this file.
+groups:
+  - id: city-of-bridges-run-club
+    name: "City of Bridges Run Club"
+    website: "https://www.cityofbridgesrunclub.com/"
+    social: { instagram: "https://www.instagram.com/cityofbridgesrunclub/", facebook: "https://www.facebook.com/CityofBridgesRC/" }
+    logo: { file: "city-of-bridges-run-club.png", source: "https://www.cityofbridgesrunclub.com/" }
+    visitors: welcome
+    visitorNote: "Anyone can run with the club at any time of the year. Register for the run and accept the waiver. All paces are welcome."
+    cost: "Membership is $55 a year. You can run without a membership."
+    source: "https://www.cityofbridgesrunclub.com/group-runs"
+    lastChecked: 2026-12-30
+    sessions:
+      - day: monday
+        time: "18:30"
+        tracks: [schenley-oval]
+        workout: "Coached track workout"
+        season: { from: "03-01", to: "12-21" }
+        note: "The dates are approximate. In the winter months, Monday road runs of 3 and 5 miles replace the track workout. Check the club calendar before you go."
+
+  - id: pittsburgh-pharaoh-hounds
+    name: "Pittsburgh Pharaoh Hounds"
+    website: "https://www.pharaohhounds.org/"
+    logo: { file: "pittsburgh-pharaoh-hounds.png", source: "https://www.pharaohhounds.org/" }
+    visitors: welcome
+    visitorNote: "The club invites people who are interested to come to a weekly workout. It welcomes a variety of running levels."
+    source: "https://www.pharaohhounds.org/"
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "18:30"
+        tracks: [schenley-oval]
+        workout: "Workouts and easy runs in groups"
+        note: "The informal warm-up is from 6:00 to 6:30 PM. At 6:30 PM the group meets at the oval restrooms."
+
+  - id: fleet-feet-pittsburgh-track-club
+    name: "Fleet Feet Pittsburgh Track Club"
+    website: "https://www.fleetfeet.com/s/pittsburgh/runwithus/trackclub"
+    social: { instagram: "https://www.instagram.com/fleetfeetpitt/", facebook: "https://www.facebook.com/FleetFeetPittsburgh/", x: "https://x.com/fleetfeetpitt" }
+    visitors: unknown
+    visitorNote: "The page is an open invitation to runners who want to become faster. It does not state a rule for visitors."
+    source: "https://www.fleetfeet.com/s/pittsburgh/runwithus/trackclub"
+    lastChecked: 2026-12-30
+    sessions:
+      - day: wednesday
+        time: "18:30"
+        tracks: [schenley-oval]
+        workout: "Interval speed workout"
+        note: "Meet at the 100 m start area of the track."

@@ -1,0 +1,18 @@
+name: Pittsburgh
+region: United States
+timezone: America/New_York
+center: { lat: 40.4406, lon: -79.9759 }
+radiusKm: 12
+zoom: 12
+partial: true
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: downtown, name: "Downtown", lat: 40.4417, lon: -79.999 }
+  - { id: strip-district, name: "Strip District", lat: 40.4513, lon: -79.9826 }
+  - { id: lawrenceville, name: "Lawrenceville", lat: 40.468, lon: -79.961 }
+  - { id: oakland, name: "Oakland", lat: 40.4417, lon: -79.956 }
+  - { id: shadyside, name: "Shadyside", lat: 40.453, lon: -79.933 }
+  - { id: squirrel-hill, name: "Squirrel Hill", lat: 40.4381, lon: -79.9226 }
+  - { id: east-liberty, name: "East Liberty", lat: 40.461, lon: -79.925 }
+  - { id: south-side, name: "South Side", lat: 40.4287, lon: -79.978 }
+  - { id: north-shore, name: "North Shore", lat: 40.448, lon: -80.01 }

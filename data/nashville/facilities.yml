@@ -1,0 +1,35 @@
+# Tracks that the clubs use and that are not in tracks.json. See docs/DATA-GUIDE.md before you edit this file.
+facilities:
+  - id: montgomery-bell-academy
+    name: "Montgomery Bell Academy"
+    lat: 36.12837
+    lon: -86.83452
+    size: unknown
+    setting: outdoor
+    access: private
+    accessNote: "The track belongs to a private school. Ask the club before you go."
+    address: "Montgomery Bell Academy, Nashville"
+    school: True
+    source: "https://nashvilletrackclub.org/run-with-us/"
+
+  - id: hillwood-track
+    name: "Hillwood track"
+    lat: 36.11813
+    lon: -86.87497
+    size: unknown
+    setting: outdoor
+    access: unknown
+    address: "400 Davidson Road, Nashville"
+    school: True
+    source: "https://www.openstreetmap.org/node/13140737588"
+
+  - id: stratford-high-school
+    name: "Stratford High School"
+    lat: 36.19963
+    lon: -86.71828
+    size: unknown
+    setting: outdoor
+    access: unknown
+    address: "1800 Stratford Avenue, Nashville"
+    school: True
+    source: "https://www.openstreetmap.org/relation/8099550"

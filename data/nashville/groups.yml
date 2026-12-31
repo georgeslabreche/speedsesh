@@ -1,0 +1,48 @@
+# Track run groups. See docs/DATA-GUIDE.md before you edit this file.
+groups:
+  - id: nashville-track-club
+    name: "Nashville Track Club"
+    website: "https://nashvilletrackclub.org/"
+    social: { instagram: "https://www.instagram.com/nashvilletrackclub/" }
+    logo: { file: "nashville-track-club.png", source: "https://nashvilletrackclub.org/" }
+    visitors: unknown
+    visitorNote: "The club asks people to send an email for more details."
+    source: "https://nashvilletrackclub.org/run-with-us/"
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "05:30"
+        tracks: [montgomery-bell-academy]
+        workout: "Track workout"
+        note: "The schedule page of the club can be old. Send an email to the club before you go."
+
+  - id: tardigrade-training-club
+    name: "Tardigrade Training Club"
+    website: "https://hardwinadventures.com/tardigrade"
+    visitors: welcome
+    visitorNote: "Anyone can join at any time. Send an email to HardWin Adventures to join."
+    cost: "Free"
+    source: "https://hardwinadventures.com/tardigrade"
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "05:45"
+        tracks: [hillwood-track]
+        workout: "Speed session"
+        note: "The place can move. The club says that it uses the Hillwood track for now."
+
+  - id: coach-sarah-portella
+    name: "Coach Sarah Portella Track Workout"
+    website: "https://www.coachsarahportella.com/"
+    social: { instagram: "https://www.instagram.com/coachsarahportella/" }
+    visitors: welcome
+    visitorNote: "The session is for anyone who wants to come, and the coach invites people who visit Nashville."
+    cost: "Free"
+    source: "https://www.coachsarahportella.com/blog/weekly-free-track-workout"
+    lastChecked: 2026-12-30
+    sessions:
+      - day: thursday
+        time: "06:00"
+        tracks: [stratford-high-school]
+        workout: "Track intervals or a time-based session"
+        note: "The warm-up starts at 6:00 AM. The group goes for coffee and breakfast after the workout."

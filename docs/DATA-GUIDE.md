@@ -33,7 +33,7 @@ The track list of a city starts with all tracks. Set `publicFirst: true` in `cit
 
 ## Add a city
 
-1. Create `data/<city>/city.yml`. Set the center, the radius in kilometers, the region and the time zone.
+1. Create `data/<city>/city.yml`. Set `partial: true` when the import did not run yet, and use an empty `tracks.json`. Set the center, the radius in kilometers, the region and the time zone.
 2. Run the import for the city.
 3. Create `groups.yml`. Use `groups: []` when no club is known.
 4. Run `npm run build` to check the files.

@@ -1,0 +1,45 @@
+# Tracks that the clubs use and that are not in tracks.json. See docs/DATA-GUIDE.md before you edit this file.
+facilities:
+  - id: central-tech-stadium
+    name: "Central Tech Stadium"
+    lat: 43.66253
+    lon: -79.40936
+    size: full
+    setting: outdoor
+    access: unknown
+    address: "725 Bathurst Street, Toronto"
+    source: "https://www.openstreetmap.org/relation/2553020"
+
+  - id: u-of-t-athletic-centre
+    name: "University of Toronto Athletic Centre"
+    lat: 43.66278
+    lon: -79.40103
+    size: full
+    setting: indoor
+    access: private
+    accessNote: "The track is in the Bruce Kidd Field House of the university. Ask about guest access."
+    address: "55 Harbord Street, Toronto"
+    length: "200 m"
+    source: "https://kpe.utoronto.ca/facility/athletic-centre"
+
+  - id: varsity-stadium
+    name: "Varsity Stadium"
+    lat: 43.66708
+    lon: -79.39725
+    size: full
+    setting: outdoor
+    access: unknown
+    accessNote: "The stadium belongs to the University of Toronto."
+    address: "299 Bloor Street West, Toronto"
+    source: "https://www.openstreetmap.org/relation/3173952"
+
+  - id: monarch-park-stadium
+    name: "Monarch Park Stadium"
+    lat: 43.67836
+    lon: -79.32289
+    size: unknown
+    setting: outdoor
+    access: unknown
+    accessNote: "A dome covers the stadium in winter."
+    address: "1 Parkmount Road, Toronto"
+    source: "https://www.openstreetmap.org/way/931804341"

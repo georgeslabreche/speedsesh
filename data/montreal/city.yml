@@ -1,0 +1,20 @@
+name: Montréal
+region: Canada and Mexico
+timezone: America/Toronto
+center: { lat: 45.5089, lon: -73.5617 }
+radiusKm: 18
+zoom: 11
+partial: true
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: downtown, name: "Downtown", lat: 45.5017, lon: -73.57 }
+  - { id: old-montreal, name: "Old Montréal", lat: 45.5075, lon: -73.554 }
+  - { id: plateau, name: "Le Plateau-Mont-Royal", lat: 45.523, lon: -73.58 }
+  - { id: mile-end, name: "Mile End", lat: 45.524, lon: -73.6 }
+  - { id: griffintown, name: "Griffintown", lat: 45.489, lon: -73.562 }
+  - { id: little-italy, name: "La Petite-Italie", lat: 45.5345, lon: -73.614 }
+  - { id: villeray, name: "Villeray", lat: 45.543, lon: -73.624 }
+  - { id: hochelaga, name: "Hochelaga-Maisonneuve", lat: 45.545, lon: -73.542 }
+  - { id: verdun, name: "Verdun", lat: 45.459, lon: -73.571 }
+  - { id: lachine, name: "Lachine", lat: 45.439, lon: -73.689 }
+  - { id: trudeau-airport, name: "Montréal-Trudeau Airport", lat: 45.4577, lon: -73.7497 }

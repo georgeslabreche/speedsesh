@@ -1,0 +1,55 @@
+# Track run groups. See docs/DATA-GUIDE.md before you edit this file.
+groups:
+  - id: boreal-runners-club
+    name: "Boréal Runners Club"
+    website: "https://www.borealclub.net/"
+    social: { instagram: "https://www.instagram.com/borealrunningclub/", facebook: "https://www.facebook.com/Borealrunnersclub/", strava: "https://www.strava.com/clubs/102238" }
+    logo: { file: "boreal-runners-club.png", source: "https://www.borealclub.net/" }
+    visitors: unknown
+    visitorNote: "The club welcomes runners of all levels. The website does not state a rule for visitors."
+    source: "https://www.borealclub.net/fr/calendrier/"
+    lastChecked: 2026-12-30
+    sessions:
+      - day: wednesday
+        time: "18:30"
+        tracks: [claude-robillard-indoor, dalbe-viau]
+        workout: "Track workout"
+        note: "Claude-Robillard is the winter track and Dalbé-Viau is the summer track. Ask the club when it changes."
+
+  - id: sports-montreal
+    name: "Sports Montréal Club de course"
+    website: "https://www.sportsmontreal.com/"
+    visitors: unknown
+    visitorNote: "You sign up online for the full session of weeks. The minimum age is 15."
+    cost: "$131 to $148 for the winter session"
+    source: "https://www.sportsmontreal.com/activite-sportive/club-de-course/"
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "20:00"
+        tracks: [claude-robillard-indoor]
+        workout: "Coached intervals for beginner and intermediate runners"
+        season: { from: "01-19", to: "03-23" }
+        starts: "2027-01-19"
+        note: "The page gives the place as \"Omnisports - Piste intérieure\". Confirm the entrance when you sign up."
+      - day: wednesday
+        time: "07:00"
+        tracks: [claude-robillard-indoor]
+        workout: "Coached intervals for all levels"
+        season: { from: "01-20", to: "03-24" }
+        starts: "2027-01-20"
+        note: "The page gives the place as \"Omnisports - Piste intérieure\". Confirm the entrance when you sign up."
+      - day: wednesday
+        time: "20:00"
+        tracks: [claude-robillard-indoor]
+        workout: "Marathon and half marathon preparation"
+        season: { from: "01-20", to: "03-24" }
+        starts: "2027-01-20"
+        note: "The page gives the place as \"Omnisports - Piste intérieure\". Confirm the entrance when you sign up."
+      - day: thursday
+        time: "20:00"
+        tracks: [claude-robillard-indoor]
+        workout: "Coached intervals for beginner and intermediate runners"
+        season: { from: "01-21", to: "03-25" }
+        starts: "2027-01-21"
+        note: "The page gives the place as \"Omnisports - Piste intérieure\". Confirm the entrance when you sign up."

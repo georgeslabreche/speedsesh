@@ -17,7 +17,7 @@ const cities = await loadCities();
       <select name="request" required>{Object.entries(REQUESTS).map(([id, text]) => <option value={id}>{text}</option>)}</select>
     </label>
     <fieldset data-for="city">
-      <label>Region <select name="region">{[...REGIONS, 'Canada, Mexico or Central America', 'Oceania'].map((r) => <option>{r}</option>)}</select></label>
+      <label>Region <select name="region">{[...REGIONS, 'Central America or the Caribbean'].map((r) => <option>{r}</option>)}</select></label>
       <label>City and country <input name="new_city" maxlength="100" data-required /></label>
       <label>Do you know a club that runs on a track there?
         <select name="knows_club"><option>No</option><option>Yes, and I give its name below</option></select>

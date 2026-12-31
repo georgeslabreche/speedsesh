@@ -57,7 +57,7 @@ export const groupSchema = z.strictObject({
   sessions: z.array(sessionSchema).min(1),
 });
 
-export const REGIONS = ['United States', 'Europe', 'South America', 'Africa', 'Asia'] as const;
+export const REGIONS = ['United States', 'Canada and Mexico', 'Europe', 'South America', 'Africa', 'Asia', 'Oceania'] as const;
 
 export const citySchema = z.strictObject({
   name: z.string(),
@@ -68,6 +68,8 @@ export const citySchema = z.strictObject({
   zoom: z.number(),
   /** The track list starts with the public tracks only. */
   publicFirst: z.boolean().optional(),
+  /** The city has only the tracks that its clubs use. The import did not run yet. */
+  partial: z.boolean().optional(),
   areas: z.array(z.strictObject({ id: z.string(), name: z.string(), ...place })),
 });
 export const groupsSchema = z.strictObject({ groups: z.array(groupSchema) });

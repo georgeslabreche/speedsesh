@@ -1,0 +1,14 @@
+# Tracks that the clubs use and that are not in tracks.json. See docs/DATA-GUIDE.md before you edit this file.
+facilities:
+  - id: schenley-oval
+    name: "Schenley Oval"
+    lat: 40.43245
+    lon: -79.94341
+    size: full
+    setting: outdoor
+    access: unknown
+    accessNote: "The track is in Schenley Park."
+    address: "1 Overlook Drive, Pittsburgh"
+    lanes: 8
+    surface: "Rubber"
+    source: "https://www.openstreetmap.org/relation/11074846"

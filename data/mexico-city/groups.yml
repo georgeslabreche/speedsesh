@@ -1,0 +1,44 @@
+# Track run groups. See docs/DATA-GUIDE.md before you edit this file.
+groups:
+  - id: runtipsmx
+    name: "Runtipsmx"
+    website: "https://runtipsmx.com/"
+    social: { instagram: "https://www.instagram.com/runtipsmx/", facebook: "https://www.facebook.com/clubdecorredoresruntipsmx" }
+    logo: { file: "runtipsmx.png", source: "https://runtipsmx.com/" }
+    visitors: welcome
+    visitorNote: "You can arrange a trial session with the club. Beginners can join."
+    cost: "$630 MXN a month for the club plan"
+    source: "https://runtipsmx.com/"
+    lastChecked: 2026-12-30
+    sessions:
+      - day: monday
+        time: "19:30"
+        tracks: [pista-benito-juarez]
+        workout: "Coached group training"
+      - day: tuesday
+        time: "19:30"
+        tracks: [pista-benito-juarez, plan-sexenal]
+        workout: "Coached group training"
+        note: "The club has a group at each of the two tracks. Ask which one to go to."
+      - day: thursday
+        time: "19:30"
+        tracks: [pista-benito-juarez, plan-sexenal]
+        workout: "Coached group training"
+        note: "The club has a group at each of the two tracks. Ask which one to go to."
+
+  - id: team-r3
+    name: "Team R3"
+    website: "https://www.teamr3.com.mx/"
+    social: { instagram: "https://www.instagram.com/teamr3.mx/", facebook: "https://www.facebook.com/TEAMR3.mx", strava: "https://www.strava.com/clubs/1033425" }
+    logo: { file: "team-r3.png", source: "https://www.teamr3.com.mx/" }
+    visitors: unknown
+    visitorNote: "This is a triathlon team with a running plan. You sign up online. The website does not state a rule for visitors."
+    cost: "The running plan is $1,400 MXN a month plus a $1,500 MXN sign-up fee"
+    source: "https://www.teamr3.com.mx/"
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "06:00"
+        tracks: [pista-benito-juarez]
+        workout: "Intervals and repetitions"
+        note: "The session ends at 7:30 AM. The website gives the place as \"Pista BJ · Viveros\". Confirm it with the team."
