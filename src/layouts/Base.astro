@@ -5,8 +5,8 @@ import '@fontsource/barlow-condensed/600.css';
 import '@fontsource/barlow-condensed/700.css';
 import '../styles/site.css';
 import { contactLink } from '../lib/contact';
-interface Props { title: string; description: string; wide?: boolean; home?: boolean; card?: string; /** Structured data. */ data?: string; /** Keeps the page out of search results. */ hidden?: boolean }
-const { title, description, wide, home, card = 'home', data, hidden } = Astro.props;
+interface Props { title: string; description: string; wide?: boolean; home?: boolean; card?: string; /** Structured data. */ data?: string; /** Keeps the page out of search results. */ hidden?: boolean; /** False on a page with personal data in a form. */ measure?: boolean }
+const { title, description, wide, home, card = 'home', data, hidden, measure = true } = Astro.props;
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 // Social networks keep an image for a long time. A new address for each day of publication makes them get the new one.
 const image = new URL(`${base}/og/${card}.png?v=${new Date().toISOString().slice(0, 10)}`, Astro.site);
@@ -17,6 +17,23 @@ const address = new URL(Astro.url.pathname, Astro.site);
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    {measure && (
+      <script is:inline>
+        // Google Tag Manager, only on the published site. In Europe it sets no cookies, because the site does not ask for consent.
+        if (location.hostname === 'speedsesh.com') {
+          window.dataLayer = window.dataLayer || [];
+          function gtag() { dataLayer.push(arguments); }
+          const denied = { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' };
+          gtag('consent', 'default', { ...denied, analytics_storage: 'granted' });
+          gtag('consent', 'default', { ...denied, analytics_storage: 'denied', region: ['AT', 'BE', 'BG', 'HR', 'CY', 'CZ', 'DK', 'EE', 'FI', 'FR', 'DE', 'GR', 'HU', 'IE', 'IT', 'LV', 'LT', 'LU', 'MT', 'NL', 'PL', 'PT', 'RO', 'SK', 'SI', 'ES', 'SE', 'IS', 'LI', 'NO', 'GB', 'CH'] });
+          gtag('js', new Date());
+          const script = document.createElement('script');
+          script.async = true;
+          script.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-W6RQZ3Q2';
+          document.head.append(script);
+        }
+      </script>
+    )}
     <title>{title}</title>
     <meta name="description" content={description} />
     {hidden ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={address} />}
