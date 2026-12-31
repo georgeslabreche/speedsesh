@@ -21,8 +21,9 @@ export function nowIn(timezone: string, now = new Date()): Moment {
   };
 }
 
-function isOn({ season, starts }: Group['sessions'][number], date: string): boolean {
+function isOn({ season, starts, weeks }: Group['sessions'][number], date: string): boolean {
   if (starts && date < starts) return false;
+  if (weeks && !weeks.includes(Math.ceil(Number(date.slice(8)) / 7))) return false;
   if (!season) return true;
   const day = date.slice(5);
   return season.from <= season.to ? day >= season.from && day <= season.to : day >= season.from || day <= season.to;
