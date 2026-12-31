@@ -127,14 +127,34 @@ groups:
     logo: { file: lone-wolf-track-club.png, source: "https://www.instagram.com/lonewolftc/" }
     visitors: welcome
     visitorNote: Competitive club. Listings say that runners who are not members can try a workout.
-    source: https://www.runclubs.nyc/lonewolftc/tuesday-630pm-run
+    source: https://www.instagram.com/lonewolftc/
     lastChecked: 2026-12-30
     sessions:
       - day: tuesday
+        time: "19:00"
+        tracks: [armory]
+        workout: Intervals, for example 6 to 8 x 200 m
+        season: { from: "12-13", to: "03-31" }
+        note: Indoor season. The end date is approximate. The club posts the workout and the track each week on Instagram.
+      - day: wednesday
         time: "18:30"
         tracks: [osm-relation-1635623]
-        workout: Speed workout
-        note: Meet in front of the field house. The day and time come from a run club listing and other listings show different days. Confirm them on Instagram.
+        workout: Intervals, for example 5 to 6 x 3 minutes
+        season: { from: "04-01", to: "12-12" }
+        note: Outdoor season. The start date is approximate. The club posts the workout and the track each week on Instagram.
+      - day: saturday
+        time: "08:30"
+        tracks: [osm-relation-1635623]
+        workout: NYRR Open Run and coffee
+        season: { from: "12-13", to: "03-31" }
+        starts: "2027-01-02"
+        note: This can be the NYRR Open Run in the park and not a track workout. The end date of the winter schedule is approximate. Confirm the plan on Instagram.
+      - day: saturday
+        time: "09:00"
+        tracks: [osm-relation-1635623]
+        workout: NYRR Open Run
+        season: { from: "04-01", to: "12-12" }
+        note: This can be the NYRR Open Run in the park and not a track workout. The start date of this schedule is approximate. Confirm the plan on Instagram.
 
   - id: tmirce
     name: "The Most Informal Running Club, Ever"
