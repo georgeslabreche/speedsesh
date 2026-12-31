@@ -21,6 +21,9 @@ for (const g of groups) {
   for (const id of new Set(g.sessions.flatMap((s) => s.tracks))) groupsAt.set(id, [...(groupsAt.get(id) ?? []), g]);
 }
 
+// A city without a club shows all of its tracks.
+const clubTracks = groups.length ? tracks.filter((t) => groupsAt.has(t.id)) : tracks;
+
 const trip = document.getElementById('trip') as HTMLFormElement;
 const filters = document.getElementById('filters') as HTMLFormElement;
 const list = document.getElementById('list')!;
@@ -74,6 +77,13 @@ const directionsButton = (t: SiteTrack) => {
   return button;
 };
 
+/** Shows the area around the starting point. The club view has few tracks, so it includes the closest one. */
+function frameStart(point: Point) {
+  const closest = tab === 'sessions' ? [...clubTracks].sort(byDistance)[0] : undefined;
+  if (closest) map.fitBounds([[point.lat, point.lon], [closest.lat, closest.lon]], { padding: [50, 50], maxZoom: 13 });
+  else map.setView([point.lat, point.lon], 13);
+}
+
 function setStart(point: Point | null, choice: string, message: string) {
   start = point;
   const select = field(trip, 'near') as HTMLSelectElement;
@@ -85,7 +95,7 @@ function setStart(point: Point | null, choice: string, message: string) {
     const icon = L.divIcon({ html: RUNNER_SVG, className: 'runner', iconSize: [40, 42] });
     L.marker([point.lat, point.lon], { icon, alt: 'Your starting point', keyboard: false, interactive: false })
       .addTo(startMarker);
-    map.setView([point.lat, point.lon], 13);
+    frameStart(point);
   }
 }
 
@@ -224,6 +234,7 @@ function saveUrl() {
 
 function render() {
   filters.hidden = tab !== 'tracks';
+  document.getElementById('no-club')!.hidden = tab === 'sessions' && groups.length > 0;
   document.querySelectorAll<HTMLButtonElement>('[data-tab]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.tab === tab)));
   if (tab === 'sessions') {
     const [first, last] = [field(trip, 'from').value, field(trip, 'to').value];
@@ -242,7 +253,7 @@ function render() {
         ? [el('section', { class: 'day' }, el('h2', {}, 'Later'), el('p', {}, 'These clubs have no track session on the days that you chose.'), ...later.map((o) => sessionCard(o, true)))]
         : []),
     );
-    drawMarkers(tracks);
+    drawMarkers(clubTracks);
   } else {
     const found = filteredTracks();
     const more = el('button', { type: 'button', class: 'more' }, 'Show more tracks');
@@ -274,7 +285,7 @@ trip.addEventListener('change', (e) => {
 });
 filters.addEventListener('change', () => { shown = PAGE; render(); });
 document.querySelectorAll<HTMLButtonElement>('[data-tab]').forEach((b) =>
-  b.addEventListener('click', () => { tab = b.dataset.tab as typeof tab; shown = PAGE; render(); }));
+  b.addEventListener('click', () => { tab = b.dataset.tab as typeof tab; shown = PAGE; if (start) frameStart(start); render(); }));
 map.on('click', (e) => { pin({ lat: e.latlng.lat, lon: e.latlng.lng }); render(); });
 document.getElementById('locate')!.addEventListener('click', () => {
   if (!navigator.geolocation) { status.textContent = 'This browser cannot share a location. Choose an area.'; return; }
