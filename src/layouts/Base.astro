@@ -20,7 +20,7 @@ const address = new URL(Astro.url.pathname, Astro.site);
     <meta name="description" content={description} />
     <link rel="canonical" href={address} />
     <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="Track Finder" />
+    <meta property="og:site_name" content="Speed Sesh" />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={address} />
@@ -34,14 +34,14 @@ const address = new URL(Astro.url.pathname, Astro.site);
   </head>
   <body>
     <header class="top">
-      <a class="brand" href={`${base}/`}>Track Finder</a>
+      <a class="brand" href={`${base}/`}>Speed Sesh</a>
       <nav><a href={contactLink(base, 'city')}>Request a city</a> <a href={contactLink(base, 'correction')}>Send a correction</a></nav>
     </header>
     <main class:list={[{ wide, home }]}><slot /></main>
     <footer>
       <p>Track locations © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</p>
-      <p>Club names and logos belong to the clubs. Track Finder is not affiliated with them. A club can <a href={contactLink(base, 'club')}>ask us to update its information</a>.</p>
-      <p>© 2026 Track Finder. All rights reserved for the code, design and text. Scraping and AI training are not permitted. See the <a href={`${base}/terms/`}>terms of use</a>.</p>
+      <p>Club names and logos belong to the clubs. Speed Sesh is not affiliated with them. A club can <a href={contactLink(base, 'club')}>ask us to update its information</a>.</p>
+      <p>© 2026 Speed Sesh. All rights reserved for the code, design and text. Scraping and AI training are not permitted. See the <a href={`${base}/terms/`}>terms of use</a>.</p>
     </footer>
   </body>
 </html>

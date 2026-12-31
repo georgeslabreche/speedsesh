@@ -6,11 +6,11 @@ import { capital } from '../lib/labels';
 import { DAYS, REGIONS } from '../lib/schema';
 const cities = await loadCities();
 ---
-<Base title="Contact Track Finder" description="Request a city, correct a track or a session, or add a running club.">
+<Base title="Contact Speed Sesh" description="Request a city, correct a track or a session, or add a running club.">
   <h1>Contact us</h1>
   <p>Request a city, tell us what is not correct, or add your club.</p>
   <form id="contact" class="contact" action={FORM_ACTION} method="POST">
-    <input type="hidden" name="_subject" value="Track Finder" />
+    <input type="hidden" name="_subject" value="Speed Sesh" />
     <input type="hidden" name="id" />
     <label class="trap" aria-hidden="true">Leave this empty <input name="_gotcha" tabindex="-1" autocomplete="off" /></label>
     <label>What is this about?
@@ -71,7 +71,7 @@ const cities = await loadCities();
         set.hidden = set.disabled = !visible;
         set.querySelectorAll<HTMLInputElement>('[data-required]').forEach((input) => { input.required = visible; });
       });
-      field('_subject').value = `Track Finder: ${REQUESTS[request]}`;
+      field('_subject').value = `Speed Sesh: ${REQUESTS[request]}`;
     };
     form.addEventListener('change', show);
     show();

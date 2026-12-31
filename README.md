@@ -1,8 +1,8 @@
-# Track Finder
+# Speed Sesh
 
 A static website that helps runners find the closest running track and the closest track run group. It covers cities in the United States, Europe, South America, Africa and Asia.
 
-Open the site: https://georgeslabreche.github.io/track-finder/
+Open the site: https://georges.fyi/track-finder/
 
 ## Data
 
