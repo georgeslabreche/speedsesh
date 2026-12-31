@@ -1,0 +1,56 @@
+# Track run groups. See docs/DATA-GUIDE.md before you edit this file.
+groups:
+  - id: kings-cross-track-club
+    name: "Kings Cross Track Club"
+    website: https://kingscrosstrackclub.com/
+    social:
+      instagram: https://www.instagram.com/kingscrosstrackclub/
+    logo: { file: kings-cross-track-club.png, source: "https://kingscrosstrackclub.com/" }
+    visitors: welcome
+    visitorNote: "No memberships or sign-ups. All paces are welcome."
+    cost: "Free. The entry fee of the track is about $6."
+    source: https://kingscrosstrackclub.com/weekly-schedule
+    lastChecked: 2026-12-30
+    sessions:
+      - day: thursday
+        time: "18:45"
+        tracks: [es-marks-athletics-field]
+        workout: "Intervals, for example 10 x 400 m"
+        starts: "2027-01-07"
+        note: "Meet near the change rooms. Runners from different Sydney groups join this session. The track is closed to the public until January 4, 2027. Ask the club for the first date in January."
+
+  - id: the-run-squad
+    name: "The Run Squad"
+    website: https://www.therunsquad.com.au/
+    social:
+      instagram: https://www.instagram.com/therunsquad_au/
+      facebook: https://www.facebook.com/therunsquadau
+      strava: https://www.strava.com/clubs/542279
+    logo: { file: the-run-squad.png, source: "https://www.therunsquad.com.au/" }
+    visitors: welcome
+    visitorNote: "The Wednesday session is for all comers. People who are not members can pay for one session."
+    cost: "$20 a session, or $80 a month for unlimited sessions"
+    source: https://www.therunsquad.com.au/what-we-do
+    lastChecked: 2026-12-30
+    sessions:
+      - day: wednesday
+        time: "18:30"
+        tracks: [es-marks-athletics-field]
+        workout: "Coached track session"
+        starts: "2027-01-06"
+        note: "Meet at the finish line of the track. The track is closed to the public until January 4, 2027. Ask the club for the first date in January."
+
+  - id: southside-masters
+    name: "Southside Masters"
+    website: https://southsidemasters.org.au/index.html
+    visitors: unknown
+    visitorNote: "For runners and walkers of all ages. The races are handicapped."
+    cost: "$5 a night. Membership is $10 a year."
+    source: https://southsidemasters.org.au/index.html
+    lastChecked: 2026-12-30
+    sessions:
+      - day: thursday
+        time: "18:05"
+        tracks: [sylvania-waters-athletics-track]
+        workout: "Handicap races: 400 m or 800 m, and 3 km or 5 km"
+        note: "Meet from 5:45 PM. This is a weekly race night and not a coached workout. There is no session on Christmas Day or New Year's Day."

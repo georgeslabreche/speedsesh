@@ -1,0 +1,19 @@
+name: Melbourne
+region: Oceania
+timezone: Australia/Melbourne
+center: { lat: -37.8136, lon: 144.9631 }
+radiusKm: 20
+zoom: 11
+partial: true
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: center, name: "City center (CBD)", lat: -37.8136, lon: 144.9631 }
+  - { id: fitzroy, name: "Fitzroy", lat: -37.7988, lon: 144.9784 }
+  - { id: carlton, name: "Carlton", lat: -37.8001, lon: 144.9671 }
+  - { id: richmond, name: "Richmond", lat: -37.823, lon: 144.998 }
+  - { id: south-yarra, name: "South Yarra", lat: -37.839, lon: 144.992 }
+  - { id: st-kilda, name: "St Kilda", lat: -37.8676, lon: 144.9809 }
+  - { id: brunswick, name: "Brunswick", lat: -37.7667, lon: 144.96 }
+  - { id: footscray, name: "Footscray", lat: -37.8, lon: 144.9 }
+  - { id: box-hill, name: "Box Hill", lat: -37.819, lon: 145.1218 }
+  - { id: brighton, name: "Brighton", lat: -37.906, lon: 144.998 }

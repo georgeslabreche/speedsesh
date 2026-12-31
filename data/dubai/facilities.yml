@@ -1,0 +1,24 @@
+# Tracks that the clubs use. See docs/DATA-GUIDE.md before you edit this file.
+facilities:
+  - id: "dubai-sports-city-sports-park"
+    name: "Dubai Sports City Sports Park"
+    lat: 25.03796
+    lon: 55.22562
+    size: "full"
+    setting: "outdoor"
+    access: "private"
+    source: "https://uaeinform.com/dubai/dubai-sports-city-running-track"
+    address: "Dubai Sports City"
+    accessNote: "Runners pay a day fee or a membership. Ask for the opening hours before you go."
+
+  - id: "gems-world-academy"
+    name: "GEMS World Academy"
+    lat: 25.08223
+    lon: 55.21952
+    size: "full"
+    setting: "outdoor"
+    access: "private"
+    source: "https://www.gemsworldacademy-dubai.com/"
+    address: "Al Barsha South"
+    website: "https://www.gemsworldacademy-dubai.com/"
+    accessNote: "A school track. Go only with a club that has a session there."

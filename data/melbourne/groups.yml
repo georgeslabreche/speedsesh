@@ -1,0 +1,89 @@
+# Track run groups. See docs/DATA-GUIDE.md before you edit this file.
+groups:
+  - id: love-the-run
+    name: "Love the Run"
+    website: https://www.lovetherun.com.au/
+    logo: { file: love-the-run.png, source: "https://www.lovetherun.com.au/" }
+    visitors: welcome
+    visitorNote: "No performance standard. The club says \"If you run, you are welcome.\" Just come to a session."
+    cost: "$7.50 a session. The first 3 evening sessions are free. The Tuesday morning session is $5 until the end of summer 2027."
+    source: https://www.lovetherun.com.au/training-info
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "05:45"
+        tracks: [george-knott-athletics-track]
+        workout: "Intervals, fartlek or threshold work, 8 to 12 km"
+        starts: "2027-01-05"
+        note: "Meet at the start and finish line from 5:40 AM."
+      - day: tuesday
+        time: "18:00"
+        tracks: [george-knott-athletics-track]
+        workout: "Intervals, fartlek, hills or tempo, 8 to 12 km"
+        starts: "2027-01-05"
+        note: "Meet in front of the clubrooms from 5:40 PM. In winter the session is on the track. During daylight saving time it can be in a park near the track."
+      - day: thursday
+        time: "18:00"
+        tracks: [george-knott-athletics-track]
+        workout: "Speed session, 8 to 12 km"
+        starts: "2027-01-07"
+        note: "Meet in front of the clubrooms from 5:40 PM. The main session is on the track all year."
+
+  - id: the-runners-hub
+    name: "The Runners Hub"
+    website: https://www.therunnershub.com.au/
+    social:
+      instagram: https://www.instagram.com/hubrunners/
+      facebook: https://www.facebook.com/hubrunners/
+    logo: { file: the-runners-hub.png, source: "https://www.therunnershub.com.au/run-groups", background: "#1b1b1f" }
+    visitors: welcome
+    visitorNote: "All levels are welcome. Register on the website before the first session."
+    cost: "The first session is free. After that, $10 a session or $60 a month."
+    source: https://www.therunnershub.com.au/run-groups
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "06:00"
+        tracks: [sandringham-athletics-track]
+        workout: "Track intervals and running drills"
+      - day: tuesday
+        time: "06:00"
+        tracks: [mentone-athletics-track]
+        workout: "Track intervals and running drills"
+
+  - id: mad-rabbit-crew
+    name: "Mad Rabbit Crew"
+    website: https://madrabbitcrew.org.au
+    social:
+      instagram: https://www.instagram.com/mad_rabbit_crew/
+      facebook: https://www.facebook.com/MadRabbitCrew
+      strava: https://www.strava.com/clubs/madrabbitcrew
+    logo: { file: mad-rabbit-crew.png, source: "https://madrabbitcrew.org.au" }
+    visitors: unknown
+    visitorNote: "The club caters for runners of all abilities. It asks new runners to join its Strava group first."
+    source: https://madrabbitcrew.org.au
+    lastChecked: 2026-12-30
+    sessions:
+      - day: wednesday
+        time: "06:30"
+        tracks: [doncaster-athletics-track]
+        workout: "Quality session: fartlek, Yasso 800s, intervals or tempo"
+
+  - id: running-in-the-burbs
+    name: "Running in the Burbs"
+    website: https://runningintheburbs.org.au/
+    social:
+      instagram: https://www.instagram.com/runningintheburbs/
+    logo: { file: running-in-the-burbs.png, source: "https://runningintheburbs.org.au/", background: "#1b1b1f" }
+    visitors: unknown
+    visitorNote: "Coaches adapt the session for runners of all abilities."
+    cost: "Membership is $62.50 for 2026/27 plus a card fee. The website does not state a visitor fee."
+    source: https://runningintheburbs.org.au/training-information/
+    lastChecked: 2026-12-30
+    sessions:
+      - day: wednesday
+        time: "18:30"
+        tracks: [central-reserve-athletics-track]
+        workout: "Intervals, speed play or hills"
+        season: { from: "10-01", to: "03-31" }
+        note: "This is the summer venue. The dates of the season are approximate, because the website does not give them. In winter the session moves to a different place. Ask the club."

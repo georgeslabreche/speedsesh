@@ -1,0 +1,36 @@
+# Track run groups. See docs/DATA-GUIDE.md before you edit this file.
+groups:
+  - id: front-runner-performance-squad
+    name: "Front Runner Performance Squad"
+    website: https://frontrunnersports.com.au/
+    social:
+      instagram: https://www.instagram.com/frontrunnerperformance/
+      strava: https://www.strava.com/clubs/27246
+    visitors: members
+    visitorNote: "A coached squad for committed runners and triathletes aged 16 and over. Contact the squad before you go."
+    source: https://frontrunnersports.com.au/front-runner-advanced/
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "17:30"
+        tracks: [wa-athletics-stadium]
+        workout: "VO2 max intervals"
+
+  - id: uwa-triathlon-club
+    name: "UWA Triathlon Club"
+    website: https://www.uwatriathlonclub.com.au/
+    social:
+      instagram: https://www.instagram.com/uwatriclub/
+      facebook: https://www.facebook.com/uwatriathlonclub/
+    logo: { file: uwa-triathlon-club.png, source: "https://www.uwatriathlonclub.com.au/training-sessions" }
+    visitors: unknown
+    visitorNote: "People who are not members can subscribe for running only. The website does not state a price for one visit."
+    cost: "One session a week is $60 a month for people who are not members and $50 a month for members."
+    source: https://www.uwatriathlonclub.com.au/training-sessions
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "17:30"
+        tracks: [mcgillivray-oval]
+        workout: "VO2 max track intervals"
+        note: "The session ends at 7 PM. There are no coached sessions on public holidays."

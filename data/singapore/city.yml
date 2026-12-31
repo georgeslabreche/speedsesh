@@ -1,0 +1,19 @@
+name: Singapore
+region: Asia
+timezone: Asia/Singapore
+center: { lat: 1.3, lon: 103.84 }
+radiusKm: 18
+zoom: 11
+partial: true
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: center, name: "Downtown Core", lat: 1.284, lon: 103.851 }
+  - { id: orchard, name: "Orchard", lat: 1.304, lon: 103.832 }
+  - { id: little-india, name: "Little India", lat: 1.3066, lon: 103.8518 }
+  - { id: chinatown, name: "Chinatown", lat: 1.283, lon: 103.844 }
+  - { id: kallang, name: "Kallang", lat: 1.311, lon: 103.871 }
+  - { id: katong, name: "Katong", lat: 1.305, lon: 103.905 }
+  - { id: bedok, name: "Bedok", lat: 1.324, lon: 103.93 }
+  - { id: holland-village, name: "Holland Village", lat: 1.311, lon: 103.796 }
+  - { id: bukit-batok, name: "Bukit Batok", lat: 1.349, lon: 103.749 }
+  - { id: airport, name: "Changi Airport", lat: 1.3644, lon: 103.9915 }

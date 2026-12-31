@@ -1,0 +1,38 @@
+# Track run groups. See docs/DATA-GUIDE.md before you edit this file.
+groups:
+  - id: lfg-dubai
+    name: "LFG Dubai"
+    website: https://www.lfgdubai.com/
+    social:
+      instagram: https://www.instagram.com/lfgdubai/
+    logo: { file: lfg-dubai.png, source: "https://www.lfgdubai.com/" }
+    visitors: welcome
+    visitorNote: "All paces can come, also new runners. Book on the website. Booking opens one week before the session."
+    cost: "AED 30 a session"
+    source: https://www.lfgdubai.com/runs
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "19:45"
+        tracks: [gems-world-academy]
+        workout: "Coached intervals in three levels"
+        starts: "2027-01-05"
+
+  - id: innerfight-endurance
+    name: "InnerFight Endurance"
+    website: https://www.innerfight.com/
+    social:
+      instagram: https://www.instagram.com/innerfight/
+      facebook: https://www.facebook.com/InnerFight/
+    logo: { file: innerfight-endurance.png, source: "https://www.innerfight.com/" }
+    visitors: unknown
+    visitorNote: "The session is for runners of any level."
+    cost: "There is an entrance fee for the track. The website does not state the amount."
+    source: https://www.innerfight.com/blog/endurance-26-51
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "05:59"
+        tracks: [dubai-sports-city-sports-park]
+        workout: "Speed, threshold and VO2 max intervals"
+        note: "The session is one hour. The club publishes the workout each week on its blog."

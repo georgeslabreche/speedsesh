@@ -1,0 +1,18 @@
+name: Perth
+region: Oceania
+timezone: Australia/Perth
+center: { lat: -31.9523, lon: 115.8613 }
+radiusKm: 15
+zoom: 12
+partial: true
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: center, name: "City center (CBD)", lat: -31.9523, lon: 115.8613 }
+  - { id: northbridge, name: "Northbridge", lat: -31.947, lon: 115.857 }
+  - { id: subiaco, name: "Subiaco", lat: -31.949, lon: 115.827 }
+  - { id: leederville, name: "Leederville", lat: -31.936, lon: 115.841 }
+  - { id: south-perth, name: "South Perth", lat: -31.973, lon: 115.863 }
+  - { id: cottesloe, name: "Cottesloe", lat: -31.996, lon: 115.756 }
+  - { id: scarborough, name: "Scarborough", lat: -31.894, lon: 115.757 }
+  - { id: fremantle, name: "Fremantle", lat: -32.056, lon: 115.747 }
+  - { id: airport, name: "Perth Airport", lat: -31.9403, lon: 115.967 }
