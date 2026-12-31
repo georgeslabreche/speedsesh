@@ -4,6 +4,7 @@ groups:
     name: Flow Run Club
     website: https://www.strava.com/clubs/flowrunningclub
     social: { strava: https://www.strava.com/clubs/flowrunningclub }
+    logo: { file: flow-run-club.png, source: "https://www.strava.com/clubs/flowrunningclub" }
     visitors: welcome
     visitorNote: All levels are welcome.
     cost: Free

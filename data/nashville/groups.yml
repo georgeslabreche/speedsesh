@@ -37,6 +37,7 @@ groups:
     name: "Coach Sarah Portella Track Workout"
     website: "https://www.coachsarahportella.com/"
     social: { instagram: "https://www.instagram.com/coachsarahportella/" }
+    logo: { file: coach-sarah-portella.png, source: "https://www.coachsarahportella.com/" }
     visitors: welcome
     visitorNote: "The session is for anyone who wants to come, and the coach invites people who visit Nashville."
     cost: "Free"

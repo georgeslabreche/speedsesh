@@ -44,7 +44,7 @@ groups:
       instagram: https://www.instagram.com/rockymountainroadrunners/
       facebook: https://www.facebook.com/RockyMountainRoadRunners
       strava: https://www.strava.com/clubs/124192
-    logo: { file: rocky-mountain-road-runners.png, source: "https://www.instagram.com/rockymountainroadrunners/" }
+    logo: { file: rocky-mountain-road-runners.png, source: "https://www.rmrr.org/" }
     visitors: welcome
     visitorNote: Guests can come. The workout is open to all paces.
     cost: Free for members and guests
@@ -66,6 +66,7 @@ groups:
       facebook: https://www.facebook.com/groups/66429632704/
       x: https://x.com/PhidsTrackClub
       strava: https://www.strava.com/clubs/phidippides-track-club-66903
+    logo: { file: phidippides-track-club.png, source: "https://www.phids.org/" }
     visitors: welcome
     visitorNote: The club invites new people to the next workout and helps them find a pace group.
     source: https://www.phids.org/

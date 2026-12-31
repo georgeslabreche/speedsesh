@@ -19,6 +19,7 @@ groups:
     social:
       facebook: https://www.facebook.com/fullrunners
       x: https://x.com/FullRunners
+    logo: { file: full-runners.png, source: "https://fullrunners.org/" }
     visitors: unknown
     visitorNote: Track access is part of a paid plan. The website does not state a rule for visitors.
     cost: The plan with track access is CLP 65,000 a month or CLP 195,000 for three months. The minimum payment is three months.
