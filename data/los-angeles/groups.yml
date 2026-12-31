@@ -75,7 +75,7 @@ groups:
   - id: silver-lake-track-club
     name: Silver Lake Track Club
     website: https://www.silverlaketrackclub.com/
-    social: { instagram: https://www.instagram.com/silverlaketrackclub/ }
+    social: { instagram: https://www.instagram.com/silverlaketrackclub/, strava: https://www.strava.com/clubs/silverlaketrackclub }
     logo: { file: silver-lake-track-club.png, source: "https://www.silverlaketrackclub.com/" }
     visitors: welcome
     visitorNote: All abilities and experience levels are welcome. You do not need to sign up.

@@ -40,6 +40,7 @@ groups:
     social:
       instagram: https://www.instagram.com/trackratsprintclub/
       x: https://x.com/trackratsprints
+      strava: https://www.strava.com/clubs/2268932
     logo: { file: trackrat-sprint-club.png, source: "https://www.trackratsprint.club/" }
     visitors: welcome
     visitorNote: All speeds are welcome. Sign the waiver once and then come to a session.

@@ -35,7 +35,7 @@ groups:
   - id: philadelphia-runner-track-club
     name: Philadelphia Runner Track Club
     website: https://www.philadelphiarunnertrackclub.com/
-    social: { instagram: https://www.instagram.com/phillyrunnertc/ }
+    social: { instagram: https://www.instagram.com/phillyrunnertc/, strava: https://www.strava.com/clubs/201628 }
     logo: { file: philadelphia-runner-track-club.png, source: "https://www.philadelphiarunnertrackclub.com/" }
     visitors: members
     visitorNote: Track workouts are closed. Only members and accepted applicants can come. Applications open on January 1, 2027.

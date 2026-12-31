@@ -22,6 +22,7 @@ groups:
     social:
       instagram: https://www.instagram.com/teamjasho/
       facebook: https://www.facebook.com/teamjasho
+      strava: https://www.strava.com/clubs/494776
     logo: { file: team-jasho.png, source: "https://www.teamjasho.com/" }
     visitors: welcome
     visitorNote: No registration is necessary. The club brings together people of all ages and fitness levels.

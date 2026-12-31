@@ -6,6 +6,7 @@ groups:
     social:
       instagram: https://www.instagram.com/atlantic_athletic_club/
       facebook: https://www.facebook.com/AtlanticAthletic/
+      strava: https://www.strava.com/clubs/100756
     logo: { file: atlantic-athletic-club.png, source: "https://atlanticathletic.co.za/", background: "#1b1b1f" }
     visitors: unknown
     visitorNote: The website does not state if visitors can join the track sessions. Ask the club before you go.

@@ -20,6 +20,7 @@ groups:
   - id: unseen-run-club
     name: Unseen Run Club
     website: https://www.strava.com/clubs/unseenrc
+    social: { strava: https://www.strava.com/clubs/unseenrc }
     visitors: welcome
     visitorNote: The club says that it welcomes "all paces, all bodies, and all stories."
     source: https://www.strava.com/clubs/unseenrc
@@ -33,6 +34,7 @@ groups:
     social:
       instagram: https://www.instagram.com/sfrrc/
       facebook: https://www.facebook.com/sfrrc/
+      strava: https://www.strava.com/clubs/sfrrc
     logo: { file: sf-road-runners-club.png, source: "https://www.sfrrc.org/" }
     visitors: welcome
     visitorNote: All paces are welcome. If you are not a member, complete the online waiver of the club before you go.
@@ -59,6 +61,7 @@ groups:
     social:
       instagram: https://www.instagram.com/sftriclub/
       facebook: https://www.facebook.com/sftriclub
+      strava: https://www.strava.com/clubs/sftriclub
     logo: { file: sf-tri-club.png, source: "https://sftriclub.org/", background: "#1b1b1f" }
     visitors: welcome
     visitorNote: Guests can join one track workout. Set up a trial account and register before you go.
@@ -76,7 +79,7 @@ groups:
   - id: golden-gate-running-club
     name: Golden Gate Running Club
     website: https://www.goldengaterunningclub.org/
-    social: { instagram: https://www.instagram.com/goldengaterunningclub/ }
+    social: { instagram: https://www.instagram.com/goldengaterunningclub/, strava: https://www.strava.com/clubs/golden-gate-running-club }
     logo: { file: golden-gate-running-club.png, source: "https://www.goldengaterunningclub.org/" }
     visitors: welcome
     visitorNote: All levels are welcome. You can come to 3 runs before you become a member.

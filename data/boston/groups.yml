@@ -34,6 +34,7 @@ groups:
       instagram: https://www.instagram.com/somervilleroadrunners/
       facebook: https://www.facebook.com/groups/somervilleroadunners/
       x: https://x.com/SomervilleRR
+      strava: https://www.strava.com/clubs/somerville-road-runners
     logo: { file: somerville-road-runners.png, source: "https://www.srr.org/", background: "#1b1b1f" }
     visitors: welcome
     visitorNote: You can come to a session as a guest to try the club. Regular attendance needs a membership.
@@ -78,6 +79,7 @@ groups:
     social:
       instagram: https://www.instagram.com/cambridgerunning/
       facebook: https://www.facebook.com/groups/2385139298
+      strava: https://www.strava.com/clubs/CambridgeRunningClub
     logo: { file: cambridge-running-club.png, source: "https://www.cambridgerunning.org/" }
     visitors: unknown
     visitorNote: Prospective members can try a Thursday workout. Fill out the trial form first. The website does not mention short-term visitors.
