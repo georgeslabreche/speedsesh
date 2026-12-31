@@ -6,7 +6,7 @@ import { capital } from '../lib/labels';
 import { DAYS, REGIONS } from '../lib/schema';
 const cities = await loadCities();
 ---
-<Base title="Contact Speed Sesh" description="Request a city, correct a track or a session, or add a running club.">
+<Base measure={false} title="Contact Speed Sesh" description="Request a city, correct a track or a session, or add a running club.">
   <h1>Contact us</h1>
   <p>Request a city, tell us what is not correct, or add your club.</p>
   <form id="contact" class="contact" action={FORM_ACTION} method="POST">
