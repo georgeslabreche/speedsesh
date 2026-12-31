@@ -47,6 +47,7 @@ export const groupSchema = z.strictObject({
     instagram: z.string().regex(/^https:\/\/www\.instagram\.com\/[A-Za-z0-9_.]+\/$/).optional(),
     facebook: z.string().regex(/^https:\/\/www\.facebook\.com\/[A-Za-z0-9_.\/-]+$/).optional(),
     x: z.string().regex(/^https:\/\/x\.com\/[A-Za-z0-9_]{1,15}$/).optional(),
+    strava: z.string().regex(/^https:\/\/www\.strava\.com\/clubs\/[A-Za-z0-9_-]+$/).optional(),
   }).optional(),
   visitors: z.enum(['welcome', 'members', 'unknown']),
   visitorNote: z.string().optional(),

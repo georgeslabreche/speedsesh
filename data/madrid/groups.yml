@@ -2,7 +2,7 @@ groups:
   - id: triboost
     name: Triboost
     website: https://triboost.club/
-    social: { instagram: https://www.instagram.com/triboostclub/, facebook: https://www.facebook.com/triboostclub }
+    social: { instagram: https://www.instagram.com/triboostclub/, facebook: https://www.facebook.com/triboostclub, strava: https://www.strava.com/clubs/257621 }
     logo: { file: triboost.png, source: "https://triboost.club/" }
     visitors: welcome
     visitorNote: The club invites you to write first and then try one session with the team. The stadiums require an access card, so ask how a guest gets in.

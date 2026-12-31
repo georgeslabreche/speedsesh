@@ -6,6 +6,7 @@ groups:
     social:
       instagram: https://www.instagram.com/sandiegotrackclub/
       facebook: https://www.facebook.com/SanDiegoTrackClub
+      strava: https://www.strava.com/clubs/103575
     logo: { file: san-diego-track-club.png, source: "https://www.sandiegotrackclub.org/" }
     visitors: welcome
     visitorNote: The club says that people who are new to San Diego or visiting can join a workout.
@@ -23,7 +24,7 @@ groups:
   - id: la-jolla-track-club
     name: La Jolla Track Club
     website: https://www.strava.com/clubs/1206817
-    social: { instagram: https://www.instagram.com/ljtrackclub/ }
+    social: { instagram: https://www.instagram.com/ljtrackclub/, strava: https://www.strava.com/clubs/1206817 }
     visitors: unknown
     visitorNote: The club says that the workouts are for all fitness levels. It does not state a visitor policy.
     source: https://www.strava.com/clubs/1206817

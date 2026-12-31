@@ -96,6 +96,7 @@ groups:
       instagram: https://www.instagram.com/highgate_harriers/
       facebook: https://www.facebook.com/Highgate-Harriers-345585755466658/
       x: https://x.com/highgateharrier
+      strava: https://www.strava.com/clubs/105878
     logo: { file: highgate-harriers.png, source: "https://www.highgateharriers.org.uk/" }
     visitors: welcome
     visitorNote: Prospective members can try a session. Book a trial slot on WebCollect first, because slots are limited.
@@ -136,7 +137,7 @@ groups:
   - id: ldn-slct
     name: LDN SLCT
     website: https://ldnslct.com/
-    social: { instagram: https://www.instagram.com/ldn_slct/ }
+    social: { instagram: https://www.instagram.com/ldn_slct/, strava: https://www.strava.com/clubs/Ldnslct }
     logo: { file: ldn-slct.png, source: "https://ldnslct.com/" }
     visitors: welcome
     visitorNote: Everyone is welcome. You do not have to sign up.

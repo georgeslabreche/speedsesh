@@ -7,6 +7,7 @@ groups:
       instagram: https://www.instagram.com/gosglrg/
       facebook: https://www.facebook.com/groups/SGLRG/
       x: https://x.com/sglrg
+      strava: https://www.strava.com/clubs/30185
     visitors: welcome
     visitorNote: The Monday evening session is for runners of all speeds, levels and abilities. Sign up on Meetup.
     source: https://www.meetup.com/seattle-greenlake-running-group/
@@ -66,7 +67,7 @@ groups:
   - id: rainier-beach-running-club
     name: Rainier Beach Running Club
     website: https://rbrunclub.wordpress.com/
-    social: { facebook: https://www.facebook.com/groups/1107204966096565/ }
+    social: { facebook: https://www.facebook.com/groups/1107204966096565/, strava: https://www.strava.com/clubs/242576 }
     logo: { file: rainier-beach-running-club.png, source: "https://rbrunclub.wordpress.com/" }
     visitors: welcome
     visitorNote: A casual group of runners and walkers. The club invites new people to come and try a run.

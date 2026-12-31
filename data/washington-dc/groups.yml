@@ -3,7 +3,7 @@ groups:
   - id: northeast-track-club
     name: Northeast Track Club
     website: https://www.netrackclub.com/
-    social: { instagram: https://www.instagram.com/ne_trackclub/ }
+    social: { instagram: https://www.instagram.com/ne_trackclub/, strava: https://www.strava.com/clubs/netrackclub }
     logo: { file: northeast-track-club.png, source: "https://www.netrackclub.com/" }
     visitors: welcome
     visitorNote: All paces are welcome. The club says "To join, just show up!"
@@ -24,6 +24,7 @@ groups:
       instagram: https://www.instagram.com/dcroadrunners/
       facebook: https://www.facebook.com/DCRoadRunners
       x: https://x.com/dcroadrunners
+      strava: https://www.strava.com/clubs/5125
     logo: { file: dc-road-runners.png, source: "https://dcroadrunners.org/" }
     visitors: welcome
     visitorNote: The workouts are open to all ability levels, and beginners are welcome. The club recommends about 20 miles a week before you start.
@@ -85,6 +86,7 @@ groups:
     social:
       instagram: https://www.instagram.com/lighthorsetrackclub/
       facebook: https://www.facebook.com/lighthorsetrackclub
+      strava: https://www.strava.com/clubs/1188286
     logo: { file: light-horse-track-club.png, source: "https://lighthorsetrackclub.org/" }
     visitors: unknown
     visitorNote: The club welcomes dedicated runners of all abilities. It does not mention visitors. It asks runners to register for the workout on Heylo.

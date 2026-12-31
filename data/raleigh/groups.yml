@@ -3,7 +3,7 @@ groups:
   - id: oak-city-run-club
     name: Oak City Run Club
     website: https://oakcityrunclub.com/
-    social: { instagram: https://www.instagram.com/oakcityrunclub/ }
+    social: { instagram: https://www.instagram.com/oakcityrunclub/, strava: https://www.strava.com/clubs/oakcityrunclub }
     logo: { file: oak-city-run-club.png, source: "https://oakcityrunclub.com/" }
     visitors: welcome
     visitorNote: No experience is necessary. The club has no tryout and no pace test.
