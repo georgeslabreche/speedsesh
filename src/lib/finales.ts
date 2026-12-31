@@ -4,7 +4,7 @@ export type Point = [number, number];
 export type Pose = Record<(typeof JOINTS)[number], Point>;
 
 /** Small shapes around a figure. */
-export type Effect = 'tear' | 'breath' | 'confetti';
+export type Effect = 'tear' | 'breath';
 type Finale = { pose: (t: number) => Pose; effect?: Effect };
 
 const each = (pose: Pose, change: (p: Point) => Point) => Object.fromEntries(JOINTS.map((j) => [j, change(pose[j])])) as Pose;
@@ -43,7 +43,6 @@ const FACE_DOWN: Pose = {
 export const FINALES = {
   // The winner.
   jump: {
-    effect: 'confetti',
     pose: (t) => {
       const up = Math.abs(Math.sin(t * 5)) * 8;
       const wave = Math.sin(t * 10) * 2;
@@ -56,7 +55,6 @@ export const FINALES = {
     },
   },
   backflip: {
-    effect: 'confetti',
     pose: (t) => {
       const phase = (t / 1.9) % 1;
       const air = limit((phase - 0.4) / 0.35);
@@ -69,7 +67,6 @@ export const FINALES = {
     },
   },
   archer: {
-    effect: 'confetti',
     pose: (t) => {
       const pull = Math.sin(t * 3) * 0.8;
       return {
@@ -86,7 +83,6 @@ export const FINALES = {
     },
   },
   airplane: {
-    effect: 'confetti',
     pose: (t) => {
       const tilt = Math.sin(t * 2.6) * 4;
       const step = Math.sin(t * 9) * 2;
@@ -97,7 +93,6 @@ export const FINALES = {
     },
   },
   dance: {
-    effect: 'confetti',
     pose: (t) => {
       const s = Math.sin(t * 6);
       const up = Math.abs(Math.cos(t * 6)) * 1.5;
@@ -109,7 +104,6 @@ export const FINALES = {
     },
   },
   bow: {
-    effect: 'confetti',
     pose: (t) => between(
       { ...STAND, elbowA: [-6, -27], handA: [-10, -33], elbowB: [6, -27], handB: [10, -33] },
       { ...STAND, head: [12, -16], neck: [9, -18.5], hip: [-3, -14], elbowA: [2, -17], handA: [-5, -19], elbowB: [8, -13], handB: [4, -10] },
@@ -117,7 +111,6 @@ export const FINALES = {
     ),
   },
   toTheSky: {
-    effect: 'confetti',
     pose: (t) => {
       const shake = Math.sin(t * 12) * 0.9;
       return { ...KNEEL, head: [-5, -20], neck: [-3, -17], elbowA: [-8, -20], handA: [-11 + shake, -26], elbowB: [2, -21], handB: [5 + shake, -27] };
