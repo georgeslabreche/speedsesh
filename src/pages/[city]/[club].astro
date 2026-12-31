@@ -79,6 +79,6 @@ const about = JSON.stringify({
       <ul class="others">{others.map((g) => <li><a href={`${base}/${cityId}/${g.id}/`}>{g.name}</a></li>)}</ul>
     </section>
   )}
-  <p class="meta">This page is by Track Finder, not by the club. We checked it on {group.lastChecked}. <a href={group.source} target="_blank" rel="noopener">Source</a>. <a href={contactLink(base, 'correction', { city: cityId, name: group.name, id: group.id })}>Send a correction</a>.</p>
+  <p class="meta">This page is by Speed Sesh, not by the club. We checked it on {group.lastChecked}. <a href={group.source} target="_blank" rel="noopener">Source</a>. <a href={contactLink(base, 'correction', { city: cityId, name: group.name, id: group.id })}>Send a correction</a>.</p>
   <script type="application/ld+json" is:inline set:html={about} />
 </Base>

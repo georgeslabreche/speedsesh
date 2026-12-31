@@ -1,5 +1,5 @@
 import { LOOKS, SIZE, bodyPath, poseOf } from './poses';
-import { TRACK, newRace, pointOnTrack, runnersAt } from './race';
+import { READY, TRACK, newRace, pointOnTrack, runnersAt } from './race';
 
 const escape = (text: string) => text.replace(/&/g, '&amp;').replace(/</g, '&lt;');
 
@@ -14,7 +14,7 @@ function raceDrawing(): string {
   const { left, right, middle, inner, lane, lanes } = TRACK;
   const oval = (r: number, style: string) => `<rect x="${left - r}" y="${middle - r}" width="${right - left + 2 * r}" height="${2 * r}" rx="${r}" ${style}/>`;
   const lines = Array.from({ length: lanes + 1 }, (_, i) => oval(inner + lane * i, `fill="none" stroke="#fff" stroke-opacity="0.85" stroke-width="${i % lanes ? 1 : 2}"`)).join('');
-  const TIME = 12.6;
+  const TIME = READY + 11.6;
   const runners = runnersAt(race, race, TIME)
     .map((r, id) => ({ r, id, p: pointOnTrack(r.distance, r.lane) }))
     .sort((a, b) => a.p.y - b.p.y)
@@ -39,7 +39,7 @@ export function cardSvg(title: string[], facts: string): string {
   return `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Barlow Condensed" font-weight="700" fill="#fff">
     <style>.figure path { fill: none; stroke-linecap: round; stroke-linejoin: round; } .figure .hair { stroke: #18211e; stroke-width: 1.7; } .figure .bun { fill: #18211e; }</style>
     <rect width="1200" height="630" fill="#8f2d19"/>
-    <text x="64" y="104" font-size="46" fill="#ffd23f">Track Finder</text>
+    <text x="64" y="104" font-size="46" fill="#ffd23f">Speed Sesh</text>
     ${title.map((line, i) => `<text x="64" y="${top + i * size}" font-size="${size}">${escape(line)}</text>`).join('')}
     <text x="64" y="560" font-size="46">${escape(facts)}</text>
     <g transform="translate(548 128) scale(1.17)">${raceDrawing()}</g>
