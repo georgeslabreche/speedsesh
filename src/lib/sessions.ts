@@ -65,6 +65,12 @@ export function formatTime(time: string): string {
   return `${h % 12 || 12}:${String(m).padStart(2, '0')} ${h < 12 ? 'AM' : 'PM'}`;
 }
 
+/** Months and days of a season, for example "May 1 to September 30". */
+export function formatSeason({ from, to }: { from: string; to: string }): string {
+  const day = (monthDay: string) => toDate(`2024-${monthDay}`).toLocaleDateString('en-US', { month: 'long', day: 'numeric', timeZone: 'UTC' });
+  return `${day(from)} to ${day(to)}`;
+}
+
 export function formatDate(iso: string): string {
   return toDate(iso).toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric', timeZone: 'UTC' });
 }

@@ -5,8 +5,8 @@ import '@fontsource/barlow-condensed/600.css';
 import '@fontsource/barlow-condensed/700.css';
 import '../styles/site.css';
 import { contactLink } from '../lib/contact';
-interface Props { title: string; description: string; wide?: boolean; home?: boolean; card?: string }
-const { title, description, wide, home, card = 'home' } = Astro.props;
+interface Props { title: string; description: string; wide?: boolean; home?: boolean; card?: string; /** Structured data. */ data?: string; /** Keeps the page out of search results. */ hidden?: boolean }
+const { title, description, wide, home, card = 'home', data, hidden } = Astro.props;
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 // Social networks keep an image for a long time. A new address for each day of publication makes them get the new one.
 const image = new URL(`${base}/og/${card}.png?v=${new Date().toISOString().slice(0, 10)}`, Astro.site);
@@ -19,9 +19,11 @@ const address = new URL(Astro.url.pathname, Astro.site);
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
-    <link rel="canonical" href={address} />
+    {hidden ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={address} />}
+    <meta name="theme-color" content="#b93f26" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Speed Sesh" />
+    <meta property="og:locale" content="en_US" />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={address} />
@@ -32,6 +34,9 @@ const address = new URL(Astro.url.pathname, Astro.site);
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="sitemap" type="application/xml" href={`${base}/sitemap.xml`} />
     <link rel="icon" type="image/svg+xml" href={`${base}/favicon.svg`} />
+    <link rel="icon" type="image/png" sizes="96x96" href={`${base}/icon-96.png`} />
+    <link rel="apple-touch-icon" href={`${base}/icon-180.png`} />
+    {data && <script type="application/ld+json" is:inline set:html={data} />}
   </head>
   <body>
     <header class="top">

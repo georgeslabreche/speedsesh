@@ -3,12 +3,19 @@ import Race from '../components/Race.astro';
 import Base from '../layouts/Base.astro';
 import { loadCities } from '../lib/cities';
 import { contactLink } from '../lib/contact';
+import { plural as count } from '../lib/labels';
 import { REGIONS } from '../lib/schema';
+import { itemList, jsonLd } from '../lib/seo';
 const cities = await loadCities();
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
-const count = (n: number, word: string) => `${n} ${word}${n === 1 ? '' : 's'}`;
+const clubs = cities.reduce((sum, { groups }) => sum + groups.length, 0);
+const tracks = cities.reduce((sum, { tracks }) => sum + tracks.length, 0);
+const data = jsonLd(
+  { '@type': 'WebSite', name: 'Speed Sesh', alternateName: 'speedsesh.com', url: new URL(`${base}/`, Astro.site).href, description: 'Track sessions with running clubs, and running tracks, for runners who visit or move to a city.' },
+  itemList('Cities with track sessions and running tracks', cities.map(({ id, city }) => ({ name: city.name, url: new URL(`${base}/${id}/`, Astro.site).href }))),
+);
 ---
-<Base home title="Speed Sesh: find a track session in a new city" description="Find a track session to join and the closest running track when you visit a city.">
+<Base home title="Speed Sesh: track clubs and running tracks near you" description={`Find a running club with a track workout, or a running track near you. ${count(clubs, 'club')} and ${count(tracks, 'track')} in ${cities.length} cities, for visitors and new residents.`} data={data}>
   <section class="hero">
     <div>
       <h1>Find a track session in a new city</h1>

@@ -1,0 +1,8 @@
+---
+import Base from '../layouts/Base.astro';
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+<Base hidden title="Page not found | Speed Sesh" description="This page does not exist.">
+  <h1>Wrong turn</h1>
+  <p>This page does not exist. Find your city in the <a href={`${base}/`}>list of cities</a>.</p>
+</Base>
