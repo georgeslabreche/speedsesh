@@ -1,0 +1,19 @@
+name: Mexico City
+region: Canada and Mexico
+timezone: America/Mexico_City
+center: { lat: 19.41, lon: -99.165 }
+radiusKm: 14
+zoom: 12
+partial: true
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: centro-historico, name: "Centro Histórico", lat: 19.4326, lon: -99.1332 }
+  - { id: roma-norte, name: "Roma Norte", lat: 19.418, lon: -99.162 }
+  - { id: condesa, name: "Condesa", lat: 19.412, lon: -99.173 }
+  - { id: juarez, name: "Juárez", lat: 19.427, lon: -99.161 }
+  - { id: polanco, name: "Polanco", lat: 19.433, lon: -99.195 }
+  - { id: del-valle, name: "Del Valle", lat: 19.386, lon: -99.167 }
+  - { id: narvarte, name: "Narvarte", lat: 19.396, lon: -99.154 }
+  - { id: coyoacan, name: "Coyoacán", lat: 19.35, lon: -99.162 }
+  - { id: san-angel, name: "San Ángel", lat: 19.347, lon: -99.19 }
+  - { id: mexico-city-airport, name: "Mexico City Airport", lat: 19.4361, lon: -99.0719 }

@@ -1,0 +1,19 @@
+name: Toronto
+region: Canada and Mexico
+timezone: America/Toronto
+center: { lat: 43.6532, lon: -79.3832 }
+radiusKm: 14
+zoom: 12
+partial: true
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: downtown, name: "Downtown", lat: 43.651, lon: -79.381 }
+  - { id: yorkville, name: "Yorkville", lat: 43.6709, lon: -79.3933 }
+  - { id: the-annex, name: "The Annex", lat: 43.67, lon: -79.407 }
+  - { id: kensington-market, name: "Kensington Market", lat: 43.6547, lon: -79.4005 }
+  - { id: queen-west, name: "West Queen West", lat: 43.6437, lon: -79.419 }
+  - { id: distillery-district, name: "Distillery District", lat: 43.6503, lon: -79.3596 }
+  - { id: leslieville, name: "Leslieville", lat: 43.6626, lon: -79.3322 }
+  - { id: high-park, name: "High Park", lat: 43.6536, lon: -79.466 }
+  - { id: midtown, name: "Yonge and Eglinton", lat: 43.7065, lon: -79.3985 }
+  - { id: billy-bishop-airport, name: "Billy Bishop Airport", lat: 43.6287, lon: -79.3962 }

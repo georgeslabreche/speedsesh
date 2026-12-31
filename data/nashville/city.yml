@@ -1,0 +1,18 @@
+name: Nashville
+region: United States
+timezone: America/Chicago
+center: { lat: 36.1627, lon: -86.7816 }
+radiusKm: 14
+zoom: 12
+partial: true
+# Start points for a visitor who does not share a location. Coordinates are approximate.
+areas:
+  - { id: downtown, name: "Downtown", lat: 36.1627, lon: -86.778 }
+  - { id: the-gulch, name: "The Gulch", lat: 36.1525, lon: -86.785 }
+  - { id: midtown, name: "Midtown", lat: 36.15, lon: -86.8 }
+  - { id: germantown, name: "Germantown", lat: 36.178, lon: -86.79 }
+  - { id: east-nashville, name: "East Nashville", lat: 36.177, lon: -86.75 }
+  - { id: 12-south, name: "12 South", lat: 36.123, lon: -86.79 }
+  - { id: sylvan-park, name: "Sylvan Park", lat: 36.144, lon: -86.844 }
+  - { id: green-hills, name: "Green Hills", lat: 36.105, lon: -86.816 }
+  - { id: nashville-airport, name: "Nashville Airport", lat: 36.1263, lon: -86.6774 }

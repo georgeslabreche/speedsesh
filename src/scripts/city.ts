@@ -249,6 +249,7 @@ function render() {
     more.onclick = () => { shown += PAGE; render(); };
     list.replaceChildren(
       el('p', { class: 'count' }, `${found.length} ${found.length === 1 ? 'track' : 'tracks'}${start ? ', closest first' : ''}. Distances are in a straight line.`),
+      ...(city.partial ? [el('p', { class: 'notice' }, `This list is not complete. It has only the tracks that clubs use. More tracks in ${city.name} come later.`)] : []),
       ...found.slice(0, shown).map(trackCard),
       ...(found.length > shown ? [more] : []),
       ...(found.length ? [] : [el('p', { class: 'empty' }, 'No track matches these filters. Change one of them to see more.')]),

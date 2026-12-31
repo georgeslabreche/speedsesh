@@ -1,0 +1,52 @@
+# Track run groups. See docs/DATA-GUIDE.md before you edit this file.
+groups:
+  - id: uttc-masters
+    name: "University of Toronto Track Club Masters"
+    website: "https://uttcmasters.com/"
+    visitors: unknown
+    visitorNote: "The club welcomes athletes of all abilities. It asks new people to contact a coach by email."
+    source: "https://uttcmasters.com/join-us/"
+    lastChecked: 2026-12-30
+    sessions:
+      - day: monday
+        time: "19:30"
+        tracks: [u-of-t-athletic-centre]
+        workout: "Middle and long distance workout"
+        note: "This is the winter schedule. In the other seasons the group meets at Varsity Stadium, and the club website gives 6:30 PM. Confirm the time with the coach."
+      - day: thursday
+        time: "19:30"
+        tracks: [u-of-t-athletic-centre]
+        workout: "Middle and long distance workout"
+        note: "This is the winter schedule. In the other seasons the group meets at Varsity Stadium, and the club website gives 6:30 PM. Confirm the time with the coach."
+
+  - id: night-terrors-run-crew
+    name: "Night Terrors Run Crew"
+    website: "https://opensports.ca/ntrc"
+    visitors: unknown
+    visitorNote: "The crew helps runners of all abilities. Join the group on OpenSports to see each event."
+    source: "https://opensports.ca/ntrc"
+    lastChecked: 2026-12-30
+    sessions:
+      - day: tuesday
+        time: "19:00"
+        tracks: [central-tech-stadium]
+        workout: "Tuesday workout"
+        note: "The location can change. The crew asks runners to check the location of the event on OpenSports."
+
+  - id: blue-devils-athletic-club
+    name: "Blue Devils Athletic Club"
+    website: "https://www.bluedevilsac.com/"
+    social: { instagram: "https://www.instagram.com/bluedevilsac/", facebook: "https://www.facebook.com/bluedevilsac/", x: "https://x.com/bluedevilsac" }
+    logo: { file: "blue-devils-athletic-club.png", source: "https://www.bluedevilsac.com/" }
+    visitors: unknown
+    visitorNote: "The adult run crew needs a membership in winter. The website does not state a rule for visitors."
+    cost: "$20 a month in winter"
+    source: "https://www.bluedevilsac.com/adultruncrew"
+    lastChecked: 2026-12-30
+    sessions:
+      - day: wednesday
+        time: "18:30"
+        tracks: [monarch-park-stadium]
+        workout: "Drills and intervals"
+        season: { from: "11-01", to: "03-31" }
+        note: "Winter only, in the stadium dome. The dates are approximate. The warm-up starts at 6:00 PM. In spring, summer and fall the crew meets on Tuesday at Riverdale Park East."

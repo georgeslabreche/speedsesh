@@ -1,0 +1,22 @@
+# Tracks that the clubs use and that are not in tracks.json. See docs/DATA-GUIDE.md before you edit this file.
+facilities:
+  - id: pista-benito-juarez
+    name: "Pista Benito Juárez"
+    lat: 19.37165
+    lon: -99.16007
+    size: unknown
+    setting: outdoor
+    access: unknown
+    accessNote: "The coordinates are for the sports center next to the borough offices."
+    address: "Next to the Alcaldía Benito Juárez offices, Mexico City"
+    source: "https://runtipsmx.com/"
+
+  - id: plan-sexenal
+    name: "Deportivo Plan Sexenal"
+    lat: 19.45599
+    lon: -99.17183
+    size: full
+    setting: outdoor
+    access: unknown
+    address: "Mar del Coral, Nextitla, Mexico City"
+    source: "https://www.openstreetmap.org/relation/21253750"

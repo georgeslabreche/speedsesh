@@ -1,0 +1,21 @@
+# Tracks that the clubs use and that are not in tracks.json. See docs/DATA-GUIDE.md before you edit this file.
+facilities:
+  - id: claude-robillard-indoor
+    name: "Complexe sportif Claude-Robillard (indoor track)"
+    lat: 45.55262
+    lon: -73.63619
+    size: unknown
+    setting: indoor
+    access: unknown
+    address: "1000 avenue Émile-Journault, Montréal"
+    source: "https://www.borealclub.net/fr/calendrier/"
+
+  - id: dalbe-viau
+    name: "Piste Dalbé-Viau"
+    lat: 45.44505
+    lon: -73.67872
+    size: unknown
+    setting: outdoor
+    access: unknown
+    address: "740 rue Esther-Blondin, Lachine"
+    source: "https://www.openstreetmap.org/way/499060505"
