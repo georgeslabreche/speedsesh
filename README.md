@@ -8,6 +8,10 @@ Open the site: https://georgeslabreche.github.io/track-finder/
 
 Track locations come from OpenStreetMap contributors, available under the [Open Database License](https://www.openstreetmap.org/copyright).
 
+## License
+
+The code, design and text are all rights reserved. The track data, club logos and fonts have their own terms. See [LICENSE](LICENSE).
+
 ## Development
 
 Node.js 22.23.4 or later is necessary.

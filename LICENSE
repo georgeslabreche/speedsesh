@@ -1,0 +1,13 @@
+Copyright (c) 2026 Georges Labrèche. All rights reserved.
+
+This notice covers the source code, the design, the text and the descriptions of clubs and sessions in Track Finder. You can view them on the website and in this repository. You must have written permission from the copyright holder to copy, change, publish or distribute them, except where the law or the GitHub Terms of Service allow it.
+
+This notice does not cover the material below. Its own terms apply.
+
+- Track data in data/*/tracks.json that comes from OpenStreetMap, and changes to that data in this repository. It is (c) OpenStreetMap contributors and is available under the Open Database License (ODbL) 1.0: https://www.openstreetmap.org/copyright
+- Track data for New York City that comes from NYC Open Data. Its terms are at https://opendata.cityofnewyork.us/overview/
+- Names and logos of clubs, including the files in public/logos. They belong to the clubs.
+- The Barlow and Barlow Condensed fonts. They are available under the SIL Open Font License 1.1. See src/assets/BarlowCondensed-LICENSE.txt.
+- Software packages that this project installs. Each package has its own license.
+
+Track Finder comes without a warranty of any kind. Contact: https://georges.fyi/track-finder/contact/
