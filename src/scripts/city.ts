@@ -6,7 +6,7 @@ import { setWorkerUrl } from 'maplibre-gl';
 import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url';
 import { distanceMeters, type Point } from '../lib/geo';
 import type { City, Group, SiteTrack } from '../lib/schema';
-import { addDays, formatDate, formatTime, nowIn, occurrences, type Occurrence } from '../lib/sessions';
+import { WEEK, addDays, formatDate, formatTime, laterSessions, nowIn, occurrences, type Occurrence } from '../lib/sessions';
 import { contactLink } from '../lib/contact';
 import { NETWORKS } from '../lib/social';
 import { RUNNER_SVG } from '../lib/runner';
@@ -38,7 +38,7 @@ const metric = city.region !== 'United States';
 const from = query.get('from');
 const to = query.get('to');
 field(trip, 'from').value = isDate(from) ? from : today;
-field(trip, 'to').value = isDate(to) ? to : addDays(field(trip, 'from').value, 6);
+field(trip, 'to').value = isDate(to) ? to : addDays(field(trip, 'from').value, WEEK);
 if (query.get('show') === 'tracks' || !groups.length) tab = 'tracks';
 for (const name of ['setting', 'access', 'size', 'schools']) {
   const select = field(filters, name) as HTMLSelectElement;
@@ -114,12 +114,13 @@ function socialIcons(g: Group) {
 
 const VISITORS = { welcome: 'Visitors welcome', members: 'Members only', unknown: 'Ask if visitors can join' };
 
-function sessionCard({ group, session }: Occurrence) {
+function sessionCard({ group, session, date }: Occurrence, showDate = false) {
   const venues = session.tracks.map((id) => trackById.get(id)!);
   const one = venues.length === 1;
   return el('article', { class: 'card session' },
     el('p', { class: 'time' }, formatTime(session.time, metric)),
     el('div', { class: 'body' },
+      showDate && el('p', { class: 'next' }, `Next session: ${formatDate(date)}`),
       el('div', { class: 'club' }, logo(group), el('div', {},
         el('h3', {}, group.name),
         el('p', {}, session.workout),
@@ -209,7 +210,7 @@ function drawMarkers(visible: SiteTrack[]) {
 function saveUrl() {
   const q = new URLSearchParams();
   if (field(trip, 'from').value !== today) q.set('from', field(trip, 'from').value);
-  if (field(trip, 'to').value !== addDays(today, 6)) q.set('to', field(trip, 'to').value);
+  if (field(trip, 'to').value !== addDays(today, WEEK)) q.set('to', field(trip, 'to').value);
   const near = field(trip, 'near').value;
   // The location of the visitor is never put in the URL.
   if (near === 'pin' && start) q.set('near', `${start.lat.toFixed(3)},${start.lon.toFixed(3)}`);
@@ -230,15 +231,19 @@ function render() {
   if (tab === 'sessions') {
     const [first, last] = [field(trip, 'from').value, field(trip, 'to').value];
     const found = first && last ? occurrences(groups, first, last, nowIn(city.timezone)) : [];
+    const later = first && last >= first ? laterSessions(groups, first, last, nowIn(city.timezone)) : [];
     const days = Map.groupBy(found, (o) => o.date);
     list.replaceChildren(
       ...(found.length
-        ? [...days].map(([date, items]) => el('section', { class: 'day' }, el('h2', {}, formatDate(date)), ...items.map(sessionCard)))
+        ? [...days].map(([date, items]) => el('section', { class: 'day' }, el('h2', {}, formatDate(date)), ...items.map((o) => sessionCard(o))))
         : [el('p', { class: 'empty' }, !groups.length
             ? `We do not know a club with a track session in ${city.name} yet. Find a track to run on your own.`
             : last < first
             ? 'The last day is before the first day. Change one of the dates.'
             : 'No known club meets on a track on these days. Add a day to your visit, or find a track to run on your own.')]),
+      ...(later.length
+        ? [el('section', { class: 'day' }, el('h2', {}, 'Later'), el('p', {}, 'These clubs have no track session on the days that you chose.'), ...later.map((o) => sessionCard(o, true)))]
+        : []),
     );
     drawMarkers(tracks);
   } else {
