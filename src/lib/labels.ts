@@ -3,6 +3,8 @@ export const ACCESS = { public: 'Public', private: 'Private', unknown: 'Access n
 export const SETTING = { outdoor: 'Outdoor', indoor: 'Indoor', unknown: 'Indoor or outdoor not confirmed' };
 export const SIZE = { full: 'Full size', small: 'Small', unknown: 'Size not confirmed' };
 
+export const plural = (n: number, word: string) => `${n.toLocaleString('en-US')} ${word}${n === 1 ? '' : 's'}`;
+
 /** Text for a club without a logo. */
 export const initials = (name: string) => name.split(' ').map((w) => w[0]).join('').slice(0, 4);
 export const costText = (cost?: string) => (cost ? `Cost: ${cost}.`.replace('..', '.') : 'Cost: not stated by the club.');

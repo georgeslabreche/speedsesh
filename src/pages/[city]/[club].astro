@@ -4,7 +4,8 @@ import { loadCities } from '../../lib/cities';
 import { contactLink } from '../../lib/contact';
 import { ACCESS, SETTING, SIZE, VISITORS, capital, costText, directionsUrl, initials } from '../../lib/labels';
 import { DAYS } from '../../lib/schema';
-import { formatTime } from '../../lib/sessions';
+import { breadcrumbs, clip, jsonLd } from '../../lib/seo';
+import { formatSeason, formatTime } from '../../lib/sessions';
 import { NETWORKS } from '../../lib/social';
 export async function getStaticPaths() {
   return (await loadCities()).flatMap(({ id, city, groups, tracks }) =>
@@ -19,15 +20,18 @@ const venues = tracks.filter((t) => sessions.some((s) => s.tracks.includes(t.id)
 const nameOf = (id: string) => venues.find((t) => t.id === id)!.name;
 const times = [...new Set(sessions.map((s) => `${capital(s.day)} at ${formatTime(s.time)}`))].join(', ');
 const profiles = NETWORKS.filter(({ id }) => group.social?.[id]);
-const about = JSON.stringify({
-  '@context': 'https://schema.org', '@type': 'SportsOrganization', name: group.name, sport: 'Running', url: group.website,
+const data = jsonLd({
+  '@type': 'SportsOrganization', name: group.name, sport: 'Running', url: group.website,
   ...(group.logo && { logo: new URL(`${base}/logos/${group.logo.file}`, Astro.site).href }),
   ...(profiles.length && { sameAs: profiles.map(({ id }) => group.social![id]) }),
-  areaServed: city.name,
-}).replace(/</g, '\\u003c');
+  areaServed: { '@type': 'City', name: city.name },
+  location: venues.map((t) => ({
+    '@type': 'SportsActivityLocation', name: t.name, geo: { '@type': 'GeoCoordinates', latitude: t.lat, longitude: t.lon }, ...(t.address && { address: t.address }),
+  })),
+}, breadcrumbs(Astro.site!, [['Speed Sesh', `${base}/`], [city.name, `${base}/${cityId}/`], [group.name, `${base}/${cityId}/${group.id}/`]]));
 ---
-<Base card={cityId} title={`${group.name}: track sessions in ${city.name}`} description={`${group.name} runs on a track in ${city.name}: ${times}. See the track, the workout and if visitors can join.`}>
-  <p><a href={`${base}/${cityId}/`}>All clubs and tracks in {city.name}</a></p>
+<Base card={cityId} title={`${group.name}: track workouts in ${city.name}`} description={clip(`${group.name} track sessions in ${city.name}: ${times}, at ${venues.map((t) => t.name).join(' or ')}. See the workout and if visitors can join.`)} data={data}>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href={`${base}/`}>All cities</a> <span aria-hidden="true">/</span> <a href={`${base}/${cityId}/`}>Track clubs in {city.name}</a></nav>
   <div class="club profile">
     {group.logo
       ? <img class="logo" src={`${base}/logos/${group.logo.file}`} alt={`Logo of ${group.name}`} width="96" height="96" style={group.logo.background && `background:${group.logo.background}`} />
@@ -47,6 +51,7 @@ const about = JSON.stringify({
         <p class="time">{capital(s.day)}, {formatTime(s.time)}</p>
         <h3>{s.workout}</h3>
         <p>{s.tracks.map(nameOf).join(' or ')}</p>
+        {s.season && <p>{formatSeason(s.season)}</p>}
         {s.tracks.length > 1 && <p class="notice">The venue changes. Ask the club before you travel.</p>}
         {s.note && <p>{s.note}</p>}
       </article>
@@ -80,5 +85,4 @@ const about = JSON.stringify({
     </section>
   )}
   <p class="meta">This page is by Speed Sesh, not by the club. We checked it on {group.lastChecked}. <a href={group.source} target="_blank" rel="noopener">Source</a>. <a href={contactLink(base, 'correction', { city: cityId, name: group.name, id: group.id })}>Send a correction</a>.</p>
-  <script type="application/ld+json" is:inline set:html={about} />
 </Base>

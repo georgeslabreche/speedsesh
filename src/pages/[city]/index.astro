@@ -1,8 +1,10 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { loadCities } from '../../lib/cities';
+import { SETTING, SIZE, VISITORS, capital, plural } from '../../lib/labels';
 import { RUNNER_SVG } from '../../lib/runner';
-import { formatTime } from '../../lib/sessions';
+import { breadcrumbs, cityDescription, itemList, jsonLd } from '../../lib/seo';
+import { formatSeason, formatTime } from '../../lib/sessions';
 export async function getStaticPaths() {
   return (await loadCities()).map((data) => ({ params: { city: data.id }, props: data }));
 }
@@ -10,8 +12,20 @@ const { id, city, groups, tracks } = Astro.props;
 const startPublic = city.publicFirst;
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const payload = JSON.stringify({ id, city, groups, tracks, base }).replace(/</g, '\\u003c');
+const clubs = [...groups].sort((a, b) => a.name.localeCompare(b.name));
+const named = tracks.filter((t) => !/^Unnamed track|^Track near /.test(t.name)).sort((a, b) => a.name.localeCompare(b.name));
+const open = named.filter((t) => t.access === 'public');
+const others = named.filter((t) => t.access !== 'public');
+const nameOf = (track: string) => tracks.find((t) => t.id === track)!.name;
+const nearby = (await loadCities()).filter((c) => c.city.region === city.region && c.id !== id);
+const page = (path: string) => new URL(`${base}/${id}/${path}`, Astro.site).href;
+const data = jsonLd(
+  breadcrumbs(Astro.site!, [['Speed Sesh', `${base}/`], [city.name, `${base}/${id}/`]]),
+  ...(clubs.length ? [itemList(`Track clubs in ${city.name}`, clubs.map((g) => ({ name: g.name, url: page(`${g.id}/`) })))] : []),
+);
 ---
-<Base wide card={id} title={`Track sessions and running tracks in ${city.name}`} description={`Find a track workout to join in ${city.name}, and the closest running track to your starting point.`}>
+<Base wide card={id} title={clubs.length ? `${city.name} track clubs, workouts and running tracks` : `Running tracks in ${city.name}: map and access`} description={cityDescription(city.name, clubs.map((g) => g.name), tracks.length)} data={data}>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href={`${base}/`}>All cities</a></nav>
   <h1>Run on a track in {city.name}</h1>
   <form id="trip" class="trip">
     <label>First day <input type="date" name="from" required /></label>
@@ -40,10 +54,7 @@ const payload = JSON.stringify({ id, city, groups, tracks, base }).replace(/</g,
         <label>Schools and colleges <select name="schools"><option value="">Show their tracks</option><option value="no">Hide their tracks</option></select></label>
       </form>
       <div id="list"></div>
-      <noscript>
-        <p>Turn on JavaScript for the map and distances. These are the weekly sessions:</p>
-        <ul>{groups.map((g) => g.sessions.map((s) => <li><a href={`${base}/${id}/${g.id}/`}>{g.name}</a>: {s.day}, {formatTime(s.time)}, {tracks.find((t) => t.id === s.tracks[0])?.name}</li>))}</ul>
-      </noscript>
+      <noscript><p>Turn on JavaScript for the map and distances. The weekly sessions and the tracks are below.</p></noscript>
     </section>
     <div class="map-wrap">
       <div id="map" role="region" aria-label="Map of tracks"></div>
@@ -53,6 +64,35 @@ const payload = JSON.stringify({ id, city, groups, tracks, base }).replace(/</g,
         <li><span class="runner" set:html={RUNNER_SVG} />Your starting point</li>
       </ul>
     </div>
+  </div>
+  <div class="overview">
+    {clubs.length > 0 && (
+      <section>
+        <h2>Track clubs in {city.name}</h2>
+        <p>{plural(clubs.length, 'running club')} {clubs.length === 1 ? 'has' : 'have'} a regular track session in {city.name}. Check the club website before you go.</p>
+        <ul class="week">
+          {clubs.map((g) => (
+            <li>
+              <h3><a href={`${base}/${id}/${g.id}/`}>{g.name}</a></h3>
+              {g.sessions.map((s) => <p>{capital(s.day)}, {formatTime(s.time)}, {s.tracks.map(nameOf).join(' or ')}{s.season && ` (${formatSeason(s.season)})`}</p>)}
+              <p class="meta">{VISITORS[g.visitors]}</p>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
+    <section>
+      <h2>Running tracks in {city.name}</h2>
+      <p>{plural(tracks.length, 'running track')} in and near {city.name}. {open.length > 0 && `We confirmed public access to ${open.length === 1 ? 'one of them' : `${open.length} of them`}.`} A track can close or have its own hours, so check before you go.</p>
+      {open.length > 0 && <><h3>Public tracks</h3><ul class="names">{open.map((t) => <li>{t.name}<span>{[SETTING[t.setting], t.length ?? (t.size !== 'unknown' && SIZE[t.size])].filter(Boolean).join(', ')}</span></li>)}</ul></>}
+      {others.length > 0 && <details open={open.length === 0}><summary>{open.length ? 'Other tracks' : 'All tracks'}, private or not confirmed ({others.length})</summary><ul class="names">{others.map((t) => <li>{t.name}<span>{[SETTING[t.setting], t.length ?? (t.size !== 'unknown' && SIZE[t.size])].filter(Boolean).join(', ')}</span></li>)}</ul></details>}
+    </section>
+    {nearby.length > 0 && (
+      <section>
+        <h2>More cities in {city.region === 'United States' ? 'the United States' : city.region}</h2>
+        <ul class="more">{nearby.map((c) => <li><a href={`${base}/${c.id}/`}>{c.city.name}</a></li>)}</ul>
+      </section>
+    )}
   </div>
   <script type="application/json" id="data" set:html={payload} />
   <script>import '../../scripts/city';</script>

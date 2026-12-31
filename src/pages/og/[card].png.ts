@@ -2,8 +2,8 @@ import { Resvg } from '@resvg/resvg-js';
 import type { APIRoute } from 'astro';
 import { cardSvg } from '../../lib/card';
 import { loadCities } from '../../lib/cities';
+import { plural as count } from '../../lib/labels';
 
-const count = (n: number, word: string) => `${n.toLocaleString('en-US')} ${word}${n === 1 ? '' : 's'}`;
 
 export async function getStaticPaths() {
   const cities = await loadCities();
