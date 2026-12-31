@@ -85,7 +85,7 @@ export function dropsOf(r: Runner, pose: Pose, time: number): Drop[] {
       return { kind: 'burst', x: Math.cos(angle) * reach, y: -10 + Math.sin(angle) * reach, r: 2.6 * (1 - burst / 2), opacity: 1 };
     });
   }
-  const effort = Math.max(r.blast, r.drive);
+  const effort = Math.max(r.blast, 0.5 * r.drive);
   if (effort > 0 && r.sinceInjury < 0) {
     return Array.from({ length: DROPS }, (_, i) => {
       const age = (time * 3 + i / DROPS) % 1;
