@@ -28,6 +28,7 @@ groups:
     website: https://antwerpathletics.be/
     social:
       facebook: https://www.facebook.com/antwerpathletics
+    logo: { file: antwerp-athletics.png, source: "https://antwerpathletics.be/" }
     visitors: welcome
     visitorNote: The club welcomes beginners and competitive runners. Contact the club before a first session.
     source: https://antwerpathletics.be/club/

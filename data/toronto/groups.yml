@@ -3,6 +3,7 @@ groups:
   - id: uttc-masters
     name: "University of Toronto Track Club Masters"
     website: "https://uttcmasters.com/"
+    logo: { file: uttc-masters.png, source: "https://uttc.ca/", background: "#1b1b1f" }
     visitors: unknown
     visitorNote: "The club welcomes athletes of all abilities. It asks new people to contact a coach by email."
     source: "https://uttcmasters.com/join-us/"
